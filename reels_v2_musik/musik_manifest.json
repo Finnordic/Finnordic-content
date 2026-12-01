@@ -1,0 +1,1202 @@
+{
+ "da/reel_v2_01_hvad_koster_det.mp4": {
+  "bpm": 79.6,
+  "duration": 20.0,
+  "genre": "lofi",
+  "key": "G"
+ },
+ "da/reel_v2_02_would_you_rather.mp4": {
+  "bpm": 124.5,
+  "duration": 15.0,
+  "genre": "house",
+  "key": "A"
+ },
+ "da/reel_v2_03_notifikationer.mp4": {
+  "bpm": 146.1,
+  "duration": 9.0,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "da/reel_v2_04_iban_vs_swift.mp4": {
+  "bpm": 130.1,
+  "duration": 22.0,
+  "genre": "ukg",
+  "key": "B"
+ },
+ "da/reel_v2_05_tre_tjek_leverandoer.mp4": {
+  "bpm": 128.4,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "da/reel_v2_06_kunden_betalte_i_dollars.mp4": {
+  "bpm": 123.7,
+  "duration": 15.0,
+  "genre": "house",
+  "key": "G"
+ },
+ "da/reel_v2_07_afvist_ansoegning.mp4": {
+  "bpm": 131.1,
+  "duration": 25.0,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "da/reel_v2_08_containeren_del1.mp4": {
+  "bpm": 134.5,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v2_09_fire_trin.mp4": {
+  "bpm": 82.7,
+  "duration": 22.0,
+  "genre": "lofi",
+  "key": "Fm"
+ },
+ "da/reel_v2_100_tre_vaner.mp4": {
+  "bpm": 147.4,
+  "duration": 17.0,
+  "genre": "trap",
+  "key": "G"
+ },
+ "da/reel_v2_10_74_valutaer_spoergsmaal.mp4": {
+  "bpm": 112.4,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v2_11_gaet_valutaen.mp4": {
+  "bpm": 131.1,
+  "duration": 18.0,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "da/reel_v2_12_valuta_millionaer.mp4": {
+  "bpm": 132.0,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v2_13_gaet_landet.mp4": {
+  "bpm": 125.2,
+  "duration": 18.0,
+  "genre": "house",
+  "key": "A"
+ },
+ "da/reel_v2_14_venter_paa_banken.mp4": {
+  "bpm": 111.1,
+  "duration": 8.0,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v2_15_valutatips_gone_wrong.mp4": {
+  "bpm": 125.7,
+  "duration": 15.0,
+  "genre": "house",
+  "key": "Em"
+ },
+ "da/reel_v2_16_hvad_er_sepa.mp4": {
+  "bpm": 139.9,
+  "duration": 20.0,
+  "genre": "trap",
+  "key": "F"
+ },
+ "da/reel_v2_17_betal_kina.mp4": {
+  "bpm": 139.8,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "G#m"
+ },
+ "da/reel_v2_18_to_procent.mp4": {
+  "bpm": 88.5,
+  "duration": 16.0,
+  "genre": "lofi",
+  "key": "B"
+ },
+ "da/reel_v2_19_flere_valutaer.mp4": {
+  "bpm": 136.7,
+  "duration": 20.0,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v2_20_ikke_modtaget.mp4": {
+  "bpm": 134.1,
+  "duration": 18.0,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v2_21_tre_konti_taler.mp4": {
+  "bpm": 128.7,
+  "duration": 16.0,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "da/reel_v2_22_pov_valutaposter.mp4": {
+  "bpm": 134.2,
+  "duration": 10.0,
+  "genre": "phonk",
+  "key": "A#"
+ },
+ "da/reel_v2_23_privatkort_udlaeg.mp4": {
+  "bpm": 132.6,
+  "duration": 10.0,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v2_24_containeren_del2.mp4": {
+  "bpm": 132.2,
+  "duration": 22.0,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "da/reel_v2_25_foerste_kunde_usa.mp4": {
+  "bpm": 138.0,
+  "duration": 20.0,
+  "genre": "phonk",
+  "key": "A"
+ },
+ "da/reel_v2_26_taenk_globalt.mp4": {
+  "bpm": 95.8,
+  "duration": 22.0,
+  "genre": "reggaeton",
+  "key": "F#m"
+ },
+ "da/reel_v2_27_viktor_galleri.mp4": {
+  "bpm": 123.4,
+  "duration": 18.0,
+  "genre": "house",
+  "key": "D#m"
+ },
+ "da/reel_v2_28_se_kursen.mp4": {
+  "bpm": 121.6,
+  "duration": 15.0,
+  "genre": "house",
+  "key": "Am"
+ },
+ "da/reel_v2_29_kunder_i_udlandet.mp4": {
+  "bpm": 132.8,
+  "duration": 14.0,
+  "genre": "phonk",
+  "key": "A"
+ },
+ "da/reel_v2_30_dansk_support.mp4": {
+  "bpm": 94.3,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v2_31_myte_kun_store.mp4": {
+  "bpm": 130.5,
+  "duration": 13.0,
+  "genre": "ukg",
+  "key": "Cm"
+ },
+ "da/reel_v2_32_sandt_falsk_iban.mp4": {
+  "bpm": 132.1,
+  "duration": 19.0,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "da/reel_v2_33_red_flags_faktura.mp4": {
+  "bpm": 131.9,
+  "duration": 17.8,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "da/reel_v2_34_green_flags_setup.mp4": {
+  "bpm": 107.1,
+  "duration": 17.8,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "da/reel_v2_35_pov_revisor_bilag.mp4": {
+  "bpm": 111.6,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v2_36_gaet_symbolet.mp4": {
+  "bpm": 113.1,
+  "duration": 17.4,
+  "genre": "amapiano",
+  "key": "E"
+ },
+ "da/reel_v2_37_swift_kode_laengde.mp4": {
+  "bpm": 105.5,
+  "duration": 14.4,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "da/reel_v2_38_iban_max_laengde.mp4": {
+  "bpm": 124.9,
+  "duration": 14.4,
+  "genre": "house",
+  "key": "C#"
+ },
+ "da/reel_v2_39_notif_firmakort.mp4": {
+  "bpm": 85.2,
+  "duration": 10.0,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "da/reel_v2_40_hvem_maa_hvad.mp4": {
+  "bpm": 97.0,
+  "duration": 16.4,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "da/reel_v2_41_would_rather_udlaeg.mp4": {
+  "bpm": 128.2,
+  "duration": 12.6,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v2_42_klar_til_ansoegning.mp4": {
+  "bpm": 143.0,
+  "duration": 19.6,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v2_43_pov_kunde_egen_valuta.mp4": {
+  "bpm": 131.8,
+  "duration": 12.2,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "da/reel_v2_44_spotkurs_vs_din_kurs.mp4": {
+  "bpm": 133.6,
+  "duration": 18.2,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v2_45_ordbog_bic.mp4": {
+  "bpm": 147.8,
+  "duration": 15.8,
+  "genre": "trap",
+  "key": "A#m"
+ },
+ "da/reel_v2_46_ordbog_valutamargin.mp4": {
+  "bpm": 141.0,
+  "duration": 15.4,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "da/reel_v2_47_ordbog_kyc.mp4": {
+  "bpm": 113.3,
+  "duration": 15.8,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "da/reel_v2_48_tegn_paa_svindel.mp4": {
+  "bpm": 92.7,
+  "duration": 19.0,
+  "genre": "reggaeton",
+  "key": "F#m"
+ },
+ "da/reel_v2_49_gaet_landet_ungarn.mp4": {
+  "bpm": 90.3,
+  "duration": 17.2,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "da/reel_v2_50_gaet_landet_sydafrika.mp4": {
+  "bpm": 81.9,
+  "duration": 17.2,
+  "genre": "lofi",
+  "key": "Cm"
+ },
+ "da/reel_v2_51_gaet_valutaen_brasilien.mp4": {
+  "bpm": 137.5,
+  "duration": 17.2,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v2_52_sandt_falsk_sepa.mp4": {
+  "bpm": 132.3,
+  "duration": 18.2,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "da/reel_v2_53_pov_find_betaling.mp4": {
+  "bpm": 110.0,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "da/reel_v2_54_dobbeltveksling_eksempel.mp4": {
+  "bpm": 138.0,
+  "duration": 16.8,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "da/reel_v2_55_dag_med_fire_valutaer.mp4": {
+  "bpm": 128.7,
+  "duration": 18.4,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v2_56_kan_jeg_ansoege_med_pas.mp4": {
+  "bpm": 112.6,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "da/reel_v2_57_hvor_lang_tid.mp4": {
+  "bpm": 91.7,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v2_58_forkert_valuta.mp4": {
+  "bpm": 100.6,
+  "duration": 14.2,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "da/reel_v2_59_det_ene_eller_det_andet.mp4": {
+  "bpm": 134.3,
+  "duration": 17.8,
+  "genre": "phonk",
+  "key": "C"
+ },
+ "da/reel_v2_60_hvorfor_to_faktor.mp4": {
+  "bpm": 145.9,
+  "duration": 14.0,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v2_61_transaktionsovervaagning.mp4": {
+  "bpm": 112.2,
+  "duration": 15.0,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "da/reel_v2_62_lokale_kontooplysninger.mp4": {
+  "bpm": 122.6,
+  "duration": 16.0,
+  "genre": "house",
+  "key": "A#"
+ },
+ "da/reel_v2_63_tre_spoergsmaal_foer_eksport.mp4": {
+  "bpm": 113.1,
+  "duration": 19.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "da/reel_v2_64_pov_ferie_messe.mp4": {
+  "bpm": 138.6,
+  "duration": 12.2,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "da/reel_v2_65_notif_godkendelse.mp4": {
+  "bpm": 91.8,
+  "duration": 10.0,
+  "genre": "reggaeton",
+  "key": "C"
+ },
+ "da/reel_v2_66_myte_dansk_konto_verden.mp4": {
+  "bpm": 85.3,
+  "duration": 13.0,
+  "genre": "lofi",
+  "key": "Am"
+ },
+ "da/reel_v2_67_myte_moeder_papir.mp4": {
+  "bpm": 145.3,
+  "duration": 13.0,
+  "genre": "trap",
+  "key": "A#m"
+ },
+ "da/reel_v2_68_myte_ingen_support.mp4": {
+  "bpm": 100.4,
+  "duration": 13.0,
+  "genre": "synthpop",
+  "key": "D#"
+ },
+ "da/reel_v2_69_quiz_ikke_euro.mp4": {
+  "bpm": 88.5,
+  "duration": 14.4,
+  "genre": "lofi",
+  "key": "Am"
+ },
+ "da/reel_v2_70_quiz_island.mp4": {
+  "bpm": 87.6,
+  "duration": 14.4,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "da/reel_v2_71_quiz_dkk_kode.mp4": {
+  "bpm": 132.5,
+  "duration": 14.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v2_72_pov_iban_kontonummer.mp4": {
+  "bpm": 113.8,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v2_73_modtag_euro_tysk_kunde.mp4": {
+  "bpm": 120.9,
+  "duration": 19.0,
+  "genre": "house",
+  "key": "Am"
+ },
+ "da/reel_v2_74_betal_leverandoer_usa.mp4": {
+  "bpm": 112.9,
+  "duration": 21.2,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v2_75_fejl_privat_konto.mp4": {
+  "bpm": 132.8,
+  "duration": 14.0,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v2_76_dyreste_tastefejl.mp4": {
+  "bpm": 133.0,
+  "duration": 14.4,
+  "genre": "ukg",
+  "key": "E"
+ },
+ "da/reel_v2_77_ansoeg_paa_tid.mp4": {
+  "bpm": 147.5,
+  "duration": 14.0,
+  "genre": "trap",
+  "key": "G#"
+ },
+ "da/reel_v2_78_hvor_mange_valutaer_poll.mp4": {
+  "bpm": 110.4,
+  "duration": 12.2,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "da/reel_v2_79_pov_tre_banker.mp4": {
+  "bpm": 136.1,
+  "duration": 10.6,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "da/reel_v2_80_ny_medarbejder_tjekliste.mp4": {
+  "bpm": 139.7,
+  "duration": 17.8,
+  "genre": "trap",
+  "key": "A#m"
+ },
+ "da/reel_v2_81_udgiftsgraenser_eksempel.mp4": {
+  "bpm": 112.1,
+  "duration": 15.6,
+  "genre": "synthpop",
+  "key": "C#m"
+ },
+ "da/reel_v2_82_notif_fakturaer_betalt.mp4": {
+  "bpm": 130.2,
+  "duration": 9.4,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v2_83_sandt_falsk_swift.mp4": {
+  "bpm": 124.4,
+  "duration": 13.0,
+  "genre": "house",
+  "key": "F#"
+ },
+ "da/reel_v2_84_would_rather_overblik.mp4": {
+  "bpm": 122.8,
+  "duration": 10.0,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "da/reel_v2_85_200_lande_betyder.mp4": {
+  "bpm": 108.0,
+  "duration": 14.6,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "da/reel_v2_86_hvad_er_valutakonto.mp4": {
+  "bpm": 117.0,
+  "duration": 14.8,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "da/reel_v2_87_faktura_til_udlandet.mp4": {
+  "bpm": 139.9,
+  "duration": 17.8,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v2_88_pov_messe_frankfurt.mp4": {
+  "bpm": 131.2,
+  "duration": 11.8,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "da/reel_v2_89_regnr_vs_iban.mp4": {
+  "bpm": 112.9,
+  "duration": 15.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "da/reel_v2_90_quiz_cvr.mp4": {
+  "bpm": 79.9,
+  "duration": 14.4,
+  "genre": "lofi",
+  "key": "A"
+ },
+ "da/reel_v2_91_emoji_valutaquiz.mp4": {
+  "bpm": 96.2,
+  "duration": 16.6,
+  "genre": "reggaeton",
+  "key": "G#m"
+ },
+ "da/reel_v2_92_kursen_skifter.mp4": {
+  "bpm": 144.7,
+  "duration": 10.6,
+  "genre": "trap",
+  "key": "A"
+ },
+ "da/reel_v2_93_lille_firma_stor_verden.mp4": {
+  "bpm": 130.5,
+  "duration": 14.2,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "da/reel_v2_94_fra_ide_til_konto.mp4": {
+  "bpm": 133.0,
+  "duration": 20.0,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v2_95_pov_revisor_glad.mp4": {
+  "bpm": 133.8,
+  "duration": 9.0,
+  "genre": "ukg",
+  "key": "Cm"
+ },
+ "da/reel_v2_96_dos_donts_udland.mp4": {
+  "bpm": 112.7,
+  "duration": 17.8,
+  "genre": "synthpop",
+  "key": "D#m"
+ },
+ "da/reel_v2_97_kvartalstjek.mp4": {
+  "bpm": 125.1,
+  "duration": 19.0,
+  "genre": "house",
+  "key": "C#m"
+ },
+ "da/reel_v2_98_quiz_2fa.mp4": {
+  "bpm": 140.6,
+  "duration": 14.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v2_99_hvorfor_flere_valutaer.mp4": {
+  "bpm": 130.6,
+  "duration": 17.8,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "en/reel_v2_01_hvad_koster_det.mp4": {
+  "bpm": 133.1,
+  "duration": 20.0,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "en/reel_v2_02_would_you_rather.mp4": {
+  "bpm": 120.4,
+  "duration": 15.0,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "en/reel_v2_03_notifikationer.mp4": {
+  "bpm": 106.0,
+  "duration": 9.0,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v2_04_iban_vs_swift.mp4": {
+  "bpm": 91.0,
+  "duration": 22.0,
+  "genre": "reggaeton",
+  "key": "D#"
+ },
+ "en/reel_v2_05_tre_tjek_leverandoer.mp4": {
+  "bpm": 137.0,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v2_06_kunden_betalte_i_dollars.mp4": {
+  "bpm": 133.4,
+  "duration": 15.0,
+  "genre": "phonk",
+  "key": "A#"
+ },
+ "en/reel_v2_07_afvist_ansoegning.mp4": {
+  "bpm": 86.4,
+  "duration": 25.0,
+  "genre": "lofi",
+  "key": "Cm"
+ },
+ "en/reel_v2_08_containeren_del1.mp4": {
+  "bpm": 133.8,
+  "duration": 25.0,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "en/reel_v2_09_fire_trin.mp4": {
+  "bpm": 111.7,
+  "duration": 22.0,
+  "genre": "amapiano",
+  "key": "F#"
+ },
+ "en/reel_v2_100_tre_vaner.mp4": {
+  "bpm": 139.5,
+  "duration": 17.0,
+  "genre": "phonk",
+  "key": "B"
+ },
+ "en/reel_v2_10_74_valutaer_spoergsmaal.mp4": {
+  "bpm": 111.1,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v2_11_gaet_valutaen.mp4": {
+  "bpm": 141.3,
+  "duration": 18.0,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "en/reel_v2_12_valuta_millionaer.mp4": {
+  "bpm": 111.5,
+  "duration": 25.0,
+  "genre": "synthpop",
+  "key": "C#"
+ },
+ "en/reel_v2_13_gaet_landet.mp4": {
+  "bpm": 133.8,
+  "duration": 18.0,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v2_14_venter_paa_banken.mp4": {
+  "bpm": 134.6,
+  "duration": 8.0,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "en/reel_v2_15_valutatips_gone_wrong.mp4": {
+  "bpm": 131.6,
+  "duration": 15.0,
+  "genre": "ukg",
+  "key": "C#m"
+ },
+ "en/reel_v2_16_hvad_er_sepa.mp4": {
+  "bpm": 143.9,
+  "duration": 20.0,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "en/reel_v2_17_betal_kina.mp4": {
+  "bpm": 132.6,
+  "duration": 25.0,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "en/reel_v2_18_to_procent.mp4": {
+  "bpm": 105.0,
+  "duration": 16.0,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "en/reel_v2_19_flere_valutaer.mp4": {
+  "bpm": 129.7,
+  "duration": 20.0,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v2_20_ikke_modtaget.mp4": {
+  "bpm": 90.7,
+  "duration": 18.0,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v2_21_tre_konti_taler.mp4": {
+  "bpm": 128.5,
+  "duration": 16.0,
+  "genre": "phonk",
+  "key": "A"
+ },
+ "en/reel_v2_22_pov_valutaposter.mp4": {
+  "bpm": 132.8,
+  "duration": 10.0,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v2_23_privatkort_udlaeg.mp4": {
+  "bpm": 145.3,
+  "duration": 10.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v2_24_containeren_del2.mp4": {
+  "bpm": 123.4,
+  "duration": 22.0,
+  "genre": "house",
+  "key": "Gm"
+ },
+ "en/reel_v2_25_foerste_kunde_usa.mp4": {
+  "bpm": 125.9,
+  "duration": 20.0,
+  "genre": "house",
+  "key": "A#m"
+ },
+ "en/reel_v2_26_taenk_globalt.mp4": {
+  "bpm": 115.0,
+  "duration": 22.0,
+  "genre": "synthpop",
+  "key": "D"
+ },
+ "en/reel_v2_27_viktor_galleri.mp4": {
+  "bpm": 110.7,
+  "duration": 18.0,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v2_28_se_kursen.mp4": {
+  "bpm": 106.1,
+  "duration": 15.0,
+  "genre": "synthpop",
+  "key": "B"
+ },
+ "en/reel_v2_29_kunder_i_udlandet.mp4": {
+  "bpm": 147.7,
+  "duration": 14.0,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "en/reel_v2_30_dansk_support.mp4": {
+  "bpm": 103.0,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "F"
+ },
+ "en/reel_v2_31_myte_kun_store.mp4": {
+  "bpm": 121.6,
+  "duration": 13.0,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "en/reel_v2_32_sandt_falsk_iban.mp4": {
+  "bpm": 113.6,
+  "duration": 19.0,
+  "genre": "amapiano",
+  "key": "C#"
+ },
+ "en/reel_v2_33_red_flags_faktura.mp4": {
+  "bpm": 91.3,
+  "duration": 17.8,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v2_34_green_flags_setup.mp4": {
+  "bpm": 102.7,
+  "duration": 17.8,
+  "genre": "synthpop",
+  "key": "G#"
+ },
+ "en/reel_v2_35_pov_revisor_bilag.mp4": {
+  "bpm": 123.8,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Cm"
+ },
+ "en/reel_v2_36_gaet_symbolet.mp4": {
+  "bpm": 101.0,
+  "duration": 17.4,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "en/reel_v2_37_swift_kode_laengde.mp4": {
+  "bpm": 138.4,
+  "duration": 14.4,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v2_38_iban_max_laengde.mp4": {
+  "bpm": 110.9,
+  "duration": 14.4,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "en/reel_v2_39_notif_firmakort.mp4": {
+  "bpm": 82.0,
+  "duration": 10.0,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "en/reel_v2_40_hvem_maa_hvad.mp4": {
+  "bpm": 113.3,
+  "duration": 16.4,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v2_41_would_rather_udlaeg.mp4": {
+  "bpm": 113.9,
+  "duration": 12.6,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v2_42_klar_til_ansoegning.mp4": {
+  "bpm": 134.4,
+  "duration": 19.6,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "en/reel_v2_43_pov_kunde_egen_valuta.mp4": {
+  "bpm": 143.9,
+  "duration": 12.2,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "en/reel_v2_44_spotkurs_vs_din_kurs.mp4": {
+  "bpm": 108.9,
+  "duration": 18.2,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v2_45_ordbog_bic.mp4": {
+  "bpm": 113.1,
+  "duration": 15.8,
+  "genre": "synthpop",
+  "key": "Gm"
+ },
+ "en/reel_v2_46_ordbog_valutamargin.mp4": {
+  "bpm": 82.5,
+  "duration": 15.4,
+  "genre": "lofi",
+  "key": "A"
+ },
+ "en/reel_v2_47_ordbog_kyc.mp4": {
+  "bpm": 120.2,
+  "duration": 15.8,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "en/reel_v2_48_tegn_paa_svindel.mp4": {
+  "bpm": 134.9,
+  "duration": 19.0,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "en/reel_v2_49_gaet_landet_ungarn.mp4": {
+  "bpm": 132.5,
+  "duration": 17.2,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "en/reel_v2_50_gaet_landet_sydafrika.mp4": {
+  "bpm": 122.4,
+  "duration": 17.2,
+  "genre": "house",
+  "key": "C#"
+ },
+ "en/reel_v2_51_gaet_valutaen_brasilien.mp4": {
+  "bpm": 96.9,
+  "duration": 17.2,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "en/reel_v2_52_sandt_falsk_sepa.mp4": {
+  "bpm": 123.8,
+  "duration": 18.2,
+  "genre": "house",
+  "key": "Am"
+ },
+ "en/reel_v2_53_pov_find_betaling.mp4": {
+  "bpm": 129.4,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "en/reel_v2_54_dobbeltveksling_eksempel.mp4": {
+  "bpm": 145.0,
+  "duration": 16.8,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "en/reel_v2_55_dag_med_fire_valutaer.mp4": {
+  "bpm": 100.4,
+  "duration": 18.4,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "en/reel_v2_56_kan_jeg_ansoege_med_pas.mp4": {
+  "bpm": 93.0,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v2_57_hvor_lang_tid.mp4": {
+  "bpm": 148.6,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "en/reel_v2_58_forkert_valuta.mp4": {
+  "bpm": 113.2,
+  "duration": 14.2,
+  "genre": "synthpop",
+  "key": "F#m"
+ },
+ "en/reel_v2_59_det_ene_eller_det_andet.mp4": {
+  "bpm": 141.7,
+  "duration": 17.8,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v2_60_hvorfor_to_faktor.mp4": {
+  "bpm": 145.8,
+  "duration": 14.0,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v2_61_transaktionsovervaagning.mp4": {
+  "bpm": 93.0,
+  "duration": 15.0,
+  "genre": "reggaeton",
+  "key": "A"
+ },
+ "en/reel_v2_62_lokale_kontooplysninger.mp4": {
+  "bpm": 100.0,
+  "duration": 16.0,
+  "genre": "synthpop",
+  "key": "A"
+ },
+ "en/reel_v2_63_tre_spoergsmaal_foer_eksport.mp4": {
+  "bpm": 146.3,
+  "duration": 19.0,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "en/reel_v2_64_pov_ferie_messe.mp4": {
+  "bpm": 123.8,
+  "duration": 12.2,
+  "genre": "house",
+  "key": "G"
+ },
+ "en/reel_v2_65_notif_godkendelse.mp4": {
+  "bpm": 149.6,
+  "duration": 10.0,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v2_66_myte_dansk_konto_verden.mp4": {
+  "bpm": 138.5,
+  "duration": 13.0,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "en/reel_v2_67_myte_moeder_papir.mp4": {
+  "bpm": 129.0,
+  "duration": 13.0,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v2_68_myte_ingen_support.mp4": {
+  "bpm": 122.5,
+  "duration": 13.0,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "en/reel_v2_69_quiz_ikke_euro.mp4": {
+  "bpm": 110.8,
+  "duration": 14.4,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "en/reel_v2_70_quiz_island.mp4": {
+  "bpm": 129.8,
+  "duration": 14.4,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "en/reel_v2_71_quiz_dkk_kode.mp4": {
+  "bpm": 118.0,
+  "duration": 14.4,
+  "genre": "synthpop",
+  "key": "B"
+ },
+ "en/reel_v2_72_pov_iban_kontonummer.mp4": {
+  "bpm": 123.7,
+  "duration": 14.0,
+  "genre": "house",
+  "key": "C"
+ },
+ "en/reel_v2_73_modtag_euro_tysk_kunde.mp4": {
+  "bpm": 81.0,
+  "duration": 19.0,
+  "genre": "lofi",
+  "key": "Fm"
+ },
+ "en/reel_v2_74_betal_leverandoer_usa.mp4": {
+  "bpm": 139.6,
+  "duration": 21.2,
+  "genre": "phonk",
+  "key": "Bm"
+ },
+ "en/reel_v2_75_fejl_privat_konto.mp4": {
+  "bpm": 84.1,
+  "duration": 14.0,
+  "genre": "lofi",
+  "key": "F#m"
+ },
+ "en/reel_v2_76_dyreste_tastefejl.mp4": {
+  "bpm": 124.4,
+  "duration": 14.4,
+  "genre": "house",
+  "key": "Em"
+ },
+ "en/reel_v2_77_ansoeg_paa_tid.mp4": {
+  "bpm": 112.4,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v2_78_hvor_mange_valutaer_poll.mp4": {
+  "bpm": 92.6,
+  "duration": 12.2,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "en/reel_v2_79_pov_tre_banker.mp4": {
+  "bpm": 121.9,
+  "duration": 10.6,
+  "genre": "house",
+  "key": "D#m"
+ },
+ "en/reel_v2_80_ny_medarbejder_tjekliste.mp4": {
+  "bpm": 82.2,
+  "duration": 17.8,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "en/reel_v2_81_udgiftsgraenser_eksempel.mp4": {
+  "bpm": 94.3,
+  "duration": 15.6,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "en/reel_v2_82_notif_fakturaer_betalt.mp4": {
+  "bpm": 80.7,
+  "duration": 9.4,
+  "genre": "lofi",
+  "key": "B"
+ },
+ "en/reel_v2_83_sandt_falsk_swift.mp4": {
+  "bpm": 148.2,
+  "duration": 13.0,
+  "genre": "trap",
+  "key": "G"
+ },
+ "en/reel_v2_84_would_rather_overblik.mp4": {
+  "bpm": 94.5,
+  "duration": 10.0,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v2_85_200_lande_betyder.mp4": {
+  "bpm": 124.9,
+  "duration": 14.6,
+  "genre": "house",
+  "key": "A"
+ },
+ "en/reel_v2_86_hvad_er_valutakonto.mp4": {
+  "bpm": 79.2,
+  "duration": 14.8,
+  "genre": "lofi",
+  "key": "F#m"
+ },
+ "en/reel_v2_87_faktura_til_udlandet.mp4": {
+  "bpm": 102.3,
+  "duration": 17.8,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "en/reel_v2_88_pov_messe_frankfurt.mp4": {
+  "bpm": 92.4,
+  "duration": 11.8,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v2_89_regnr_vs_iban.mp4": {
+  "bpm": 142.7,
+  "duration": 15.0,
+  "genre": "trap",
+  "key": "C"
+ },
+ "en/reel_v2_90_quiz_cvr.mp4": {
+  "bpm": 122.2,
+  "duration": 14.4,
+  "genre": "house",
+  "key": "A"
+ },
+ "en/reel_v2_91_emoji_valutaquiz.mp4": {
+  "bpm": 86.8,
+  "duration": 16.6,
+  "genre": "lofi",
+  "key": "C#"
+ },
+ "en/reel_v2_92_kursen_skifter.mp4": {
+  "bpm": 123.1,
+  "duration": 10.6,
+  "genre": "house",
+  "key": "Em"
+ },
+ "en/reel_v2_93_lille_firma_stor_verden.mp4": {
+  "bpm": 145.7,
+  "duration": 14.2,
+  "genre": "trap",
+  "key": "F#"
+ },
+ "en/reel_v2_94_fra_ide_til_konto.mp4": {
+  "bpm": 132.9,
+  "duration": 20.0,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "en/reel_v2_95_pov_revisor_glad.mp4": {
+  "bpm": 110.2,
+  "duration": 9.0,
+  "genre": "amapiano",
+  "key": "D"
+ },
+ "en/reel_v2_96_dos_donts_udland.mp4": {
+  "bpm": 112.1,
+  "duration": 17.8,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "en/reel_v2_97_kvartalstjek.mp4": {
+  "bpm": 90.5,
+  "duration": 19.0,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "en/reel_v2_98_quiz_2fa.mp4": {
+  "bpm": 131.6,
+  "duration": 14.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v2_99_hvorfor_flere_valutaer.mp4": {
+  "bpm": 113.5,
+  "duration": 17.8,
+  "genre": "amapiano",
+  "key": "Cm"
+ }
+}
