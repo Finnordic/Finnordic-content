@@ -1,0 +1,4802 @@
+{
+ "da/reel_v3_001_valutaquiz_japan.mp4": {
+  "bpm": 133.9,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "da/reel_v3_002_valutaquiz_switzerland.mp4": {
+  "bpm": 137.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "da/reel_v3_003_valutaquiz_poland.mp4": {
+  "bpm": 112.4,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "da/reel_v3_004_valutaquiz_czechia.mp4": {
+  "bpm": 131.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "da/reel_v3_005_valutaquiz_hungary.mp4": {
+  "bpm": 136.5,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "G#m"
+ },
+ "da/reel_v3_006_valutaquiz_romania.mp4": {
+  "bpm": 79.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "C#m"
+ },
+ "da/reel_v3_007_valutaquiz_sweden.mp4": {
+  "bpm": 131.3,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "da/reel_v3_008_valutaquiz_norway.mp4": {
+  "bpm": 95.7,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_009_valutaquiz_iceland.mp4": {
+  "bpm": 141.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "da/reel_v3_010_valutaquiz_the_uk.mp4": {
+  "bpm": 96.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v3_011_valutaquiz_the_usa.mp4": {
+  "bpm": 92.7,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "da/reel_v3_012_valutaquiz_canada.mp4": {
+  "bpm": 143.3,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v3_013_valutaquiz_mexico.mp4": {
+  "bpm": 133.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_014_valutaquiz_brazil.mp4": {
+  "bpm": 92.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v3_015_valutaquiz_argentina.mp4": {
+  "bpm": 144.9,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "da/reel_v3_016_valutaquiz_chile.mp4": {
+  "bpm": 149.1,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "da/reel_v3_017_valutaquiz_colombia.mp4": {
+  "bpm": 109.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "D#m"
+ },
+ "da/reel_v3_018_valutaquiz_peru.mp4": {
+  "bpm": 94.2,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "G#m"
+ },
+ "da/reel_v3_019_valutaquiz_south_africa.mp4": {
+  "bpm": 136.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "da/reel_v3_020_valutaquiz_nigeria.mp4": {
+  "bpm": 107.4,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "da/reel_v3_021_valutaquiz_kenya.mp4": {
+  "bpm": 131.7,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "da/reel_v3_022_valutaquiz_egypt.mp4": {
+  "bpm": 96.1,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_023_valutaquiz_morocco.mp4": {
+  "bpm": 120.3,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "F#m"
+ },
+ "da/reel_v3_024_valutaquiz_turkiye.mp4": {
+  "bpm": 90.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#m"
+ },
+ "da/reel_v3_025_valutaquiz_israel.mp4": {
+  "bpm": 95.4,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v3_026_valutaquiz_the_uae.mp4": {
+  "bpm": 92.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "da/reel_v3_027_valutaquiz_saudi_arabia.mp4": {
+  "bpm": 110.0,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "D"
+ },
+ "da/reel_v3_028_valutaquiz_qatar.mp4": {
+  "bpm": 92.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "da/reel_v3_029_valutaquiz_india.mp4": {
+  "bpm": 78.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "C#"
+ },
+ "da/reel_v3_030_valutaquiz_pakistan.mp4": {
+  "bpm": 125.1,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "D#m"
+ },
+ "da/reel_v3_031_valutaquiz_china.mp4": {
+  "bpm": 148.6,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "da/reel_v3_032_valutaquiz_hong_kong.mp4": {
+  "bpm": 103.6,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "da/reel_v3_033_valutaquiz_singapore.mp4": {
+  "bpm": 111.6,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#"
+ },
+ "da/reel_v3_034_valutaquiz_malaysia.mp4": {
+  "bpm": 133.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_035_valutaquiz_thailand.mp4": {
+  "bpm": 139.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "da/reel_v3_036_valutaquiz_vietnam.mp4": {
+  "bpm": 133.2,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_037_valutaquiz_indonesia.mp4": {
+  "bpm": 112.5,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "A"
+ },
+ "da/reel_v3_038_valutaquiz_the_philippines.mp4": {
+  "bpm": 124.7,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "B"
+ },
+ "da/reel_v3_039_valutaquiz_south_korea.mp4": {
+  "bpm": 145.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v3_040_valutaquiz_australia.mp4": {
+  "bpm": 130.6,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v3_041_valutaquiz_new_zealand.mp4": {
+  "bpm": 139.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "da/reel_v3_042_valutaquiz_ukraine.mp4": {
+  "bpm": 81.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "da/reel_v3_043_valutaquiz_serbia.mp4": {
+  "bpm": 123.5,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "da/reel_v3_044_valutaquiz_georgia.mp4": {
+  "bpm": 96.2,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "da/reel_v3_045_valutaquiz_kazakhstan.mp4": {
+  "bpm": 83.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "da/reel_v3_046_valutaquiz_ghana.mp4": {
+  "bpm": 79.0,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "D#m"
+ },
+ "da/reel_v3_047_valutaquiz_bangladesh.mp4": {
+  "bpm": 95.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "da/reel_v3_048_valutaquiz_taiwan.mp4": {
+  "bpm": 113.5,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "da/reel_v3_049_valutaquiz_ethiopia.mp4": {
+  "bpm": 93.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#m"
+ },
+ "da/reel_v3_050_valutaquiz_guatemala.mp4": {
+  "bpm": 138.2,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "da/reel_v3_051_valutaquiz_costa_rica.mp4": {
+  "bpm": 114.0,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "da/reel_v3_052_valutaquiz_paraguay.mp4": {
+  "bpm": 84.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "da/reel_v3_053_valutaquiz_bolivia.mp4": {
+  "bpm": 125.1,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Em"
+ },
+ "da/reel_v3_054_valutaquiz_botswana.mp4": {
+  "bpm": 133.0,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v3_055_valutaquiz_laos.mp4": {
+  "bpm": 92.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_056_valutaquiz_cambodia.mp4": {
+  "bpm": 128.6,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "da/reel_v3_057_valutaquiz_mongolia.mp4": {
+  "bpm": 143.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "da/reel_v3_058_valutaquiz_albania.mp4": {
+  "bpm": 135.4,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "da/reel_v3_059_valutaquiz_north_macedonia.mp4": {
+  "bpm": 130.8,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "G#"
+ },
+ "da/reel_v3_060_valutaquiz_armenia.mp4": {
+  "bpm": 131.0,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "da/reel_v3_061_kodequiz_usd.mp4": {
+  "bpm": 131.5,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "da/reel_v3_062_kodequiz_cad.mp4": {
+  "bpm": 125.5,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G#"
+ },
+ "da/reel_v3_063_kodequiz_mxn.mp4": {
+  "bpm": 103.7,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A#m"
+ },
+ "da/reel_v3_064_kodequiz_brl.mp4": {
+  "bpm": 132.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "da/reel_v3_065_kodequiz_ars.mp4": {
+  "bpm": 132.5,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v3_066_kodequiz_clp.mp4": {
+  "bpm": 87.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "da/reel_v3_067_kodequiz_cop.mp4": {
+  "bpm": 100.5,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "da/reel_v3_068_kodequiz_pen.mp4": {
+  "bpm": 111.7,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "da/reel_v3_069_kodequiz_zar.mp4": {
+  "bpm": 120.7,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "D#"
+ },
+ "da/reel_v3_070_kodequiz_ngn.mp4": {
+  "bpm": 109.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "da/reel_v3_071_kodequiz_kes.mp4": {
+  "bpm": 128.3,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "da/reel_v3_072_kodequiz_egp.mp4": {
+  "bpm": 144.3,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_073_kodequiz_mad.mp4": {
+  "bpm": 140.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_074_kodequiz_try.mp4": {
+  "bpm": 125.7,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "E"
+ },
+ "da/reel_v3_075_kodequiz_ils.mp4": {
+  "bpm": 116.9,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "da/reel_v3_076_kodequiz_aed.mp4": {
+  "bpm": 93.6,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D"
+ },
+ "da/reel_v3_077_kodequiz_sar.mp4": {
+  "bpm": 110.9,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "D#"
+ },
+ "da/reel_v3_078_kodequiz_qar.mp4": {
+  "bpm": 132.8,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Dm"
+ },
+ "da/reel_v3_079_kodequiz_inr.mp4": {
+  "bpm": 93.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C"
+ },
+ "da/reel_v3_080_kodequiz_pkr.mp4": {
+  "bpm": 121.6,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "C#"
+ },
+ "da/reel_v3_081_kodequiz_cny.mp4": {
+  "bpm": 133.4,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "C#m"
+ },
+ "da/reel_v3_082_kodequiz_hkd.mp4": {
+  "bpm": 130.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v3_083_kodequiz_sgd.mp4": {
+  "bpm": 79.1,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "da/reel_v3_084_kodequiz_myr.mp4": {
+  "bpm": 147.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_085_kodequiz_thb.mp4": {
+  "bpm": 131.2,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v3_086_kodequiz_vnd.mp4": {
+  "bpm": 138.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "B"
+ },
+ "da/reel_v3_087_kodequiz_idr.mp4": {
+  "bpm": 140.0,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_088_kodequiz_php.mp4": {
+  "bpm": 80.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Em"
+ },
+ "da/reel_v3_089_kodequiz_krw.mp4": {
+  "bpm": 132.3,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "da/reel_v3_090_kodequiz_aud.mp4": {
+  "bpm": 96.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_091_kodequiz_nzd.mp4": {
+  "bpm": 130.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v3_092_kodequiz_uah.mp4": {
+  "bpm": 111.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v3_093_kodequiz_rsd.mp4": {
+  "bpm": 81.8,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Cm"
+ },
+ "da/reel_v3_094_kodequiz_gel.mp4": {
+  "bpm": 90.6,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "da/reel_v3_095_kodequiz_kzt.mp4": {
+  "bpm": 130.2,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "D"
+ },
+ "da/reel_v3_096_kodequiz_ghs.mp4": {
+  "bpm": 121.8,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "A#m"
+ },
+ "da/reel_v3_097_kodequiz_bdt.mp4": {
+  "bpm": 137.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v3_098_kodequiz_twd.mp4": {
+  "bpm": 143.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "C"
+ },
+ "da/reel_v3_099_kodequiz_etb.mp4": {
+  "bpm": 139.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "da/reel_v3_100_kodequiz_gtq.mp4": {
+  "bpm": 146.3,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v3_101_landequiz_hungary.mp4": {
+  "bpm": 122.6,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "A#"
+ },
+ "da/reel_v3_102_landequiz_poland.mp4": {
+  "bpm": 113.7,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v3_103_landequiz_south_africa.mp4": {
+  "bpm": 147.9,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F#m"
+ },
+ "da/reel_v3_104_landequiz_thailand.mp4": {
+  "bpm": 113.1,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "da/reel_v3_105_landequiz_nigeria.mp4": {
+  "bpm": 106.4,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "D"
+ },
+ "da/reel_v3_106_landequiz_ghana.mp4": {
+  "bpm": 92.1,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "da/reel_v3_107_landequiz_georgia.mp4": {
+  "bpm": 112.9,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G"
+ },
+ "da/reel_v3_108_landequiz_kazakhstan.mp4": {
+  "bpm": 110.4,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Bm"
+ },
+ "da/reel_v3_109_landequiz_ukraine.mp4": {
+  "bpm": 89.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "C#m"
+ },
+ "da/reel_v3_110_landequiz_indonesia.mp4": {
+  "bpm": 113.7,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#"
+ },
+ "da/reel_v3_111_landequiz_malaysia.mp4": {
+  "bpm": 141.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "da/reel_v3_112_landequiz_vietnam.mp4": {
+  "bpm": 85.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "da/reel_v3_113_landequiz_brazil.mp4": {
+  "bpm": 140.0,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "da/reel_v3_114_landequiz_peru.mp4": {
+  "bpm": 130.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "B"
+ },
+ "da/reel_v3_115_landequiz_bangladesh.mp4": {
+  "bpm": 130.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "da/reel_v3_116_landequiz_ethiopia.mp4": {
+  "bpm": 131.0,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_117_landequiz_guatemala.mp4": {
+  "bpm": 130.4,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_118_landequiz_costa_rica.mp4": {
+  "bpm": 149.2,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_119_landequiz_paraguay.mp4": {
+  "bpm": 89.9,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "da/reel_v3_120_landequiz_bolivia.mp4": {
+  "bpm": 85.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "D"
+ },
+ "da/reel_v3_121_landequiz_botswana.mp4": {
+  "bpm": 131.0,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "C"
+ },
+ "da/reel_v3_122_landequiz_laos.mp4": {
+  "bpm": 139.5,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#"
+ },
+ "da/reel_v3_123_landequiz_cambodia.mp4": {
+  "bpm": 133.8,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "F#"
+ },
+ "da/reel_v3_124_landequiz_mongolia.mp4": {
+  "bpm": 133.4,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "G"
+ },
+ "da/reel_v3_125_landequiz_albania.mp4": {
+  "bpm": 136.2,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v3_126_landequiz_north_macedonia.mp4": {
+  "bpm": 136.0,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "da/reel_v3_127_landequiz_armenia.mp4": {
+  "bpm": 133.2,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_128_landequiz_honduras.mp4": {
+  "bpm": 123.2,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "C#m"
+ },
+ "da/reel_v3_129_landequiz_nicaragua.mp4": {
+  "bpm": 88.8,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "da/reel_v3_130_landequiz_myanmar.mp4": {
+  "bpm": 85.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "da/reel_v3_131_landequiz_israel.mp4": {
+  "bpm": 110.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "C#m"
+ },
+ "da/reel_v3_132_landequiz_south_korea.mp4": {
+  "bpm": 87.0,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#m"
+ },
+ "da/reel_v3_133_landequiz_japan.mp4": {
+  "bpm": 104.5,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "B"
+ },
+ "da/reel_v3_134_landequiz_czechia.mp4": {
+  "bpm": 101.3,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A#m"
+ },
+ "da/reel_v3_135_landequiz_romania.mp4": {
+  "bpm": 80.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "G#"
+ },
+ "da/reel_v3_136_symbolquiz_inr.mp4": {
+  "bpm": 115.3,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "da/reel_v3_137_symbolquiz_krw.mp4": {
+  "bpm": 116.1,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "da/reel_v3_138_symbolquiz_try.mp4": {
+  "bpm": 95.7,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "da/reel_v3_139_symbolquiz_ils.mp4": {
+  "bpm": 110.6,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "da/reel_v3_140_symbolquiz_vnd.mp4": {
+  "bpm": 96.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Cm"
+ },
+ "da/reel_v3_141_symbolquiz_thb.mp4": {
+  "bpm": 128.8,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "B"
+ },
+ "da/reel_v3_142_symbolquiz_php.mp4": {
+  "bpm": 111.6,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "da/reel_v3_143_symbolquiz_ngn.mp4": {
+  "bpm": 110.3,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "da/reel_v3_144_symbolquiz_uah.mp4": {
+  "bpm": 131.0,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v3_145_symbolquiz_kzt.mp4": {
+  "bpm": 112.0,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "da/reel_v3_146_symbolquiz_gel.mp4": {
+  "bpm": 89.6,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#m"
+ },
+ "da/reel_v3_147_symbolquiz_brl.mp4": {
+  "bpm": 139.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F"
+ },
+ "da/reel_v3_148_symbolquiz_pln.mp4": {
+  "bpm": 90.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "da/reel_v3_149_symbolquiz_czk.mp4": {
+  "bpm": 92.1,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "da/reel_v3_150_symbolquiz_huf.mp4": {
+  "bpm": 146.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Em"
+ },
+ "da/reel_v3_151_symbolquiz_gbp.mp4": {
+  "bpm": 89.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "C#m"
+ },
+ "da/reel_v3_152_euro_tf_croatia.mp4": {
+  "bpm": 112.8,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "da/reel_v3_153_euro_tf_switzerland.mp4": {
+  "bpm": 128.7,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "da/reel_v3_154_euro_tf_montenegro.mp4": {
+  "bpm": 133.0,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "F"
+ },
+ "da/reel_v3_155_euro_tf_sweden.mp4": {
+  "bpm": 141.8,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "da/reel_v3_156_euro_tf_estonia.mp4": {
+  "bpm": 110.1,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "da/reel_v3_157_euro_tf_poland.mp4": {
+  "bpm": 134.5,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v3_158_euro_tf_kosovo.mp4": {
+  "bpm": 94.9,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "da/reel_v3_159_euro_tf_czechia.mp4": {
+  "bpm": 124.1,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "A#m"
+ },
+ "da/reel_v3_160_euro_tf_latvia.mp4": {
+  "bpm": 123.1,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "da/reel_v3_161_euro_tf_norway.mp4": {
+  "bpm": 133.3,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_162_euro_tf_lithuania.mp4": {
+  "bpm": 84.6,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "B"
+ },
+ "da/reel_v3_163_euro_tf_hungary.mp4": {
+  "bpm": 81.6,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "A"
+ },
+ "da/reel_v3_164_euro_tf_slovakia.mp4": {
+  "bpm": 141.5,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "da/reel_v3_165_euro_tf_the_uk.mp4": {
+  "bpm": 111.4,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "da/reel_v3_166_euro_tf_slovenia.mp4": {
+  "bpm": 149.0,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "A#m"
+ },
+ "da/reel_v3_167_euro_tf_denmark.mp4": {
+  "bpm": 123.6,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "G"
+ },
+ "da/reel_v3_168_euro_tf_malta.mp4": {
+  "bpm": 142.8,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "A#"
+ },
+ "da/reel_v3_169_euro_tf_romania.mp4": {
+  "bpm": 92.7,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "da/reel_v3_170_euro_tf_cyprus.mp4": {
+  "bpm": 111.9,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "F"
+ },
+ "da/reel_v3_171_euro_tf_iceland.mp4": {
+  "bpm": 93.7,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "da/reel_v3_172_euro_tf_andorra.mp4": {
+  "bpm": 111.7,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "F#"
+ },
+ "da/reel_v3_173_euro_tf_serbia.mp4": {
+  "bpm": 130.7,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "da/reel_v3_174_euro_tf_san_marino.mp4": {
+  "bpm": 93.9,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "D#"
+ },
+ "da/reel_v3_175_euro_tf_liechtenstein.mp4": {
+  "bpm": 96.3,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "da/reel_v3_176_euro_tf_finland.mp4": {
+  "bpm": 81.0,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "da/reel_v3_177_euro_tf_albania.mp4": {
+  "bpm": 115.2,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "da/reel_v3_178_euro_tf_monaco.mp4": {
+  "bpm": 85.9,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "Cm"
+ },
+ "da/reel_v3_179_euro_tf_turkiye.mp4": {
+  "bpm": 94.6,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "da/reel_v3_180_euro_tf_vatican_city.mp4": {
+  "bpm": 94.8,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "da/reel_v3_181_euro_tf_greenland.mp4": {
+  "bpm": 110.9,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v3_182_ordbog_iban.mp4": {
+  "bpm": 145.1,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_183_ordbog_bic.mp4": {
+  "bpm": 114.0,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "da/reel_v3_184_ordbog_sepa.mp4": {
+  "bpm": 149.6,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Em"
+ },
+ "da/reel_v3_185_ordbog_swift.mp4": {
+  "bpm": 135.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v3_186_ordbog_cvr.mp4": {
+  "bpm": 93.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "da/reel_v3_187_ordbog_kyc.mp4": {
+  "bpm": 91.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Am"
+ },
+ "da/reel_v3_188_ordbog_aml.mp4": {
+  "bpm": 133.6,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "E"
+ },
+ "da/reel_v3_189_ordbog_fx.mp4": {
+  "bpm": 131.5,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "da/reel_v3_190_ordbog_vat.mp4": {
+  "bpm": 143.2,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#"
+ },
+ "da/reel_v3_191_ordbog_b2b.mp4": {
+  "bpm": 138.2,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F#"
+ },
+ "da/reel_v3_192_ordbog_kpi.mp4": {
+  "bpm": 93.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "da/reel_v3_193_ordbog_roi.mp4": {
+  "bpm": 138.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v3_194_ordbog_p_l.mp4": {
+  "bpm": 145.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_195_ordbog_ebitda.mp4": {
+  "bpm": 125.4,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G"
+ },
+ "da/reel_v3_196_ordbog_pin.mp4": {
+  "bpm": 134.4,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "da/reel_v3_197_ordbog_2fa.mp4": {
+  "bpm": 133.2,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_198_ordbog_saas.mp4": {
+  "bpm": 120.4,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "da/reel_v3_199_ordbog_api.mp4": {
+  "bpm": 138.3,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "da/reel_v3_200_ordbog_aps.mp4": {
+  "bpm": 142.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "A"
+ },
+ "da/reel_v3_201_ordbog_eori.mp4": {
+  "bpm": 138.2,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "C"
+ },
+ "da/reel_v3_202_ordbog_cfo.mp4": {
+  "bpm": 145.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_203_ordbog_atm.mp4": {
+  "bpm": 117.9,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "D#m"
+ },
+ "da/reel_v3_204_ordbog_ocr.mp4": {
+  "bpm": 122.9,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G#"
+ },
+ "da/reel_v3_205_ordbog_eur.mp4": {
+  "bpm": 136.5,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "da/reel_v3_206_ordbog_mcc.mp4": {
+  "bpm": 122.6,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G"
+ },
+ "da/reel_v3_207_wyr_tre_banker.mp4": {
+  "bpm": 97.9,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "da/reel_v3_208_wyr_bankmode.mp4": {
+  "bpm": 138.7,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_209_wyr_udlaeg.mp4": {
+  "bpm": 112.0,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v3_210_wyr_regneark.mp4": {
+  "bpm": 89.9,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "da/reel_v3_211_wyr_dobbeltveksling.mp4": {
+  "bpm": 149.1,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_212_wyr_bilag_maaned.mp4": {
+  "bpm": 82.1,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "G#m"
+ },
+ "da/reel_v3_213_wyr_kort_alle.mp4": {
+  "bpm": 122.4,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "D#m"
+ },
+ "da/reel_v3_214_wyr_kunde_usd.mp4": {
+  "bpm": 97.1,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "da/reel_v3_215_wyr_passwords.mp4": {
+  "bpm": 144.9,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "da/reel_v3_216_wyr_sms_kode.mp4": {
+  "bpm": 87.6,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "da/reel_v3_217_wyr_gaet_kurs.mp4": {
+  "bpm": 132.2,
+  "duration": 12.0,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "da/reel_v3_218_wyr_mail_kunde.mp4": {
+  "bpm": 149.6,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_219_wyr_eksport_maned.mp4": {
+  "bpm": 132.5,
+  "duration": 12.0,
+  "genre": "ukg",
+  "key": "C#m"
+ },
+ "da/reel_v3_220_wyr_kaffe_ansog.mp4": {
+  "bpm": 86.4,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "da/reel_v3_221_wyr_mandag_fredag.mp4": {
+  "bpm": 112.9,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "da/reel_v3_222_wyr_raadgiver.mp4": {
+  "bpm": 83.7,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "Am"
+ },
+ "da/reel_v3_223_wyr_sepa_swift.mp4": {
+  "bpm": 124.7,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "A#"
+ },
+ "da/reel_v3_224_wyr_graense_frihed.mp4": {
+  "bpm": 90.1,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "da/reel_v3_225_wyr_maanedsluk.mp4": {
+  "bpm": 95.4,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "da/reel_v3_226_wyr_svensk_kunde.mp4": {
+  "bpm": 144.8,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_227_wyr_alarm.mp4": {
+  "bpm": 112.6,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "da/reel_v3_228_wyr_freelancer.mp4": {
+  "bpm": 93.6,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "F#m"
+ },
+ "da/reel_v3_229_wyr_ferie.mp4": {
+  "bpm": 138.8,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_230_wyr_naeste_marked.mp4": {
+  "bpm": 91.6,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "D#"
+ },
+ "da/reel_v3_231_wyr_revisor_ring.mp4": {
+  "bpm": 130.4,
+  "duration": 12.0,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v3_232_wyr_onboarding.mp4": {
+  "bpm": 125.7,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "A"
+ },
+ "da/reel_v3_233_wyr_valuta_sparegris.mp4": {
+  "bpm": 97.5,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "G#m"
+ },
+ "da/reel_v3_234_wyr_fakturakaos.mp4": {
+  "bpm": 82.1,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "da/reel_v3_235_wyr_tidsforskel.mp4": {
+  "bpm": 138.1,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "da/reel_v3_236_wyr_adgang_ex.mp4": {
+  "bpm": 116.4,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "da/reel_v3_237_wyr_papir.mp4": {
+  "bpm": 81.0,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "da/reel_v3_238_wyr_10min_10dage.mp4": {
+  "bpm": 148.5,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "da/reel_v3_239_wyr_blind_betaling.mp4": {
+  "bpm": 123.8,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "da/reel_v3_240_wyr_kunde_200.mp4": {
+  "bpm": 94.1,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "Cm"
+ },
+ "da/reel_v3_241_myte_bank_mode.mp4": {
+  "bpm": 120.5,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "A#m"
+ },
+ "da/reel_v3_242_myte_dkk_nok.mp4": {
+  "bpm": 130.5,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Cm"
+ },
+ "da/reel_v3_243_myte_iban_hemmelig.mp4": {
+  "bpm": 129.3,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v3_244_myte_swift_eu.mp4": {
+  "bpm": 84.1,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "da/reel_v3_245_myte_firmakort_tillid.mp4": {
+  "bpm": 125.3,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "F"
+ },
+ "da/reel_v3_246_myte_2fa_besvaer.mp4": {
+  "bpm": 85.4,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "C#m"
+ },
+ "da/reel_v3_247_myte_kurs_ens.mp4": {
+  "bpm": 130.7,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_248_myte_gebyr_alt.mp4": {
+  "bpm": 125.7,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "F#"
+ },
+ "da/reel_v3_249_myte_smaa_virk.mp4": {
+  "bpm": 113.4,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "da/reel_v3_250_myte_bogfoering_manuelt.mp4": {
+  "bpm": 137.8,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "da/reel_v3_251_myte_realtid_luksus.mp4": {
+  "bpm": 145.6,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "da/reel_v3_252_myte_udenlandsk_ejer.mp4": {
+  "bpm": 129.6,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v3_253_myte_kyc_mistanke.mp4": {
+  "bpm": 100.6,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "F#m"
+ },
+ "da/reel_v3_254_myte_alle_ser_alt.mp4": {
+  "bpm": 104.0,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "da/reel_v3_255_myte_euro_sepa.mp4": {
+  "bpm": 105.7,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "da/reel_v3_256_myte_valuta_spekulation.mp4": {
+  "bpm": 106.3,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "da/reel_v3_257_myte_mobil_usikker.mp4": {
+  "bpm": 135.3,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "C#"
+ },
+ "da/reel_v3_258_myte_skift_svaert.mp4": {
+  "bpm": 110.9,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "da/reel_v3_259_myte_kort_kun_chef.mp4": {
+  "bpm": 88.2,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "C"
+ },
+ "da/reel_v3_260_myte_valuta_konto_dyr.mp4": {
+  "bpm": 131.1,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "da/reel_v3_261_myte_iban_dk_18.mp4": {
+  "bpm": 95.9,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "da/reel_v3_262_myte_bilag_senere.mp4": {
+  "bpm": 123.0,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Fm"
+ },
+ "da/reel_v3_263_myte_svindel_kun_store.mp4": {
+  "bpm": 130.4,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "da/reel_v3_264_myte_200_lande_overkill.mp4": {
+  "bpm": 81.4,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "C"
+ },
+ "da/reel_v3_265_myte_hurtig_ikke_grundig.mp4": {
+  "bpm": 132.7,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "da/reel_v3_266_myte_overblik_regneark.mp4": {
+  "bpm": 133.6,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_267_myte_eur_til_alle.mp4": {
+  "bpm": 141.0,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_268_myte_kurs_fast.mp4": {
+  "bpm": 90.6,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "da/reel_v3_269_myte_adgang_engang.mp4": {
+  "bpm": 122.9,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "da/reel_v3_270_myte_konto_kun_dk.mp4": {
+  "bpm": 131.9,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Dm"
+ },
+ "da/reel_v3_271_pov_faktura_eur.mp4": {
+  "bpm": 147.9,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "A"
+ },
+ "da/reel_v3_272_pov_kort_afvist.mp4": {
+  "bpm": 139.9,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "C"
+ },
+ "da/reel_v3_273_pov_revisor_mail.mp4": {
+  "bpm": 132.4,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "da/reel_v3_274_pov_betaling_ind.mp4": {
+  "bpm": 111.0,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "da/reel_v3_275_pov_ny_kunde_japan.mp4": {
+  "bpm": 86.1,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "C"
+ },
+ "da/reel_v3_276_pov_mandag_morgen.mp4": {
+  "bpm": 124.1,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "F"
+ },
+ "da/reel_v3_277_pov_medarbejder_kort.mp4": {
+  "bpm": 112.2,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "G"
+ },
+ "da/reel_v3_278_pov_svindel_sms.mp4": {
+  "bpm": 115.2,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "da/reel_v3_279_pov_ny_iban_mail.mp4": {
+  "bpm": 103.1,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "A#m"
+ },
+ "da/reel_v3_280_pov_aarsafslutning.mp4": {
+  "bpm": 113.4,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "da/reel_v3_281_pov_kunde_sverige.mp4": {
+  "bpm": 89.0,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "Fm"
+ },
+ "da/reel_v3_282_pov_ansoeg_frokost.mp4": {
+  "bpm": 131.9,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_283_pov_ex_medarbejder.mp4": {
+  "bpm": 81.7,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "G"
+ },
+ "da/reel_v3_284_pov_betaling_godkendt.mp4": {
+  "bpm": 93.2,
+  "duration": 14.0,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "da/reel_v3_285_pov_freelancer_portugal.mp4": {
+  "bpm": 123.2,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Am"
+ },
+ "da/reel_v3_286_pov_kursen_steg.mp4": {
+  "bpm": 96.9,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "da/reel_v3_287_pov_tre_kort_en_konto.mp4": {
+  "bpm": 131.0,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "da/reel_v3_288_pov_kunde_spoerger_swift.mp4": {
+  "bpm": 132.6,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "da/reel_v3_289_pov_moms_kvartal.mp4": {
+  "bpm": 131.2,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_290_pov_ferie_uden_bekymring.mp4": {
+  "bpm": 115.9,
+  "duration": 14.0,
+  "genre": "synthpop",
+  "key": "D#"
+ },
+ "da/reel_v3_291_pov_startup_dag1.mp4": {
+  "bpm": 125.1,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "F#m"
+ },
+ "da/reel_v3_292_pov_dollar_udgift.mp4": {
+  "bpm": 121.1,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "F#"
+ },
+ "da/reel_v3_293_pov_ukendt_login.mp4": {
+  "bpm": 138.8,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "da/reel_v3_294_pov_kunde_australien.mp4": {
+  "bpm": 131.3,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "da/reel_v3_295_pov_kort_graense.mp4": {
+  "bpm": 111.3,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "C#m"
+ },
+ "da/reel_v3_296_pov_dansk_raadgiver.mp4": {
+  "bpm": 93.2,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "da/reel_v3_297_pov_overblik_cfo.mp4": {
+  "bpm": 110.6,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v3_298_pov_valuta_gaeld.mp4": {
+  "bpm": 97.8,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "G"
+ },
+ "da/reel_v3_299_pov_kunde_uk.mp4": {
+  "bpm": 115.6,
+  "duration": 14.0,
+  "genre": "synthpop",
+  "key": "C#m"
+ },
+ "da/reel_v3_300_pov_bilag_billede.mp4": {
+  "bpm": 95.5,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "da/reel_v3_301_pov_ny_partner.mp4": {
+  "bpm": 132.8,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "F#"
+ },
+ "da/reel_v3_302_pov_aften_betaling.mp4": {
+  "bpm": 94.0,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A"
+ },
+ "da/reel_v3_303_pov_messe_barcelona.mp4": {
+  "bpm": 96.7,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_304_pov_revisor_glad.mp4": {
+  "bpm": 133.9,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "da/reel_v3_305_pov_ingen_koe.mp4": {
+  "bpm": 130.4,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "da/reel_v3_306_pov_konto_godkendt.mp4": {
+  "bpm": 140.3,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_307_pov_valutakunde_canada.mp4": {
+  "bpm": 93.1,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "da/reel_v3_308_pov_kort_mistet.mp4": {
+  "bpm": 126.0,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "G#"
+ },
+ "da/reel_v3_309_pov_kunde_betaler_forkert.mp4": {
+  "bpm": 130.6,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A"
+ },
+ "da/reel_v3_310_pov_realtime_salg.mp4": {
+  "bpm": 145.6,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "da/reel_v3_311_pov_international_team.mp4": {
+  "bpm": 107.5,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "F"
+ },
+ "da/reel_v3_312_pov_dobbelt_tjek.mp4": {
+  "bpm": 111.8,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "C#"
+ },
+ "da/reel_v3_313_pov_kunde_schweiz.mp4": {
+  "bpm": 96.7,
+  "duration": 14.0,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v3_314_pov_budget_maaned.mp4": {
+  "bpm": 149.6,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_315_pov_lille_firma_stor_kunde.mp4": {
+  "bpm": 81.9,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "Am"
+ },
+ "da/reel_v3_316_pov_glemte_password.mp4": {
+  "bpm": 138.0,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "G#m"
+ },
+ "da/reel_v3_317_pov_kurs_tjek.mp4": {
+  "bpm": 136.7,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "da/reel_v3_318_pov_kunde_mexico.mp4": {
+  "bpm": 133.0,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "B"
+ },
+ "da/reel_v3_319_pov_okonomi_fredag.mp4": {
+  "bpm": 113.4,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "G#"
+ },
+ "da/reel_v3_320_pov_ansoegning_pas.mp4": {
+  "bpm": 84.4,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "da/reel_v3_321_pov_konto_spaerret_mistanke.mp4": {
+  "bpm": 97.6,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "da/reel_v3_322_pov_eksport_knap.mp4": {
+  "bpm": 129.2,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Bm"
+ },
+ "da/reel_v3_323_pov_kunde_norge.mp4": {
+  "bpm": 113.7,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "C"
+ },
+ "da/reel_v3_324_pov_rejseudgifter.mp4": {
+  "bpm": 113.0,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "da/reel_v3_325_pov_sepa_hurtig.mp4": {
+  "bpm": 108.0,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "F#"
+ },
+ "da/reel_v3_326_pov_spoergsmaal_ejerforhold.mp4": {
+  "bpm": 130.1,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "da/reel_v3_327_pov_tusind_transaktioner.mp4": {
+  "bpm": 112.7,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "A"
+ },
+ "da/reel_v3_328_pov_ny_valuta.mp4": {
+  "bpm": 93.7,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "da/reel_v3_329_pov_partner_udland.mp4": {
+  "bpm": 139.9,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "G"
+ },
+ "da/reel_v3_330_pov_konto_klar.mp4": {
+  "bpm": 123.5,
+  "duration": 14.0,
+  "genre": "house",
+  "key": "D"
+ },
+ "da/reel_v3_331_liste_faktura_udland.mp4": {
+  "bpm": 94.4,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "da/reel_v3_332_liste_svindel_tegn.mp4": {
+  "bpm": 92.6,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "da/reel_v3_333_liste_ny_medarbejder.mp4": {
+  "bpm": 124.3,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "da/reel_v3_334_liste_medarbejder_stopper.mp4": {
+  "bpm": 90.9,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "da/reel_v3_335_liste_maanedsluk.mp4": {
+  "bpm": 129.0,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "B"
+ },
+ "da/reel_v3_336_liste_foer_udlandsbetaling.mp4": {
+  "bpm": 112.8,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "da/reel_v3_337_liste_ansoegning_klar.mp4": {
+  "bpm": 94.7,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "da/reel_v3_338_liste_sikkerhed_basis.mp4": {
+  "bpm": 139.3,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_339_liste_eksport_klar.mp4": {
+  "bpm": 112.3,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "da/reel_v3_340_liste_kvartal_tjek.mp4": {
+  "bpm": 90.3,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "da/reel_v3_341_liste_valuta_hvorfor.mp4": {
+  "bpm": 102.3,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "E"
+ },
+ "da/reel_v3_342_liste_firmakort_regler.mp4": {
+  "bpm": 143.9,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_343_liste_iban_tjek.mp4": {
+  "bpm": 129.9,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "da/reel_v3_344_liste_revisor_glad.mp4": {
+  "bpm": 121.4,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "C"
+ },
+ "da/reel_v3_345_liste_ivaerksaetter_start.mp4": {
+  "bpm": 108.2,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "F#m"
+ },
+ "da/reel_v3_346_liste_dont_betalinger.mp4": {
+  "bpm": 95.9,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "da/reel_v3_347_liste_realtid_fordele.mp4": {
+  "bpm": 124.0,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "B"
+ },
+ "da/reel_v3_348_liste_messe.mp4": {
+  "bpm": 112.0,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "da/reel_v3_349_liste_kunde_betaler_ikke.mp4": {
+  "bpm": 113.9,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "da/reel_v3_350_liste_sepa_vs_swift.mp4": {
+  "bpm": 135.5,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "da/reel_v3_351_liste_vaner_cfo.mp4": {
+  "bpm": 121.1,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "D"
+ },
+ "da/reel_v3_352_liste_freelancer_betal.mp4": {
+  "bpm": 112.1,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "da/reel_v3_353_liste_konto_tjek.mp4": {
+  "bpm": 146.7,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_354_liste_svindel_reaktion.mp4": {
+  "bpm": 138.5,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "da/reel_v3_355_liste_eksport_marked.mp4": {
+  "bpm": 129.3,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v3_356_liste_bilag_system.mp4": {
+  "bpm": 112.9,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v3_357_liste_godkend_betaling.mp4": {
+  "bpm": 149.9,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "da/reel_v3_358_liste_ansvar_team.mp4": {
+  "bpm": 145.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "da/reel_v3_359_liste_valuta_fejl.mp4": {
+  "bpm": 122.8,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "G#"
+ },
+ "da/reel_v3_360_liste_onboard_hurtigt.mp4": {
+  "bpm": 138.3,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "A"
+ },
+ "da/reel_v3_361_liste_internationale_kunder.mp4": {
+  "bpm": 133.6,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "D"
+ },
+ "da/reel_v3_362_liste_kortgraenser_ex.mp4": {
+  "bpm": 140.3,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Em"
+ },
+ "da/reel_v3_363_liste_fredag_rutine.mp4": {
+  "bpm": 133.1,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_364_liste_red_flags_mail.mp4": {
+  "bpm": 148.8,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_365_liste_startup_fejl.mp4": {
+  "bpm": 134.0,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v3_366_liste_glad_kunde_udland.mp4": {
+  "bpm": 78.1,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "G#m"
+ },
+ "da/reel_v3_367_liste_konto_features.mp4": {
+  "bpm": 115.4,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "da/reel_v3_368_liste_rejse_check.mp4": {
+  "bpm": 133.4,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "da/reel_v3_369_liste_kurs_tips.mp4": {
+  "bpm": 113.7,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "da/reel_v3_370_liste_adgang_niveauer.mp4": {
+  "bpm": 120.8,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "D#m"
+ },
+ "da/reel_v3_371_liste_revisor_vil_have.mp4": {
+  "bpm": 131.8,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "da/reel_v3_372_liste_vaekst_signaler.mp4": {
+  "bpm": 138.6,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "da/reel_v3_373_liste_ugentligt_overblik.mp4": {
+  "bpm": 139.0,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "da/reel_v3_374_liste_konto_sikker_ferie.mp4": {
+  "bpm": 91.0,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "da/reel_v3_375_liste_euro_lande_ikke.mp4": {
+  "bpm": 139.9,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "G#"
+ },
+ "da/reel_v3_376_liste_ikke_eu_euro.mp4": {
+  "bpm": 109.7,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "D#"
+ },
+ "da/reel_v3_377_liste_usd_lande.mp4": {
+  "bpm": 149.2,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_378_liste_chf_lande.mp4": {
+  "bpm": 94.2,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "da/reel_v3_379_liste_dkk_lande.mp4": {
+  "bpm": 80.7,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "D#"
+ },
+ "da/reel_v3_380_liste_dollar_lande.mp4": {
+  "bpm": 121.5,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "F#m"
+ },
+ "da/reel_v3_381_liste_peso_lande.mp4": {
+  "bpm": 82.0,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "da/reel_v3_382_liste_krone_lande.mp4": {
+  "bpm": 130.9,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "da/reel_v3_383_liste_dinar_dirham.mp4": {
+  "bpm": 132.1,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "C"
+ },
+ "da/reel_v3_384_liste_rupee_lande.mp4": {
+  "bpm": 93.3,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "da/reel_v3_385_liste_kassen_klar.mp4": {
+  "bpm": 122.5,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "G"
+ },
+ "da/reel_v3_386_liste_et_nyt_marked.mp4": {
+  "bpm": 141.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "da/reel_v3_387_liste_virksomhed_vs_privat.mp4": {
+  "bpm": 113.7,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "da/reel_v3_388_liste_kyc_spoergsmaal.mp4": {
+  "bpm": 112.5,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "da/reel_v3_389_liste_cash_flow.mp4": {
+  "bpm": 90.3,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "da/reel_v3_390_liste_betalingsflow.mp4": {
+  "bpm": 112.2,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "da/reel_v3_391_liste_kort_misbrug.mp4": {
+  "bpm": 112.3,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "G"
+ },
+ "da/reel_v3_392_liste_aarsafslut.mp4": {
+  "bpm": 84.3,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "da/reel_v3_393_liste_ord_kend.mp4": {
+  "bpm": 122.4,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "C#"
+ },
+ "da/reel_v3_394_liste_hurtig_svar.mp4": {
+  "bpm": 115.8,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "da/reel_v3_395_liste_mere_tid.mp4": {
+  "bpm": 149.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "da/reel_v3_396_liste_global_fra_dk.mp4": {
+  "bpm": 91.1,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "da/reel_v3_397_liste_godt_nytaar.mp4": {
+  "bpm": 138.0,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "da/reel_v3_398_liste_sommer.mp4": {
+  "bpm": 94.9,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "da/reel_v3_399_liste_konto_myter_stop.mp4": {
+  "bpm": 81.4,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "B"
+ },
+ "da/reel_v3_400_liste_overblik_valuta.mp4": {
+  "bpm": 149.7,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "en/reel_v3_001_valutaquiz_japan.mp4": {
+  "bpm": 97.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "en/reel_v3_002_valutaquiz_switzerland.mp4": {
+  "bpm": 95.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v3_003_valutaquiz_poland.mp4": {
+  "bpm": 92.2,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "en/reel_v3_004_valutaquiz_czechia.mp4": {
+  "bpm": 91.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v3_005_valutaquiz_hungary.mp4": {
+  "bpm": 88.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "en/reel_v3_006_valutaquiz_romania.mp4": {
+  "bpm": 111.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "C"
+ },
+ "en/reel_v3_007_valutaquiz_sweden.mp4": {
+  "bpm": 90.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "en/reel_v3_008_valutaquiz_norway.mp4": {
+  "bpm": 104.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "B"
+ },
+ "en/reel_v3_009_valutaquiz_iceland.mp4": {
+  "bpm": 131.9,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "en/reel_v3_010_valutaquiz_the_uk.mp4": {
+  "bpm": 94.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v3_011_valutaquiz_the_usa.mp4": {
+  "bpm": 143.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "en/reel_v3_012_valutaquiz_canada.mp4": {
+  "bpm": 93.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Am"
+ },
+ "en/reel_v3_013_valutaquiz_mexico.mp4": {
+  "bpm": 143.3,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "en/reel_v3_014_valutaquiz_brazil.mp4": {
+  "bpm": 124.9,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "D"
+ },
+ "en/reel_v3_015_valutaquiz_argentina.mp4": {
+  "bpm": 90.4,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D"
+ },
+ "en/reel_v3_016_valutaquiz_chile.mp4": {
+  "bpm": 146.0,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "en/reel_v3_017_valutaquiz_colombia.mp4": {
+  "bpm": 97.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D"
+ },
+ "en/reel_v3_018_valutaquiz_peru.mp4": {
+  "bpm": 139.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "A"
+ },
+ "en/reel_v3_019_valutaquiz_south_africa.mp4": {
+  "bpm": 122.7,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Am"
+ },
+ "en/reel_v3_020_valutaquiz_nigeria.mp4": {
+  "bpm": 135.6,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "en/reel_v3_021_valutaquiz_kenya.mp4": {
+  "bpm": 89.1,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "en/reel_v3_022_valutaquiz_egypt.mp4": {
+  "bpm": 113.6,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_023_valutaquiz_morocco.mp4": {
+  "bpm": 92.2,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "en/reel_v3_024_valutaquiz_turkiye.mp4": {
+  "bpm": 92.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "en/reel_v3_025_valutaquiz_israel.mp4": {
+  "bpm": 90.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "en/reel_v3_026_valutaquiz_the_uae.mp4": {
+  "bpm": 78.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "en/reel_v3_027_valutaquiz_saudi_arabia.mp4": {
+  "bpm": 93.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "en/reel_v3_028_valutaquiz_qatar.mp4": {
+  "bpm": 131.4,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "en/reel_v3_029_valutaquiz_india.mp4": {
+  "bpm": 101.4,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_030_valutaquiz_pakistan.mp4": {
+  "bpm": 132.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "en/reel_v3_031_valutaquiz_china.mp4": {
+  "bpm": 149.3,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F#m"
+ },
+ "en/reel_v3_032_valutaquiz_hong_kong.mp4": {
+  "bpm": 139.2,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "en/reel_v3_033_valutaquiz_singapore.mp4": {
+  "bpm": 131.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "G#m"
+ },
+ "en/reel_v3_034_valutaquiz_malaysia.mp4": {
+  "bpm": 93.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C"
+ },
+ "en/reel_v3_035_valutaquiz_thailand.mp4": {
+  "bpm": 111.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_036_valutaquiz_vietnam.mp4": {
+  "bpm": 93.8,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "en/reel_v3_037_valutaquiz_indonesia.mp4": {
+  "bpm": 147.2,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_038_valutaquiz_the_philippines.mp4": {
+  "bpm": 111.7,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v3_039_valutaquiz_south_korea.mp4": {
+  "bpm": 122.0,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "en/reel_v3_040_valutaquiz_australia.mp4": {
+  "bpm": 130.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_041_valutaquiz_new_zealand.mp4": {
+  "bpm": 93.8,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Am"
+ },
+ "en/reel_v3_042_valutaquiz_ukraine.mp4": {
+  "bpm": 91.8,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C"
+ },
+ "en/reel_v3_043_valutaquiz_serbia.mp4": {
+  "bpm": 130.7,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Fm"
+ },
+ "en/reel_v3_044_valutaquiz_georgia.mp4": {
+  "bpm": 129.9,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "en/reel_v3_045_valutaquiz_kazakhstan.mp4": {
+  "bpm": 131.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v3_046_valutaquiz_ghana.mp4": {
+  "bpm": 149.8,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Em"
+ },
+ "en/reel_v3_047_valutaquiz_bangladesh.mp4": {
+  "bpm": 133.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "en/reel_v3_048_valutaquiz_taiwan.mp4": {
+  "bpm": 116.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "en/reel_v3_049_valutaquiz_ethiopia.mp4": {
+  "bpm": 112.7,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "en/reel_v3_050_valutaquiz_guatemala.mp4": {
+  "bpm": 133.7,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "C#m"
+ },
+ "en/reel_v3_051_valutaquiz_costa_rica.mp4": {
+  "bpm": 85.9,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A"
+ },
+ "en/reel_v3_052_valutaquiz_paraguay.mp4": {
+  "bpm": 93.5,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "en/reel_v3_053_valutaquiz_bolivia.mp4": {
+  "bpm": 138.8,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "en/reel_v3_054_valutaquiz_botswana.mp4": {
+  "bpm": 122.1,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "E"
+ },
+ "en/reel_v3_055_valutaquiz_laos.mp4": {
+  "bpm": 125.1,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G#"
+ },
+ "en/reel_v3_056_valutaquiz_cambodia.mp4": {
+  "bpm": 80.1,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "en/reel_v3_057_valutaquiz_mongolia.mp4": {
+  "bpm": 104.0,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "C#m"
+ },
+ "en/reel_v3_058_valutaquiz_albania.mp4": {
+  "bpm": 87.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "en/reel_v3_059_valutaquiz_north_macedonia.mp4": {
+  "bpm": 107.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A"
+ },
+ "en/reel_v3_060_valutaquiz_armenia.mp4": {
+  "bpm": 133.7,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "en/reel_v3_061_kodequiz_usd.mp4": {
+  "bpm": 124.3,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Am"
+ },
+ "en/reel_v3_062_kodequiz_cad.mp4": {
+  "bpm": 82.3,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Em"
+ },
+ "en/reel_v3_063_kodequiz_mxn.mp4": {
+  "bpm": 110.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "en/reel_v3_064_kodequiz_brl.mp4": {
+  "bpm": 80.8,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "en/reel_v3_065_kodequiz_ars.mp4": {
+  "bpm": 90.2,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "en/reel_v3_066_kodequiz_clp.mp4": {
+  "bpm": 110.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_067_kodequiz_cop.mp4": {
+  "bpm": 141.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_068_kodequiz_pen.mp4": {
+  "bpm": 117.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "en/reel_v3_069_kodequiz_zar.mp4": {
+  "bpm": 92.4,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v3_070_kodequiz_ngn.mp4": {
+  "bpm": 103.3,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Fm"
+ },
+ "en/reel_v3_071_kodequiz_kes.mp4": {
+  "bpm": 134.0,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#"
+ },
+ "en/reel_v3_072_kodequiz_egp.mp4": {
+  "bpm": 140.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "en/reel_v3_073_kodequiz_mad.mp4": {
+  "bpm": 140.8,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_074_kodequiz_try.mp4": {
+  "bpm": 138.2,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#"
+ },
+ "en/reel_v3_075_kodequiz_ils.mp4": {
+  "bpm": 107.1,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "D#"
+ },
+ "en/reel_v3_076_kodequiz_aed.mp4": {
+  "bpm": 95.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D#"
+ },
+ "en/reel_v3_077_kodequiz_sar.mp4": {
+  "bpm": 128.8,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "en/reel_v3_078_kodequiz_qar.mp4": {
+  "bpm": 97.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "en/reel_v3_079_kodequiz_inr.mp4": {
+  "bpm": 142.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_080_kodequiz_pkr.mp4": {
+  "bpm": 96.6,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "en/reel_v3_081_kodequiz_cny.mp4": {
+  "bpm": 131.5,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v3_082_kodequiz_hkd.mp4": {
+  "bpm": 112.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "C#"
+ },
+ "en/reel_v3_083_kodequiz_sgd.mp4": {
+  "bpm": 144.9,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_084_kodequiz_myr.mp4": {
+  "bpm": 111.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v3_085_kodequiz_thb.mp4": {
+  "bpm": 91.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "en/reel_v3_086_kodequiz_vnd.mp4": {
+  "bpm": 130.9,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "en/reel_v3_087_kodequiz_idr.mp4": {
+  "bpm": 130.4,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v3_088_kodequiz_php.mp4": {
+  "bpm": 79.0,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Em"
+ },
+ "en/reel_v3_089_kodequiz_krw.mp4": {
+  "bpm": 142.8,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F"
+ },
+ "en/reel_v3_090_kodequiz_aud.mp4": {
+  "bpm": 136.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "F"
+ },
+ "en/reel_v3_091_kodequiz_nzd.mp4": {
+  "bpm": 122.5,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Cm"
+ },
+ "en/reel_v3_092_kodequiz_uah.mp4": {
+  "bpm": 100.8,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A"
+ },
+ "en/reel_v3_093_kodequiz_rsd.mp4": {
+  "bpm": 138.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "en/reel_v3_094_kodequiz_gel.mp4": {
+  "bpm": 144.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_095_kodequiz_kzt.mp4": {
+  "bpm": 86.9,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "en/reel_v3_096_kodequiz_ghs.mp4": {
+  "bpm": 104.4,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "en/reel_v3_097_kodequiz_bdt.mp4": {
+  "bpm": 122.1,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "D#"
+ },
+ "en/reel_v3_098_kodequiz_twd.mp4": {
+  "bpm": 117.5,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "en/reel_v3_099_kodequiz_etb.mp4": {
+  "bpm": 81.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "en/reel_v3_100_kodequiz_gtq.mp4": {
+  "bpm": 102.7,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "E"
+ },
+ "en/reel_v3_101_landequiz_hungary.mp4": {
+  "bpm": 138.0,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_102_landequiz_poland.mp4": {
+  "bpm": 113.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "en/reel_v3_103_landequiz_south_africa.mp4": {
+  "bpm": 122.4,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "C"
+ },
+ "en/reel_v3_104_landequiz_thailand.mp4": {
+  "bpm": 133.3,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "en/reel_v3_105_landequiz_nigeria.mp4": {
+  "bpm": 138.1,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_106_landequiz_ghana.mp4": {
+  "bpm": 96.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v3_107_landequiz_georgia.mp4": {
+  "bpm": 124.0,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "en/reel_v3_108_landequiz_kazakhstan.mp4": {
+  "bpm": 142.6,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "en/reel_v3_109_landequiz_ukraine.mp4": {
+  "bpm": 140.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v3_110_landequiz_indonesia.mp4": {
+  "bpm": 109.3,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "en/reel_v3_111_landequiz_malaysia.mp4": {
+  "bpm": 135.0,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "en/reel_v3_112_landequiz_vietnam.mp4": {
+  "bpm": 115.9,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "E"
+ },
+ "en/reel_v3_113_landequiz_brazil.mp4": {
+  "bpm": 94.8,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "G#m"
+ },
+ "en/reel_v3_114_landequiz_peru.mp4": {
+  "bpm": 134.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "G#m"
+ },
+ "en/reel_v3_115_landequiz_bangladesh.mp4": {
+  "bpm": 138.8,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "C#m"
+ },
+ "en/reel_v3_116_landequiz_ethiopia.mp4": {
+  "bpm": 120.6,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "A"
+ },
+ "en/reel_v3_117_landequiz_guatemala.mp4": {
+  "bpm": 143.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_118_landequiz_costa_rica.mp4": {
+  "bpm": 142.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "en/reel_v3_119_landequiz_paraguay.mp4": {
+  "bpm": 81.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "en/reel_v3_120_landequiz_bolivia.mp4": {
+  "bpm": 129.7,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#m"
+ },
+ "en/reel_v3_121_landequiz_botswana.mp4": {
+  "bpm": 130.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v3_122_landequiz_laos.mp4": {
+  "bpm": 111.9,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_123_landequiz_cambodia.mp4": {
+  "bpm": 122.6,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "C#m"
+ },
+ "en/reel_v3_124_landequiz_mongolia.mp4": {
+  "bpm": 112.4,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "en/reel_v3_125_landequiz_albania.mp4": {
+  "bpm": 134.0,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A"
+ },
+ "en/reel_v3_126_landequiz_north_macedonia.mp4": {
+  "bpm": 92.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "en/reel_v3_127_landequiz_armenia.mp4": {
+  "bpm": 117.5,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "A"
+ },
+ "en/reel_v3_128_landequiz_honduras.mp4": {
+  "bpm": 113.6,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "E"
+ },
+ "en/reel_v3_129_landequiz_nicaragua.mp4": {
+  "bpm": 112.8,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v3_130_landequiz_myanmar.mp4": {
+  "bpm": 91.9,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "en/reel_v3_131_landequiz_israel.mp4": {
+  "bpm": 95.4,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v3_132_landequiz_south_korea.mp4": {
+  "bpm": 124.0,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Dm"
+ },
+ "en/reel_v3_133_landequiz_japan.mp4": {
+  "bpm": 112.8,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#"
+ },
+ "en/reel_v3_134_landequiz_czechia.mp4": {
+  "bpm": 91.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Cm"
+ },
+ "en/reel_v3_135_landequiz_romania.mp4": {
+  "bpm": 136.4,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "en/reel_v3_136_symbolquiz_inr.mp4": {
+  "bpm": 144.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "F"
+ },
+ "en/reel_v3_137_symbolquiz_krw.mp4": {
+  "bpm": 102.8,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "F"
+ },
+ "en/reel_v3_138_symbolquiz_try.mp4": {
+  "bpm": 90.3,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "en/reel_v3_139_symbolquiz_ils.mp4": {
+  "bpm": 82.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#m"
+ },
+ "en/reel_v3_140_symbolquiz_vnd.mp4": {
+  "bpm": 148.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "en/reel_v3_141_symbolquiz_thb.mp4": {
+  "bpm": 115.6,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "en/reel_v3_142_symbolquiz_php.mp4": {
+  "bpm": 111.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_143_symbolquiz_ngn.mp4": {
+  "bpm": 137.0,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Bm"
+ },
+ "en/reel_v3_144_symbolquiz_uah.mp4": {
+  "bpm": 85.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "en/reel_v3_145_symbolquiz_kzt.mp4": {
+  "bpm": 100.9,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "D"
+ },
+ "en/reel_v3_146_symbolquiz_gel.mp4": {
+  "bpm": 85.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "en/reel_v3_147_symbolquiz_brl.mp4": {
+  "bpm": 110.2,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "en/reel_v3_148_symbolquiz_pln.mp4": {
+  "bpm": 88.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "en/reel_v3_149_symbolquiz_czk.mp4": {
+  "bpm": 131.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "D#"
+ },
+ "en/reel_v3_150_symbolquiz_huf.mp4": {
+  "bpm": 133.7,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v3_151_symbolquiz_gbp.mp4": {
+  "bpm": 130.9,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_152_euro_tf_croatia.mp4": {
+  "bpm": 131.6,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "B"
+ },
+ "en/reel_v3_153_euro_tf_switzerland.mp4": {
+  "bpm": 110.8,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "B"
+ },
+ "en/reel_v3_154_euro_tf_montenegro.mp4": {
+  "bpm": 138.0,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_155_euro_tf_sweden.mp4": {
+  "bpm": 124.6,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Cm"
+ },
+ "en/reel_v3_156_euro_tf_estonia.mp4": {
+  "bpm": 94.2,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v3_157_euro_tf_poland.mp4": {
+  "bpm": 121.8,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "G#"
+ },
+ "en/reel_v3_158_euro_tf_kosovo.mp4": {
+  "bpm": 120.3,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Fm"
+ },
+ "en/reel_v3_159_euro_tf_czechia.mp4": {
+  "bpm": 133.7,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "en/reel_v3_160_euro_tf_latvia.mp4": {
+  "bpm": 130.3,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Cm"
+ },
+ "en/reel_v3_161_euro_tf_norway.mp4": {
+  "bpm": 133.6,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "D#m"
+ },
+ "en/reel_v3_162_euro_tf_lithuania.mp4": {
+  "bpm": 142.0,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "C#"
+ },
+ "en/reel_v3_163_euro_tf_hungary.mp4": {
+  "bpm": 132.8,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "D"
+ },
+ "en/reel_v3_164_euro_tf_slovakia.mp4": {
+  "bpm": 133.3,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "G"
+ },
+ "en/reel_v3_165_euro_tf_the_uk.mp4": {
+  "bpm": 131.3,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "en/reel_v3_166_euro_tf_slovenia.mp4": {
+  "bpm": 111.6,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v3_167_euro_tf_denmark.mp4": {
+  "bpm": 111.1,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "en/reel_v3_168_euro_tf_malta.mp4": {
+  "bpm": 133.0,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v3_169_euro_tf_romania.mp4": {
+  "bpm": 96.0,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "en/reel_v3_170_euro_tf_cyprus.mp4": {
+  "bpm": 93.3,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "C#"
+ },
+ "en/reel_v3_171_euro_tf_iceland.mp4": {
+  "bpm": 100.4,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "en/reel_v3_172_euro_tf_andorra.mp4": {
+  "bpm": 81.9,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "en/reel_v3_173_euro_tf_serbia.mp4": {
+  "bpm": 91.8,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v3_174_euro_tf_san_marino.mp4": {
+  "bpm": 111.7,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "F#"
+ },
+ "en/reel_v3_175_euro_tf_liechtenstein.mp4": {
+  "bpm": 89.8,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "en/reel_v3_176_euro_tf_finland.mp4": {
+  "bpm": 113.9,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "en/reel_v3_177_euro_tf_albania.mp4": {
+  "bpm": 95.2,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "en/reel_v3_178_euro_tf_monaco.mp4": {
+  "bpm": 123.0,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "en/reel_v3_179_euro_tf_turkiye.mp4": {
+  "bpm": 93.2,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "en/reel_v3_180_euro_tf_vatican_city.mp4": {
+  "bpm": 116.0,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "en/reel_v3_181_euro_tf_greenland.mp4": {
+  "bpm": 121.8,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "C#"
+ },
+ "en/reel_v3_182_ordbog_iban.mp4": {
+  "bpm": 81.5,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Gm"
+ },
+ "en/reel_v3_183_ordbog_bic.mp4": {
+  "bpm": 144.4,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v3_184_ordbog_sepa.mp4": {
+  "bpm": 132.1,
+  "duration": 12.4,
+  "genre": "ukg",
+  "key": "Cm"
+ },
+ "en/reel_v3_185_ordbog_swift.mp4": {
+  "bpm": 112.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "en/reel_v3_186_ordbog_cvr.mp4": {
+  "bpm": 142.7,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v3_187_ordbog_kyc.mp4": {
+  "bpm": 116.0,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v3_188_ordbog_aml.mp4": {
+  "bpm": 102.2,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "en/reel_v3_189_ordbog_fx.mp4": {
+  "bpm": 142.0,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_190_ordbog_vat.mp4": {
+  "bpm": 140.9,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "D"
+ },
+ "en/reel_v3_191_ordbog_b2b.mp4": {
+  "bpm": 111.9,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v3_192_ordbog_kpi.mp4": {
+  "bpm": 86.1,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Em"
+ },
+ "en/reel_v3_193_ordbog_roi.mp4": {
+  "bpm": 149.5,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_194_ordbog_p_l.mp4": {
+  "bpm": 125.9,
+  "duration": 12.4,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "en/reel_v3_195_ordbog_ebitda.mp4": {
+  "bpm": 112.3,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "en/reel_v3_196_ordbog_pin.mp4": {
+  "bpm": 96.0,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "Cm"
+ },
+ "en/reel_v3_197_ordbog_2fa.mp4": {
+  "bpm": 109.0,
+  "duration": 12.4,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v3_198_ordbog_saas.mp4": {
+  "bpm": 78.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "en/reel_v3_199_ordbog_api.mp4": {
+  "bpm": 79.2,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "Bm"
+ },
+ "en/reel_v3_200_ordbog_aps.mp4": {
+  "bpm": 92.6,
+  "duration": 12.4,
+  "genre": "reggaeton",
+  "key": "C#m"
+ },
+ "en/reel_v3_201_ordbog_eori.mp4": {
+  "bpm": 142.6,
+  "duration": 12.4,
+  "genre": "trap",
+  "key": "E"
+ },
+ "en/reel_v3_202_ordbog_cfo.mp4": {
+  "bpm": 130.3,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v3_203_ordbog_atm.mp4": {
+  "bpm": 79.7,
+  "duration": 12.4,
+  "genre": "lofi",
+  "key": "F#m"
+ },
+ "en/reel_v3_204_ordbog_ocr.mp4": {
+  "bpm": 113.5,
+  "duration": 12.4,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "en/reel_v3_205_ordbog_eur.mp4": {
+  "bpm": 133.9,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "F#"
+ },
+ "en/reel_v3_206_ordbog_mcc.mp4": {
+  "bpm": 128.1,
+  "duration": 12.4,
+  "genre": "phonk",
+  "key": "A#"
+ },
+ "en/reel_v3_207_wyr_tre_banker.mp4": {
+  "bpm": 101.7,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "en/reel_v3_208_wyr_bankmode.mp4": {
+  "bpm": 110.7,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "en/reel_v3_209_wyr_udlaeg.mp4": {
+  "bpm": 125.7,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "en/reel_v3_210_wyr_regneark.mp4": {
+  "bpm": 137.3,
+  "duration": 12.0,
+  "genre": "phonk",
+  "key": "F"
+ },
+ "en/reel_v3_211_wyr_dobbeltveksling.mp4": {
+  "bpm": 96.8,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "en/reel_v3_212_wyr_bilag_maaned.mp4": {
+  "bpm": 112.6,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "A#"
+ },
+ "en/reel_v3_213_wyr_kort_alle.mp4": {
+  "bpm": 143.5,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "en/reel_v3_214_wyr_kunde_usd.mp4": {
+  "bpm": 149.5,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "en/reel_v3_215_wyr_passwords.mp4": {
+  "bpm": 97.7,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "en/reel_v3_216_wyr_sms_kode.mp4": {
+  "bpm": 97.5,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "F#"
+ },
+ "en/reel_v3_217_wyr_gaet_kurs.mp4": {
+  "bpm": 88.3,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "en/reel_v3_218_wyr_mail_kunde.mp4": {
+  "bpm": 117.5,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "en/reel_v3_219_wyr_eksport_maned.mp4": {
+  "bpm": 111.8,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "en/reel_v3_220_wyr_kaffe_ansog.mp4": {
+  "bpm": 149.9,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_221_wyr_mandag_fredag.mp4": {
+  "bpm": 110.6,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "E"
+ },
+ "en/reel_v3_222_wyr_raadgiver.mp4": {
+  "bpm": 96.7,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "Em"
+ },
+ "en/reel_v3_223_wyr_sepa_swift.mp4": {
+  "bpm": 121.3,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "en/reel_v3_224_wyr_graense_frihed.mp4": {
+  "bpm": 124.4,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "G#m"
+ },
+ "en/reel_v3_225_wyr_maanedsluk.mp4": {
+  "bpm": 112.8,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "Fm"
+ },
+ "en/reel_v3_226_wyr_svensk_kunde.mp4": {
+  "bpm": 106.7,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_227_wyr_alarm.mp4": {
+  "bpm": 114.0,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "G#"
+ },
+ "en/reel_v3_228_wyr_freelancer.mp4": {
+  "bpm": 110.2,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_229_wyr_ferie.mp4": {
+  "bpm": 131.1,
+  "duration": 12.0,
+  "genre": "ukg",
+  "key": "D#m"
+ },
+ "en/reel_v3_230_wyr_naeste_marked.mp4": {
+  "bpm": 131.2,
+  "duration": 12.0,
+  "genre": "phonk",
+  "key": "C"
+ },
+ "en/reel_v3_231_wyr_revisor_ring.mp4": {
+  "bpm": 96.4,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "C"
+ },
+ "en/reel_v3_232_wyr_onboarding.mp4": {
+  "bpm": 113.9,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "G#m"
+ },
+ "en/reel_v3_233_wyr_valuta_sparegris.mp4": {
+  "bpm": 91.8,
+  "duration": 12.0,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v3_234_wyr_fakturakaos.mp4": {
+  "bpm": 80.0,
+  "duration": 12.0,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "en/reel_v3_235_wyr_tidsforskel.mp4": {
+  "bpm": 133.3,
+  "duration": 12.0,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "en/reel_v3_236_wyr_adgang_ex.mp4": {
+  "bpm": 124.0,
+  "duration": 12.0,
+  "genre": "house",
+  "key": "Gm"
+ },
+ "en/reel_v3_237_wyr_papir.mp4": {
+  "bpm": 113.4,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "Gm"
+ },
+ "en/reel_v3_238_wyr_10min_10dage.mp4": {
+  "bpm": 112.4,
+  "duration": 12.0,
+  "genre": "synthpop",
+  "key": "G#"
+ },
+ "en/reel_v3_239_wyr_blind_betaling.mp4": {
+  "bpm": 111.5,
+  "duration": 12.0,
+  "genre": "amapiano",
+  "key": "F"
+ },
+ "en/reel_v3_240_wyr_kunde_200.mp4": {
+  "bpm": 146.7,
+  "duration": 12.0,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "en/reel_v3_241_myte_bank_mode.mp4": {
+  "bpm": 132.2,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "en/reel_v3_242_myte_dkk_nok.mp4": {
+  "bpm": 89.3,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "D#"
+ },
+ "en/reel_v3_243_myte_iban_hemmelig.mp4": {
+  "bpm": 120.8,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "Fm"
+ },
+ "en/reel_v3_244_myte_swift_eu.mp4": {
+  "bpm": 94.2,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "G"
+ },
+ "en/reel_v3_245_myte_firmakort_tillid.mp4": {
+  "bpm": 87.3,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "C"
+ },
+ "en/reel_v3_246_myte_2fa_besvaer.mp4": {
+  "bpm": 115.1,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Am"
+ },
+ "en/reel_v3_247_myte_kurs_ens.mp4": {
+  "bpm": 130.9,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "D"
+ },
+ "en/reel_v3_248_myte_gebyr_alt.mp4": {
+  "bpm": 92.7,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "en/reel_v3_249_myte_smaa_virk.mp4": {
+  "bpm": 79.8,
+  "duration": 11.6,
+  "genre": "lofi",
+  "key": "B"
+ },
+ "en/reel_v3_250_myte_bogfoering_manuelt.mp4": {
+  "bpm": 97.3,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "en/reel_v3_251_myte_realtid_luksus.mp4": {
+  "bpm": 113.3,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v3_252_myte_udenlandsk_ejer.mp4": {
+  "bpm": 134.0,
+  "duration": 11.6,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v3_253_myte_kyc_mistanke.mp4": {
+  "bpm": 112.7,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Bm"
+ },
+ "en/reel_v3_254_myte_alle_ser_alt.mp4": {
+  "bpm": 103.6,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "Bm"
+ },
+ "en/reel_v3_255_myte_euro_sepa.mp4": {
+  "bpm": 132.8,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "F"
+ },
+ "en/reel_v3_256_myte_valuta_spekulation.mp4": {
+  "bpm": 123.1,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "D"
+ },
+ "en/reel_v3_257_myte_mobil_usikker.mp4": {
+  "bpm": 96.1,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "F#m"
+ },
+ "en/reel_v3_258_myte_skift_svaert.mp4": {
+  "bpm": 126.0,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "C#"
+ },
+ "en/reel_v3_259_myte_kort_kun_chef.mp4": {
+  "bpm": 113.1,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "F#m"
+ },
+ "en/reel_v3_260_myte_valuta_konto_dyr.mp4": {
+  "bpm": 113.0,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v3_261_myte_iban_dk_18.mp4": {
+  "bpm": 112.0,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Cm"
+ },
+ "en/reel_v3_262_myte_bilag_senere.mp4": {
+  "bpm": 97.2,
+  "duration": 11.6,
+  "genre": "reggaeton",
+  "key": "C#m"
+ },
+ "en/reel_v3_263_myte_svindel_kun_store.mp4": {
+  "bpm": 110.1,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "G#"
+ },
+ "en/reel_v3_264_myte_200_lande_overkill.mp4": {
+  "bpm": 125.9,
+  "duration": 11.6,
+  "genre": "house",
+  "key": "A#"
+ },
+ "en/reel_v3_265_myte_hurtig_ikke_grundig.mp4": {
+  "bpm": 133.7,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_266_myte_overblik_regneark.mp4": {
+  "bpm": 133.3,
+  "duration": 11.6,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v3_267_myte_eur_til_alle.mp4": {
+  "bpm": 113.6,
+  "duration": 11.6,
+  "genre": "synthpop",
+  "key": "A#m"
+ },
+ "en/reel_v3_268_myte_kurs_fast.mp4": {
+  "bpm": 111.7,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v3_269_myte_adgang_engang.mp4": {
+  "bpm": 149.2,
+  "duration": 11.6,
+  "genre": "trap",
+  "key": "Em"
+ },
+ "en/reel_v3_270_myte_konto_kun_dk.mp4": {
+  "bpm": 110.8,
+  "duration": 11.6,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "en/reel_v3_271_pov_faktura_eur.mp4": {
+  "bpm": 82.2,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "G"
+ },
+ "en/reel_v3_272_pov_kort_afvist.mp4": {
+  "bpm": 131.7,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "Dm"
+ },
+ "en/reel_v3_273_pov_revisor_mail.mp4": {
+  "bpm": 133.0,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "en/reel_v3_274_pov_betaling_ind.mp4": {
+  "bpm": 122.5,
+  "duration": 14.0,
+  "genre": "house",
+  "key": "F#m"
+ },
+ "en/reel_v3_275_pov_ny_kunde_japan.mp4": {
+  "bpm": 131.8,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "G#"
+ },
+ "en/reel_v3_276_pov_mandag_morgen.mp4": {
+  "bpm": 110.4,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v3_277_pov_medarbejder_kort.mp4": {
+  "bpm": 115.3,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "D#"
+ },
+ "en/reel_v3_278_pov_svindel_sms.mp4": {
+  "bpm": 123.2,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Cm"
+ },
+ "en/reel_v3_279_pov_ny_iban_mail.mp4": {
+  "bpm": 84.6,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "C#"
+ },
+ "en/reel_v3_280_pov_aarsafslutning.mp4": {
+  "bpm": 121.3,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Bm"
+ },
+ "en/reel_v3_281_pov_kunde_sverige.mp4": {
+  "bpm": 121.4,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "C#"
+ },
+ "en/reel_v3_282_pov_ansoeg_frokost.mp4": {
+  "bpm": 115.4,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "Cm"
+ },
+ "en/reel_v3_283_pov_ex_medarbejder.mp4": {
+  "bpm": 79.2,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "Dm"
+ },
+ "en/reel_v3_284_pov_betaling_godkendt.mp4": {
+  "bpm": 101.6,
+  "duration": 14.0,
+  "genre": "synthpop",
+  "key": "F#"
+ },
+ "en/reel_v3_285_pov_freelancer_portugal.mp4": {
+  "bpm": 133.3,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "C#"
+ },
+ "en/reel_v3_286_pov_kursen_steg.mp4": {
+  "bpm": 95.2,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "en/reel_v3_287_pov_tre_kort_en_konto.mp4": {
+  "bpm": 91.3,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "G#"
+ },
+ "en/reel_v3_288_pov_kunde_spoerger_swift.mp4": {
+  "bpm": 123.0,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Em"
+ },
+ "en/reel_v3_289_pov_moms_kvartal.mp4": {
+  "bpm": 125.0,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "G"
+ },
+ "en/reel_v3_290_pov_ferie_uden_bekymring.mp4": {
+  "bpm": 79.5,
+  "duration": 14.0,
+  "genre": "lofi",
+  "key": "D#m"
+ },
+ "en/reel_v3_291_pov_startup_dag1.mp4": {
+  "bpm": 133.3,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A#m"
+ },
+ "en/reel_v3_292_pov_dollar_udgift.mp4": {
+  "bpm": 91.2,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "Fm"
+ },
+ "en/reel_v3_293_pov_ukendt_login.mp4": {
+  "bpm": 136.6,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v3_294_pov_kunde_australien.mp4": {
+  "bpm": 84.6,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "C#m"
+ },
+ "en/reel_v3_295_pov_kort_graense.mp4": {
+  "bpm": 97.2,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A"
+ },
+ "en/reel_v3_296_pov_dansk_raadgiver.mp4": {
+  "bpm": 130.2,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "en/reel_v3_297_pov_overblik_cfo.mp4": {
+  "bpm": 109.2,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_298_pov_valuta_gaeld.mp4": {
+  "bpm": 124.0,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "Fm"
+ },
+ "en/reel_v3_299_pov_kunde_uk.mp4": {
+  "bpm": 124.3,
+  "duration": 14.0,
+  "genre": "house",
+  "key": "B"
+ },
+ "en/reel_v3_300_pov_bilag_billede.mp4": {
+  "bpm": 113.8,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Gm"
+ },
+ "en/reel_v3_301_pov_ny_partner.mp4": {
+  "bpm": 125.0,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "F#m"
+ },
+ "en/reel_v3_302_pov_aften_betaling.mp4": {
+  "bpm": 146.7,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Dm"
+ },
+ "en/reel_v3_303_pov_messe_barcelona.mp4": {
+  "bpm": 107.9,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_304_pov_revisor_glad.mp4": {
+  "bpm": 115.8,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "en/reel_v3_305_pov_ingen_koe.mp4": {
+  "bpm": 138.9,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "en/reel_v3_306_pov_konto_godkendt.mp4": {
+  "bpm": 105.4,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "Em"
+ },
+ "en/reel_v3_307_pov_valutakunde_canada.mp4": {
+  "bpm": 147.4,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_308_pov_kort_mistet.mp4": {
+  "bpm": 143.7,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "F"
+ },
+ "en/reel_v3_309_pov_kunde_betaler_forkert.mp4": {
+  "bpm": 146.3,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Gm"
+ },
+ "en/reel_v3_310_pov_realtime_salg.mp4": {
+  "bpm": 132.2,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "A#"
+ },
+ "en/reel_v3_311_pov_international_team.mp4": {
+  "bpm": 95.2,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "Bm"
+ },
+ "en/reel_v3_312_pov_dobbelt_tjek.mp4": {
+  "bpm": 102.3,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "A#m"
+ },
+ "en/reel_v3_313_pov_kunde_schweiz.mp4": {
+  "bpm": 111.3,
+  "duration": 14.0,
+  "genre": "amapiano",
+  "key": "F#"
+ },
+ "en/reel_v3_314_pov_budget_maaned.mp4": {
+  "bpm": 93.9,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A#m"
+ },
+ "en/reel_v3_315_pov_lille_firma_stor_kunde.mp4": {
+  "bpm": 88.6,
+  "duration": 11.0,
+  "genre": "lofi",
+  "key": "E"
+ },
+ "en/reel_v3_316_pov_glemte_password.mp4": {
+  "bpm": 131.7,
+  "duration": 11.0,
+  "genre": "ukg",
+  "key": "C#m"
+ },
+ "en/reel_v3_317_pov_kurs_tjek.mp4": {
+  "bpm": 103.5,
+  "duration": 11.0,
+  "genre": "synthpop",
+  "key": "Dm"
+ },
+ "en/reel_v3_318_pov_kunde_mexico.mp4": {
+  "bpm": 130.4,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "A"
+ },
+ "en/reel_v3_319_pov_okonomi_fredag.mp4": {
+  "bpm": 130.1,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v3_320_pov_ansoegning_pas.mp4": {
+  "bpm": 145.0,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_321_pov_konto_spaerret_mistanke.mp4": {
+  "bpm": 140.2,
+  "duration": 11.0,
+  "genre": "trap",
+  "key": "Am"
+ },
+ "en/reel_v3_322_pov_eksport_knap.mp4": {
+  "bpm": 131.3,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "E"
+ },
+ "en/reel_v3_323_pov_kunde_norge.mp4": {
+  "bpm": 113.7,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "en/reel_v3_324_pov_rejseudgifter.mp4": {
+  "bpm": 92.3,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v3_325_pov_sepa_hurtig.mp4": {
+  "bpm": 121.2,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "A#"
+ },
+ "en/reel_v3_326_pov_spoergsmaal_ejerforhold.mp4": {
+  "bpm": 135.4,
+  "duration": 11.0,
+  "genre": "phonk",
+  "key": "G"
+ },
+ "en/reel_v3_327_pov_tusind_transaktioner.mp4": {
+  "bpm": 124.6,
+  "duration": 11.0,
+  "genre": "house",
+  "key": "G"
+ },
+ "en/reel_v3_328_pov_ny_valuta.mp4": {
+  "bpm": 111.3,
+  "duration": 11.0,
+  "genre": "amapiano",
+  "key": "A"
+ },
+ "en/reel_v3_329_pov_partner_udland.mp4": {
+  "bpm": 96.7,
+  "duration": 11.0,
+  "genre": "reggaeton",
+  "key": "Gm"
+ },
+ "en/reel_v3_330_pov_konto_klar.mp4": {
+  "bpm": 96.1,
+  "duration": 14.0,
+  "genre": "reggaeton",
+  "key": "D#m"
+ },
+ "en/reel_v3_331_liste_faktura_udland.mp4": {
+  "bpm": 131.5,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "G"
+ },
+ "en/reel_v3_332_liste_svindel_tegn.mp4": {
+  "bpm": 106.1,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "G"
+ },
+ "en/reel_v3_333_liste_ny_medarbejder.mp4": {
+  "bpm": 145.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_334_liste_medarbejder_stopper.mp4": {
+  "bpm": 110.4,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "D#m"
+ },
+ "en/reel_v3_335_liste_maanedsluk.mp4": {
+  "bpm": 146.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "en/reel_v3_336_liste_foer_udlandsbetaling.mp4": {
+  "bpm": 140.8,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "C#m"
+ },
+ "en/reel_v3_337_liste_ansoegning_klar.mp4": {
+  "bpm": 94.8,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "Dm"
+ },
+ "en/reel_v3_338_liste_sikkerhed_basis.mp4": {
+  "bpm": 107.3,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "D"
+ },
+ "en/reel_v3_339_liste_eksport_klar.mp4": {
+  "bpm": 134.8,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "en/reel_v3_340_liste_kvartal_tjek.mp4": {
+  "bpm": 131.7,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Fm"
+ },
+ "en/reel_v3_341_liste_valuta_hvorfor.mp4": {
+  "bpm": 132.5,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Gm"
+ },
+ "en/reel_v3_342_liste_firmakort_regler.mp4": {
+  "bpm": 80.2,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "C#"
+ },
+ "en/reel_v3_343_liste_iban_tjek.mp4": {
+  "bpm": 144.4,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "A#"
+ },
+ "en/reel_v3_344_liste_revisor_glad.mp4": {
+  "bpm": 94.0,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "G"
+ },
+ "en/reel_v3_345_liste_ivaerksaetter_start.mp4": {
+  "bpm": 112.6,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Am"
+ },
+ "en/reel_v3_346_liste_dont_betalinger.mp4": {
+  "bpm": 97.5,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "B"
+ },
+ "en/reel_v3_347_liste_realtid_fordele.mp4": {
+  "bpm": 95.7,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "F"
+ },
+ "en/reel_v3_348_liste_messe.mp4": {
+  "bpm": 111.0,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "en/reel_v3_349_liste_kunde_betaler_ikke.mp4": {
+  "bpm": 125.4,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "A#m"
+ },
+ "en/reel_v3_350_liste_sepa_vs_swift.mp4": {
+  "bpm": 145.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_351_liste_vaner_cfo.mp4": {
+  "bpm": 145.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v3_352_liste_freelancer_betal.mp4": {
+  "bpm": 113.6,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "C"
+ },
+ "en/reel_v3_353_liste_konto_tjek.mp4": {
+  "bpm": 133.0,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Gm"
+ },
+ "en/reel_v3_354_liste_svindel_reaktion.mp4": {
+  "bpm": 131.3,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Em"
+ },
+ "en/reel_v3_355_liste_eksport_marked.mp4": {
+  "bpm": 82.6,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "F"
+ },
+ "en/reel_v3_356_liste_bilag_system.mp4": {
+  "bpm": 100.3,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Am"
+ },
+ "en/reel_v3_357_liste_godkend_betaling.mp4": {
+  "bpm": 130.7,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Am"
+ },
+ "en/reel_v3_358_liste_ansvar_team.mp4": {
+  "bpm": 97.9,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "E"
+ },
+ "en/reel_v3_359_liste_valuta_fejl.mp4": {
+  "bpm": 110.5,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Em"
+ },
+ "en/reel_v3_360_liste_onboard_hurtigt.mp4": {
+  "bpm": 129.7,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "F#m"
+ },
+ "en/reel_v3_361_liste_internationale_kunder.mp4": {
+  "bpm": 147.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "G#"
+ },
+ "en/reel_v3_362_liste_kortgraenser_ex.mp4": {
+  "bpm": 132.2,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "F#m"
+ },
+ "en/reel_v3_363_liste_fredag_rutine.mp4": {
+  "bpm": 131.3,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v3_364_liste_red_flags_mail.mp4": {
+  "bpm": 82.7,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "D#"
+ },
+ "en/reel_v3_365_liste_startup_fejl.mp4": {
+  "bpm": 133.2,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Em"
+ },
+ "en/reel_v3_366_liste_glad_kunde_udland.mp4": {
+  "bpm": 130.1,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v3_367_liste_konto_features.mp4": {
+  "bpm": 84.0,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "F#m"
+ },
+ "en/reel_v3_368_liste_rejse_check.mp4": {
+  "bpm": 141.0,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_369_liste_kurs_tips.mp4": {
+  "bpm": 79.8,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "G#m"
+ },
+ "en/reel_v3_370_liste_adgang_niveauer.mp4": {
+  "bpm": 91.5,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "D"
+ },
+ "en/reel_v3_371_liste_revisor_vil_have.mp4": {
+  "bpm": 143.2,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "D#m"
+ },
+ "en/reel_v3_372_liste_vaekst_signaler.mp4": {
+  "bpm": 113.9,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "A#"
+ },
+ "en/reel_v3_373_liste_ugentligt_overblik.mp4": {
+  "bpm": 104.9,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_374_liste_konto_sikker_ferie.mp4": {
+  "bpm": 110.4,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "A#m"
+ },
+ "en/reel_v3_375_liste_euro_lande_ikke.mp4": {
+  "bpm": 111.3,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Bm"
+ },
+ "en/reel_v3_376_liste_ikke_eu_euro.mp4": {
+  "bpm": 130.4,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_377_liste_usd_lande.mp4": {
+  "bpm": 114.0,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "Gm"
+ },
+ "en/reel_v3_378_liste_chf_lande.mp4": {
+  "bpm": 144.2,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Cm"
+ },
+ "en/reel_v3_379_liste_dkk_lande.mp4": {
+  "bpm": 85.3,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "A#"
+ },
+ "en/reel_v3_380_liste_dollar_lande.mp4": {
+  "bpm": 112.8,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "B"
+ },
+ "en/reel_v3_381_liste_peso_lande.mp4": {
+  "bpm": 113.2,
+  "duration": 14.3,
+  "genre": "amapiano",
+  "key": "Dm"
+ },
+ "en/reel_v3_382_liste_krone_lande.mp4": {
+  "bpm": 131.0,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "Bm"
+ },
+ "en/reel_v3_383_liste_dinar_dirham.mp4": {
+  "bpm": 132.7,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_384_liste_rupee_lande.mp4": {
+  "bpm": 143.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_385_liste_kassen_klar.mp4": {
+  "bpm": 132.0,
+  "duration": 14.3,
+  "genre": "ukg",
+  "key": "G#m"
+ },
+ "en/reel_v3_386_liste_et_nyt_marked.mp4": {
+  "bpm": 84.5,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "D#m"
+ },
+ "en/reel_v3_387_liste_virksomhed_vs_privat.mp4": {
+  "bpm": 86.6,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "F#"
+ },
+ "en/reel_v3_388_liste_kyc_spoergsmaal.mp4": {
+  "bpm": 96.3,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "C#m"
+ },
+ "en/reel_v3_389_liste_cash_flow.mp4": {
+  "bpm": 82.4,
+  "duration": 14.3,
+  "genre": "lofi",
+  "key": "G#"
+ },
+ "en/reel_v3_390_liste_betalingsflow.mp4": {
+  "bpm": 143.6,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Bm"
+ },
+ "en/reel_v3_391_liste_kort_misbrug.mp4": {
+  "bpm": 134.0,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Am"
+ },
+ "en/reel_v3_392_liste_aarsafslut.mp4": {
+  "bpm": 134.4,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Dm"
+ },
+ "en/reel_v3_393_liste_ord_kend.mp4": {
+  "bpm": 108.5,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "C#m"
+ },
+ "en/reel_v3_394_liste_hurtig_svar.mp4": {
+  "bpm": 120.6,
+  "duration": 14.3,
+  "genre": "house",
+  "key": "E"
+ },
+ "en/reel_v3_395_liste_mere_tid.mp4": {
+  "bpm": 142.8,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "G#m"
+ },
+ "en/reel_v3_396_liste_global_fra_dk.mp4": {
+  "bpm": 97.3,
+  "duration": 14.3,
+  "genre": "reggaeton",
+  "key": "A#"
+ },
+ "en/reel_v3_397_liste_godt_nytaar.mp4": {
+  "bpm": 101.1,
+  "duration": 14.3,
+  "genre": "synthpop",
+  "key": "G#m"
+ },
+ "en/reel_v3_398_liste_sommer.mp4": {
+  "bpm": 140.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "Fm"
+ },
+ "en/reel_v3_399_liste_konto_myter_stop.mp4": {
+  "bpm": 132.5,
+  "duration": 14.3,
+  "genre": "phonk",
+  "key": "Cm"
+ },
+ "en/reel_v3_400_liste_overblik_valuta.mp4": {
+  "bpm": 142.1,
+  "duration": 14.3,
+  "genre": "trap",
+  "key": "F#m"
+ }
+}
