@@ -1,0 +1,50 @@
+[
+{"id":"fn_v4_d1a_da_banken_sagde_nej","genre":"lofi","segments":[
+ {"kind":"hook","main":"Banken har afvist din virksomhed?","dur":3},
+ {"kind":"body","label":"DET BETYDER IKKE","main":"at du er en dårlig kunde","sub":"Mange helt almindelige virksomheder får nej – ofte uden en klar forklaring.","dur":6},
+ {"kind":"body","label":"HVORFOR SIGER BANKEN NEJ?","main":"De skal kunne forstå din virksomhed","sub":"Er ejerstruktur, pengestrømme eller branche svær at forstå, siger mange banker hellere nej end at bruge tid på sagen.","dur":9},
+ {"kind":"body","label":"DET GØR VI","main":"Vi forklarer din virksomhed klart","sub":"Vi gennemgår dokumentationen med dig og ansøger hos en reguleret finansiel partner.","dur":7},
+ {"kind":"cta","label":"SPØRG OS FØRST","main":"Se dine muligheder","sub":"Gratis og uforpligtende","dur":5}]},
+{"id":"fn_v4_d1b_da_nyt_aps","genre":"synthpop","segments":[
+ {"kind":"hook","main":"Nyt ApS. Men ingen bank vil give dig en konto.","dur":3},
+ {"kind":"body","label":"PROBLEMET","main":"Uden konto går alt i stå","sub":"Du kan hverken indbetale kapital, sende fakturaer eller få NemKonto på plads.","dur":6},
+ {"kind":"body","label":"HVORFOR?","main":"Nye selskaber har ingen historik","sub":"Derfor kigger banken ekstra på ejerne, forretningen og de forventede betalinger.","dur":9},
+ {"kind":"body","label":"GØR DET HER","main":"Beskriv forretningen kort og klart","sub":"Hvem er kunderne, og hvor kommer pengene fra? Vi hjælper med resten af ansøgningen.","dur":7},
+ {"kind":"cta","label":"KOM I GANG","main":"Start ansøgning","sub":"Digitalt på under 10 minutter","dur":5}]},
+{"id":"fn_v4_d1a_en_bank_said_no","genre":"lofi","segments":[
+ {"kind":"hook","main":"Rejected by your bank?","dur":3},
+ {"kind":"body","label":"THAT DOESN'T MEAN","main":"you're a bad customer","sub":"Ordinary businesses get turned down every day – often with no clear reason.","dur":6},
+ {"kind":"body","label":"WHY BANKS SAY NO","main":"They need to understand you","sub":"If your ownership or money flows are hard to read, many banks simply decline.","dur":9},
+ {"kind":"body","label":"WHAT WE DO","main":"We present your business clearly","sub":"We review your documents and apply with a regulated financial partner.","dur":7},
+ {"kind":"cta","label":"ASK US FIRST","main":"See your options","sub":"Free, no obligation","dur":5}]},
+{"id":"fn_v4_d1b_en_eur_conversion","genre":"house","segments":[
+ {"kind":"hook","main":"Your client pays in EUR. Your bank converts it instantly. Why?","dur":3},
+ {"kind":"body","label":"THE PROBLEM","main":"Every conversion can cost you","sub":"Automatic conversion often hides a margin in the exchange rate.","dur":6},
+ {"kind":"body","label":"THE FIX","main":"Hold the currency you receive","sub":"Keep EUR as EUR, pay suppliers in the same currency, and convert only when it suits you.","dur":9},
+ {"kind":"body","label":"WITH FINNORDIC","main":"Balances in 74 currencies","sub":"See the rate before you approve a payment.","dur":7},
+ {"kind":"cta","label":"GET STARTED","main":"Start your application","sub":"Danish business account, international payments","dur":5}]},
+{"id":"fn_v4_d2a_da_tre_ting","genre":"amapiano","segments":[
+ {"kind":"hook","main":"3 ting, du skal have klar, før du søger erhvervskonto","dur":3},
+ {"kind":"body","label":"1","main":"Ejerbog og reelle ejere","sub":"Hvem ejer og styrer virksomheden – også bag et holdingselskab.","dur":6},
+ {"kind":"body","label":"2","main":"Hvad virksomheden laver","sub":"En kort, konkret beskrivelse af forretningen og dine kunder.","dur":7},
+ {"kind":"body","label":"3","main":"Hvor pengene kommer fra","sub":"Og hvor de skal hen. Forventede beløb og lande.","dur":7},
+ {"kind":"cta","label":"VI HJÆLPER","main":"Vi tjekker dokumenterne med dig","sub":"Gem videoen til senere","dur":5}]},
+{"id":"fn_v4_d2b_da_iban","genre":"synthpop","segments":[
+ {"kind":"hook","main":"Din udenlandske kunde beder om din IBAN","dur":3},
+ {"kind":"body","label":"FINTECH PÅ 30 SEKUNDER","main":"Hvad er en IBAN?","sub":"Et internationalt kontonummer, der fortæller, hvilket land og hvilken konto pengene skal til.","dur":8},
+ {"kind":"body","label":"HUSK","main":"Forkerte oplysninger forsinker betalinger","sub":"Send altid IBAN og BIC/SWIFT samlet til udenlandske kunder.","dur":7},
+ {"kind":"body","label":"MED FINNORDIC","main":"Kontooplysninger til betalinger fra udlandet","sub":"Mulighed for DKK-IBAN efter partnerens godkendelse.","dur":7},
+ {"kind":"cta","label":"FØLG MED","main":"Flere forklaringer hver uge","sub":"","dur":5}]},
+{"id":"fn_v4_d2a_en_iban_local","genre":"house","segments":[
+ {"kind":"hook","main":"IBAN or local account number?","dur":3},
+ {"kind":"body","label":"FINTECH IN 30 SECONDS","main":"IBAN works across borders","sub":"It tells the payer which country and which account the money goes to.","dur":8},
+ {"kind":"body","label":"LOCAL DETAILS","main":"Let clients pay you like a local","sub":"In selected countries, local account details make payments faster and simpler.","dur":7},
+ {"kind":"body","label":"WITH FINNORDIC","main":"Both options in one account","sub":"Depending on partner and country.","dur":7},
+ {"kind":"cta","label":"FOLLOW","main":"More 30-second explainers","sub":"","dur":5}]},
+{"id":"fn_v4_d2b_en_foreign_owner","genre":"lofi","segments":[
+ {"kind":"hook","main":"Danish company. Foreign owner. No bank will talk to you?","dur":3},
+ {"kind":"body","label":"THE PROBLEM","main":"Extra checks, long waits","sub":"Foreign ownership often means more questions – and more rejections.","dur":6},
+ {"kind":"body","label":"WHAT MATTERS","main":"Clear ownership documents","sub":"Passport, proof of address and a simple ownership chart change everything.","dur":9},
+ {"kind":"body","label":"WHAT WE DO","main":"We help you prepare and apply","sub":"With a regulated financial partner that assesses your case.","dur":7},
+ {"kind":"cta","label":"ASK US FIRST","main":"Talk to a Danish advisor","sub":"","dur":5}]}
+]
