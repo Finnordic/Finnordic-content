@@ -1,0 +1,50 @@
+[
+{"id":"fn_v4_d3a_da_ingen_begrundelse","genre":"lofi","segments":[
+ {"kind":"hook","main":"\"Vi kan ikke oplyse årsagen.\" Kender du den?","dur":3},
+ {"kind":"body","label":"BANKEN SAGDE NEJ","main":"Kontoen lukkes – uden forklaring","sub":"Det føles uretfærdigt. Og pludselig står virksomheden uden konto.","dur":6},
+ {"kind":"body","label":"DET SKAL DU VIDE","main":"Banken må ikke altid fortælle hvorfor","sub":"Hvidvaskreglerne kan forhindre banken i at oplyse årsagen. Det handler ikke altid om dig.","dur":9},
+ {"kind":"body","label":"DET GØR DU NU","main":"Fokusér på en ny løsning – hurtigt","sub":"Vi hjælper med ansøgningen hos en reguleret finansiel partner.","dur":7},
+ {"kind":"cta","label":"KENDER DU DET?","main":"Skriv JA i kommentarerne","sub":"Spørg os først – link i bio","dur":5}]},
+{"id":"fn_v4_d3b_da_udenlandsk_ejer","genre":"amapiano","segments":[
+ {"kind":"hook","main":"Dansk selskab. Ejeren bor i udlandet.","dur":3},
+ {"kind":"body","label":"PROBLEMET","main":"Ekstra spørgsmål. Ofte et nej.","sub":"Udenlandsk ejerskab er en af de hyppigste grunde til afslag.","dur":6},
+ {"kind":"body","label":"DET AFGØR SAGEN","main":"Klare papirer om de reelle ejere","sub":"Pas, adressebevis og en enkel oversigt over ejerstrukturen gør den store forskel.","dur":9},
+ {"kind":"body","label":"DET GØR VI","main":"Vi samler dokumentationen med dig","sub":"Og ansøger hos en reguleret partner, der vurderer sagen konkret.","dur":7},
+ {"kind":"cta","label":"SE MERE","main":"Erhvervskonto med udenlandsk ejer","sub":"","dur":5}]},
+{"id":"fn_v4_d3a_en_cant_tell_you","genre":"lofi","segments":[
+ {"kind":"hook","main":"\"We can't tell you why.\" Sound familiar?","dur":3},
+ {"kind":"body","label":"THE BANK SAID NO","main":"Account closed. No explanation.","sub":"It feels unfair – and suddenly your business has no account.","dur":6},
+ {"kind":"body","label":"WHAT TO KNOW","main":"Banks can't always share the reason","sub":"Anti-money-laundering rules sometimes prevent it. It isn't always about you.","dur":9},
+ {"kind":"body","label":"WHAT TO DO","main":"Focus on a new solution – fast","sub":"We help you apply with a regulated financial partner.","dur":7},
+ {"kind":"cta","label":"BEEN THERE?","main":"Comment YES below","sub":"Ask us first – link in bio","dur":5}]},
+{"id":"fn_v4_d3b_en_supplier_rate","genre":"house","segments":[
+ {"kind":"hook","main":"Paying suppliers in Asia? Watch the exchange rate.","dur":3},
+ {"kind":"body","label":"THE PROBLEM","main":"The fee is visible. The margin isn't.","sub":"A small markup in the rate adds up on every payment.","dur":6},
+ {"kind":"body","label":"THE FIX","main":"See the rate before you approve","sub":"And pay in the supplier's currency when it makes sense.","dur":9},
+ {"kind":"body","label":"WITH FINNORDIC","main":"74 currencies, 200+ countries","sub":"One Danish business account for international payments.","dur":7},
+ {"kind":"cta","label":"TALK TO US","main":"Book a free call","sub":"","dur":5}]},
+{"id":"fn_v4_d4a_da_compliance_brev","genre":"synthpop","segments":[
+ {"kind":"hook","main":"Banken kræver pludselig nye dokumenter?","dur":3},
+ {"kind":"body","label":"DET SKER OFTE","main":"Kort frist. Uklare spørgsmål.","sub":"Mange virksomheder får brevet uden at vide, hvad banken egentlig vil se.","dur":6},
+ {"kind":"body","label":"SÅDAN SVARER DU","main":"Samlet, fuldstændigt og til tiden","sub":"Ejere, reelle ejere, forretningen og pengestrømmene – i ét svar.","dur":9},
+ {"kind":"body","label":"BRUG FOR EN NY KONTO?","main":"Vi hjælper ved siden af","sub":"Ansøgning hos en reguleret finansiel partner.","dur":7},
+ {"kind":"cta","label":"DEL DEN","main":"Send til en, der lige fik brevet","sub":"","dur":5}]},
+{"id":"fn_v4_d4b_da_valutamargin","genre":"house","segments":[
+ {"kind":"hook","main":"Du betaler måske mere for at veksle, end du tror","dur":3},
+ {"kind":"body","label":"FINTECH PÅ 30 SEKUNDER","main":"Gebyret ser du. Kursen gør du ikke.","sub":"Ved automatisk veksling kan der ligge en margin i kursen.","dur":7},
+ {"kind":"body","label":"DET KAN DU GØRE","main":"Hold saldi i fremmed valuta","sub":"Og veksl først, når det passer dig.","dur":8},
+ {"kind":"body","label":"MED FINNORDIC","main":"74 valutaer – se kursen først","sub":"Før du godkender en betaling.","dur":7},
+ {"kind":"cta","label":"BOOK","main":"En gratis samtale","sub":"","dur":5}]},
+{"id":"fn_v4_d4a_en_kyb","genre":"synthpop","segments":[
+ {"kind":"hook","main":"KYB: three letters that decide your business account","dur":3},
+ {"kind":"body","label":"FINTECH IN 30 SECONDS","main":"Know Your Business","sub":"Who owns the company, what it does, and where the money comes from.","dur":8},
+ {"kind":"body","label":"WHY IT MATTERS","main":"Missing pieces stall applications","sub":"Clear documents up front mean fewer questions later.","dur":7},
+ {"kind":"body","label":"WHAT WE DO","main":"We check your documents first","sub":"Before they go to the regulated partner.","dur":7},
+ {"kind":"cta","label":"SAVE THIS","main":"For your next application","sub":"","dur":5}]},
+{"id":"fn_v4_d4b_en_three_things","genre":"amapiano","segments":[
+ {"kind":"hook","main":"3 things to prepare before applying for a business account","dur":3},
+ {"kind":"body","label":"1","main":"Owners and beneficial owners","sub":"Including any holding companies in between.","dur":6},
+ {"kind":"body","label":"2","main":"What your business does","sub":"A short, concrete description of products and customers.","dur":7},
+ {"kind":"body","label":"3","main":"Expected money flows","sub":"Where payments come from and where they go.","dur":7},
+ {"kind":"cta","label":"GET STARTED","main":"Start your application","sub":"We help with the documents","dur":5}]}
+]
