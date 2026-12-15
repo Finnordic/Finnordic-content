@@ -1,0 +1,26 @@
+[
+{"id":"fn_v4_d5a_da_brancher","genre":"lofi","segments":[
+ {"kind":"hook","main":"Nogle brancher får nej, før de har sagt hej","dur":3},
+ {"kind":"body","label":"BANKEN SAGDE NEJ","main":"Rejse, import, gaming, konsulenter","sub":"Især med udenlandske kunder er mange banker tilbageholdende.","dur":6},
+ {"kind":"body","label":"DET SKAL DU VIDE","main":"Det handler om risiko – ikke om dig","sub":"Afslaget er bankens risikovurdering. Det siger ikke, om din virksomhed er seriøs.","dur":9},
+ {"kind":"body","label":"DET GØR VI","main":"Vi søger hos partnere, der ser nærmere på sagen","sub":"Vi ansøger hos regulerede partnere, der vurderer din virksomhed konkret.","dur":7},
+ {"kind":"cta","label":"HVILKEN BRANCHE?","main":"Skriv den i kommentarerne","sub":"Spørg os først – link i bio","dur":5}]},
+{"id":"fn_v4_d5b_da_privat_konto","genre":"synthpop","segments":[
+ {"kind":"hook","main":"Kører din virksomhed stadig over din private konto?","dur":3},
+ {"kind":"body","label":"PROBLEMET","main":"Rod i bogføring, moms og skat","sub":"Private køb og firmabetalinger blandes sammen – og det tager tid at rydde op.","dur":6},
+ {"kind":"body","label":"DET SKAL DU VIDE","main":"Også små virksomheder har gavn af en separat konto","sub":"Selv en enkeltmandsvirksomhed får et langt bedre overblik med en konto kun til forretningen.","dur":9},
+ {"kind":"body","label":"DET GØR VI","main":"Vi hjælper med ansøgningen","sub":"Dansk erhvervskonto via en reguleret finansiel partner.","dur":7},
+ {"kind":"cta","label":"KOM I GANG","main":"Se dine muligheder","sub":"Link i bio","dur":5}]},
+{"id":"fn_v4_d5a_en_industries","genre":"house","segments":[
+ {"kind":"hook","main":"Some industries get a no before they say hello","dur":3},
+ {"kind":"body","label":"THE BANK SAID NO","main":"Travel, import, consulting","sub":"Especially with foreign clients, many banks hesitate.","dur":6},
+ {"kind":"body","label":"WHAT TO KNOW","main":"It's about risk appetite – not you","sub":"A rejection reflects the bank's risk policy, not whether your business is legitimate.","dur":9},
+ {"kind":"body","label":"WHAT WE DO","main":"We apply with partners who look closer","sub":"Regulated partners that assess your case on its merits.","dur":7},
+ {"kind":"cta","label":"YOUR INDUSTRY?","main":"Drop it in the comments","sub":"Ask us first – link in bio","dur":5}]},
+{"id":"fn_v4_d5b_en_five_currencies","genre":"amapiano","segments":[
+ {"kind":"hook","main":"Selling online in 5 currencies?","dur":3},
+ {"kind":"body","label":"THE PROBLEM NOBODY MENTIONS","main":"Every conversion eats your margin","sub":"Converting each payment to DKK – and back again for suppliers – adds up.","dur":6},
+ {"kind":"body","label":"THE FIX","main":"Receive, hold, pay – same currency","sub":"Keep the currency you earn, pay suppliers in it, and convert only when needed.","dur":9},
+ {"kind":"body","label":"WITH FINNORDIC","main":"Balances in 74 currencies","sub":"One Danish business account for international payments.","dur":7},
+ {"kind":"cta","label":"GET STARTED","main":"Start your application","sub":"Link in bio","dur":5}]}
+]
