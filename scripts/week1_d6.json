@@ -1,0 +1,26 @@
+[
+{"id":"fn_v4_d6a_da_lokale_kontonumre","genre":"house","segments":[
+ {"kind":"hook","main":"Din tyske kunde vil betale som en lokal. Kan du modtage det?","dur":3},
+ {"kind":"body","label":"PROBLEMET","main":"Besværlige overførsler = langsomme betalinger","sub":"Udenlandske kunder betaler ofte senere, når overførslen er dyr eller kompliceret.","dur":6},
+ {"kind":"body","label":"FINTECH PÅ 30 SEKUNDER","main":"Lokale kontooplysninger","sub":"I udvalgte lande kan kunden betale til lokale kontooplysninger – som om du var en lokal virksomhed.","dur":9},
+ {"kind":"body","label":"MED FINNORDIC","main":"En del af kontoen","sub":"Afhængigt af land og partner. Kontoen leveres af en reguleret finansiel partner.","dur":7},
+ {"kind":"cta","label":"KOM I GANG","main":"Start ansøgning","sub":"finnordic.io","dur":5}]},
+{"id":"fn_v4_d6b_da_holdingselskab","genre":"lofi","segments":[
+ {"kind":"hook","main":"Holdingselskab med få transaktioner?","dur":3},
+ {"kind":"body","label":"DET SKAL DU VIDE, FØR DU ANSØGER","main":"Banken stiller flere spørgsmål","sub":"En ejerstruktur i flere led er svær at forstå udefra.","dur":6},
+ {"kind":"body","label":"DET LØSER DET MESTE","main":"Koncerndiagram + kort formål","sub":"Vis hvem der ejer hvad, og skriv kort, hvorfor holdingselskabet findes, og hvilke betalinger der kommer.","dur":9},
+ {"kind":"body","label":"DET GØR VI","main":"Vi har skrevet en guide til holdingselskaber","sub":"Og vi gennemgår dokumentationen med dig før ansøgningen.","dur":7},
+ {"kind":"cta","label":"LÆS GUIDEN","main":"Link i bio","sub":"Gem videoen til senere","dur":5}]},
+{"id":"fn_v4_d6a_en_where_money_held","genre":"synthpop","segments":[
+ {"kind":"hook","main":"Using a fintech? Ask this one question.","dur":3},
+ {"kind":"body","label":"THE PROBLEM","main":"Who actually holds your money?","sub":"Many business owners don't know which institution holds their funds.","dur":6},
+ {"kind":"body","label":"FINTECH IN 30 SECONDS","main":"Ask: which regulated institution holds client money?","sub":"A clear answer tells you who is responsible for your funds.","dur":9},
+ {"kind":"body","label":"AT FINNORDIC","main":"Funds are held by the regulated partner","sub":"Never by FinNordic. We help you with the application.","dur":7},
+ {"kind":"cta","label":"LEARN MORE","main":"Read more at finnordic.io","sub":"","dur":5}]},
+{"id":"fn_v4_d6b_en_holding_companies","genre":"amapiano","segments":[
+ {"kind":"hook","main":"Holding company. Few transactions. Endless bank questions?","dur":3},
+ {"kind":"body","label":"FOUNDER BANKING","main":"Multi-layer ownership is hard to read","sub":"From the outside, banks can't see why the structure exists.","dur":6},
+ {"kind":"body","label":"WHAT SOLVES MOST OF IT","main":"A group chart + a short purpose statement","sub":"Show who owns what, why the holding exists, and which payments to expect.","dur":9},
+ {"kind":"body","label":"WHAT WE DO","main":"We walk you through it in English","sub":"Our holding company guide is in Danish – we'll explain it and review your documents.","dur":7},
+ {"kind":"cta","label":"ASK US FIRST","main":"Link in bio","sub":"","dur":5}]}
+]
