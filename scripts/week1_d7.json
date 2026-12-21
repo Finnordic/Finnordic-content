@@ -1,0 +1,26 @@
+[
+{"id":"fn_v4_d7a_da_tre_ting_nu","genre":"phonk","segments":[
+ {"kind":"hook","main":"Banken afviste din erhvervskonto. Gør det her nu.","dur":3},
+ {"kind":"body","label":"BANKEN SAGDE NEJ","main":"De fleste gør ingenting","sub":"Og mister uger, hvor de hverken kan fakturere eller betale løn.","dur":6},
+ {"kind":"body","label":"TRE TING DU GØR NU","main":"1. Bed om begrundelsen skriftligt\n2. Saml dokumentationen\n3. Søg flere steder parallelt","sub":"","dur":9},
+ {"kind":"body","label":"DET HJÆLPER VI MED","main":"Punkt 2 og 3","sub":"Vi gennemgår dokumenterne med dig og står for ansøgningen.","dur":7},
+ {"kind":"cta","label":"GEM OG DEL","main":"Spørg os først","sub":"Link i bio","dur":5}]},
+{"id":"fn_v4_d7b_da_hvorfor_finnordic","genre":"lofi","segments":[
+ {"kind":"hook","main":"Hvorfor FinNordic findes.","dur":3},
+ {"kind":"body","label":"IVÆRKSÆTTERENS BANKPROBLEMER","main":"Uden konto står virksomheden stille","sub":"Ingen kapitalindskud, ingen fakturaer, ingen løn.","dur":6},
+ {"kind":"body","label":"VORES HOLDNING","main":"Du skal kunne drive virksomhed – også når banken siger nej","sub":"","dur":9},
+ {"kind":"body","label":"DERFOR","main":"Vi hjælper med hele ansøgningen","sub":"Fra første spørgsmål til færdig ansøgning – på dansk.","dur":7},
+ {"kind":"cta","label":"FØLG MED","main":"Spørg os om alt","sub":"finnordic.io","dur":5}]},
+{"id":"fn_v4_d7a_en_three_things_now","genre":"ukg","segments":[
+ {"kind":"hook","main":"Your bank rejected you. Do this next.","dur":3},
+ {"kind":"body","label":"THE BANK SAID NO","main":"Most people just wait","sub":"And lose weeks without being able to invoice or pay salaries.","dur":6},
+ {"kind":"body","label":"THREE THINGS TO DO NOW","main":"1. Ask for the reason in writing\n2. Gather your documents\n3. Apply in parallel","sub":"","dur":9},
+ {"kind":"body","label":"WHERE WE HELP","main":"Steps 2 and 3","sub":"We review your documents with you and handle the application.","dur":7},
+ {"kind":"cta","label":"SAVE AND SHARE","main":"Ask us first","sub":"Link in bio","dur":5}]},
+{"id":"fn_v4_d7b_en_one_account","genre":"house","segments":[
+ {"kind":"hook","main":"One account for Denmark and your international clients.","dur":3},
+ {"kind":"body","label":"CROSS-BORDER BUSINESS","main":"Separate foreign accounts are slow and costly","sub":"Every extra account means extra fees, logins and paperwork.","dur":6},
+ {"kind":"body","label":"WHAT YOU GET","main":"74 currencies. 200+ countries.","sub":"Plus local account details in selected countries.","dur":9},
+ {"kind":"body","label":"WITH FINNORDIC","main":"Built for cross-border business","sub":"Receive, hold and pay in the currency you need.","dur":7},
+ {"kind":"cta","label":"GET STARTED","main":"Start your application","sub":"finnordic.io","dur":5}]}
+]
