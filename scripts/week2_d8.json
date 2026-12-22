@@ -1,0 +1,26 @@
+[
+{"id":"fn_v4_d8a_da_opsagt","genre":"phonk","segments":[
+ {"kind":"hook","main":"Banken har opsagt jeres erhvervskonto. Gør det her i dag.","dur":3},
+ {"kind":"body","label":"BANKEN SAGDE NEJ","main":"Fristen løber","sub":"Og fakturaer og løn skal stadig betales.","dur":6},
+ {"kind":"body","label":"GØR DET HER NU","main":"1. Notér fristen\n2. Gem brevet\n3. List alle faste betalinger","sub":"Alt, der skal flyttes til en ny konto.","dur":9},
+ {"kind":"body","label":"DET HJÆLPER VI MED","main":"Start en ny ansøgning med det samme","sub":"Vi hjælper med dokumenterne og ansøgningen.","dur":7},
+ {"kind":"cta","label":"SPØRG OS FØRST","main":"Spørg os først","sub":"Link i bio","dur":5}]},
+{"id":"fn_v4_d8b_da_kapitalindskud","genre":"lofi","segments":[
+ {"kind":"hook","main":"Du vil stifte et ApS. Hvor skal kapitalen stå?","dur":3},
+ {"kind":"body","label":"IVÆRKSÆTTERENS BANKPROBLEMER","main":"Mange opdager det først ved stiftelsen","sub":"De mangler en konto til selskabskapitalen.","dur":6},
+ {"kind":"body","label":"KOM I GANG TIDLIGT","main":"Hav det klar på skrift","sub":"Ejere, formål og forventede betalinger.","dur":9},
+ {"kind":"body","label":"DET HJÆLPER VI MED","main":"Hele ansøgningen","sub":"Fra første spørgsmål til færdig ansøgning – på dansk.","dur":7},
+ {"kind":"cta","label":"KOM I GANG","main":"Start ansøgning","sub":"finnordic.io","dur":5}]},
+{"id":"fn_v4_d8a_en_account_closed","genre":"ukg","segments":[
+ {"kind":"hook","main":"Your bank closed your business account. Do this today.","dur":3},
+ {"kind":"body","label":"THE BANK SAID NO","main":"The deadline is running","sub":"And invoices and salaries still need paying.","dur":6},
+ {"kind":"body","label":"DO THIS NOW","main":"1. Note the deadline\n2. Keep the letter\n3. List every recurring payment","sub":"Everything that has to move to a new account.","dur":9},
+ {"kind":"body","label":"WHERE WE HELP","main":"Start a new application right away","sub":"We help with the documents and the application.","dur":7},
+ {"kind":"cta","label":"ASK US FIRST","main":"Ask us first","sub":"Link in bio","dur":5}]},
+{"id":"fn_v4_d8b_en_invoice_eur","genre":"house","segments":[
+ {"kind":"hook","main":"Invoicing EU clients in EUR from Denmark? Read this first.","dur":3},
+ {"kind":"body","label":"CROSS-BORDER BUSINESS","main":"Unclear details mean late payments","sub":"Clients wait when they can't see how to pay you.","dur":6},
+ {"kind":"body","label":"PUT THIS ON EVERY INVOICE","main":"IBAN\nSWIFT/BIC\nCurrency\nInvoice number","sub":"","dur":9},
+ {"kind":"body","label":"WITH FINNORDIC","main":"Receive and hold EUR","sub":"Convert only when you choose to.","dur":7},
+ {"kind":"cta","label":"GET STARTED","main":"Start your application","sub":"finnordic.io","dur":5}]}
+]
