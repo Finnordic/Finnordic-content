@@ -1,0 +1,24 @@
+[
+{"id":"fn_v4_d9_da_valuta_31dec","genre":"house",
+ "style":{"bg":"#F3EEE4","text":"#1B1B1F","accent":"#E4572E","accent2":"#E4572E","sub":"#5A5A63","layout":"left","logo":false,"wordmark":"finnordic.io","url":"finnordic.io","fade":0.15,"zoom":false,"hook_size":100,"main_size":78,"label_bar":true},
+ "segments":[
+ {"kind":"hook","main":"31. december:\nHar firmaet penge i EUR eller USD?","dur":2.5},
+ {"kind":"body","label":"ÅRSREGNSKABET","main":"Saldoen skal med til kursen på dagen","sub":"Som udgangspunkt omregnes saldi i fremmed valuta til kursen på balancedagen.","dur":5},
+ {"kind":"body","label":"GØR DET FØR NYTÅR","main":"Gem saldoen for hver valuta pr. 31/12","sub":"Så har bogholderen beløb, valuta og dato samlet ét sted.","dur":6},
+ {"kind":"cta","label":"SEND DEN VIDERE","main":"Send den til den, der laver jeres bogføring","sub":"Én dansk erhvervskonto til flere valutaer","dur":5}]},
+{"id":"ba_v4_d9_da_nemkonto","genre":"trap",
+ "style":{"bg":"#111111","bg2":"#1E1A12","text":"#FFFFFF","accent":"#FFC83D","accent2":"#FFC83D","sub":"#C9C2B0","layout":"top","logo":false,"wordmark":"bankadvokaten.dk","url":"bankadvokaten.dk","fade":0.1,"zoom":false,"hook_size":104,"main_size":80},
+ "segments":[
+ {"kind":"hook","main":"Kontoen lukker om 30 dage.\nEr det jeres NemKonto?","dur":3},
+ {"kind":"body","label":"DET OVERSER MANGE","main":"Udbetalinger fra Skattekontoen går til NemKonto","sub":"Er kontoen lukket, kan pengene ikke komme frem.","dur":6},
+ {"kind":"body","label":"DAG 1 MED NY KONTO","main":"Anvis den nye konto som NemKonto","sub":"Det gøres gennem det pengeinstitut, hvor den nye konto ligger.","dur":7},
+ {"kind":"cta","label":"DEL DEN","main":"Send den til én, der lige har fået et opsigelsesbrev","sub":"Afvist, opsagt eller spærret erhvervskonto?","dur":5}]},
+{"id":"ftd_v4_d9_da_bolig_skattepligt","genre":"amapiano",
+ "style":{"bg":"#E8743B","bg2":"#B83B5E","text":"#FFFFFF","accent":"#FFE8C2","accent2":"#FFE8C2","sub":"#FFEBDD","layout":"bottom","logo":false,"wordmark":"flyttildubai.dk","url":"flyttildubai.dk","fade":0.5,"zoom":true,"hook_size":96,"main_size":74,"label_bar":true},
+ "segments":[
+ {"kind":"hook","main":"Du flytter til Dubai.\nMen beholder lejligheden i Aarhus.","dur":3},
+ {"kind":"body","label":"DANSK SKAT","main":"Så kan du stadig være fuldt skattepligtig i Danmark","sub":"Boligen i Danmark tæller, selvom du bor i Dubai til daglig.","dur":6},
+ {"kind":"body","label":"HOVEDREGLEN","main":"Skattepligten ophører typisk først, når boligen er solgt, opsagt eller lejet ud i mindst 3 år","sub":"Udlejningen skal være uopsigelig fra din side. Kilde: skat.dk","dur":7},
+ {"kind":"body","label":"UAE ER EN ANDEN SAG","main":"UAE's regler afgør ikke din danske skat","sub":"Tal med en skatterådgiver, før du flytter.","dur":5},
+ {"kind":"cta","label":"KENDER DU ÉN?","main":"Send den til én, der overvejer Dubai","sub":"Planen for flytningen:","dur":4}]}
+]
