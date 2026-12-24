@@ -1,0 +1,149 @@
+[
+{
+"id": "fn_v4_d10_da_swift_gebyr",
+"genre": "synthpop",
+"style": {
+"bg": "#0F3D2E",
+"bg2": "#18674C",
+"text": "#FFFFFF",
+"accent": "#8FF0C0",
+"accent2": "#8FF0C0",
+"sub": "#CDEBDD",
+"layout": "center",
+"logo": false,
+"wordmark": "finnordic.io",
+"url": "finnordic.io",
+"fade": 0.3,
+"zoom": true,
+"hook_size": 104,
+"main_size": 76,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Fakturaen lød på 2.000 USD.\nDer landede 1.975.",
+"dur": 2.5
+},
+{
+"kind": "body",
+"label": "HVOR BLEV DE 25 AF?",
+"main": "Ved SWIFT kan banker undervejs trække gebyr af beløbet",
+"sub": "Det er ofte hverken din eller kundens egen bank.",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "SKRIV DET PÅ FAKTURAEN",
+"main": "\"Alle gebyrer betales af afsender (OUR)\"",
+"sub": "Så ved kunden det, før pengene bliver sendt.",
+"dur": 5.5
+},
+{
+"kind": "cta",
+"label": "SEND DEN VIDERE",
+"main": "Send den til den, der laver jeres fakturaer",
+"sub": "Dansk erhvervskonto med betalinger i mange valutaer",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ba_v4_d10_da_loen_spaerret",
+"genre": "phonk",
+"style": {
+"bg": "#B3121B",
+"text": "#FFFFFF",
+"accent": "#FFFFFF",
+"accent2": "#FFD166",
+"sub": "#FFD9D9",
+"layout": "left",
+"logo": false,
+"wordmark": "bankadvokaten.dk",
+"url": "bankadvokaten.dk",
+"fade": 0.08,
+"zoom": false,
+"hook_size": 102,
+"main_size": 78,
+"label_bar": false,
+"bg2": "#5E0A10"
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Kontoen er spærret.\nLønnen skal ud fredag.",
+"dur": 3
+},
+{
+"kind": "body",
+"label": "1. RING I DAG",
+"main": "Spørg banken præcist, hvad de mangler",
+"sub": "Bed om svaret på skrift, så der ikke er tvivl bagefter.",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "2. SVAR SAMLET",
+"main": "Send alt det, de beder om, i én besked",
+"sub": "Halve svar giver ofte nye spørgsmål og mere ventetid.",
+"dur": 5.5
+},
+{
+"kind": "cta",
+"label": "DEL DEN",
+"main": "Send den til den, der laver jeres løn",
+"sub": "Hjælp, når erhvervskontoen er spærret:",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ftd_v4_d10_da_bank_foerste_uge",
+"genre": "reggaeton",
+"style": {
+"bg": "#0E7C86",
+"bg2": "#08435C",
+"text": "#FFFFFF",
+"accent": "#F2D49B",
+"accent2": "#F2D49B",
+"sub": "#D6EEF0",
+"layout": "top",
+"logo": false,
+"wordmark": "flyttildubai.dk",
+"url": "flyttildubai.dk",
+"fade": 0.6,
+"zoom": true,
+"hook_size": 98,
+"main_size": 74,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Du lander i Dubai mandag.\nRegn ikke med en bankkonto fredag.",
+"dur": 3
+},
+{
+"kind": "body",
+"label": "RÆKKEFØLGEN",
+"main": "Lægetjek og biometri kommer før opholdsvisum og Emirates ID",
+"sub": "Og de fleste banker vil typisk se dem, før du får en konto.",
+"dur": 6
+},
+{
+"kind": "body",
+"label": "DE FØRSTE UGER",
+"main": "Hav adgang til penge, der ikke kræver en lokal konto",
+"sub": "Fx dit danske kort. Tjek gebyrer for kortbetaling i udlandet.",
+"dur": 6
+},
+{
+"kind": "cta",
+"label": "KENDER DU ÉN?",
+"main": "Send den til én, der lander i Dubai i januar",
+"sub": "Visum, selskab og bank – trin for trin:",
+"dur": 4
+}
+]
+}
+]
