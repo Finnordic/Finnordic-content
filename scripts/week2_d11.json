@@ -1,0 +1,149 @@
+[
+{
+"id": "fn_v4_d11_da_adgang_nytaar",
+"genre": "ukg",
+"style": {
+"bg": "#1B1464",
+"bg2": "#3A1C71",
+"text": "#FFFFFF",
+"accent": "#FF9F1C",
+"accent2": "#FF9F1C",
+"sub": "#D9D3F5",
+"layout": "bottom",
+"logo": false,
+"wordmark": "finnordic.io",
+"url": "finnordic.io",
+"fade": 0.12,
+"zoom": false,
+"hook_size": 100,
+"main_size": 74,
+"label_bar": false
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Bogholderen stoppede i maj.\nHar hun stadig adgang til kontoen?",
+"dur": 2.8
+},
+{
+"kind": "body",
+"label": "10 MINUTTER I JANUAR",
+"main": "Gå listen igennem: Hvem har login, og hvem har kort?",
+"sub": "Tidligere ansatte, freelancere og den gamle revisor tæller med.",
+"dur": 5
+},
+{
+"kind": "body",
+"label": "LUK DET, DER IKKE BRUGES",
+"main": "Fjern gamle adgange og sæt nye grænser på kortene",
+"sub": "Et aktivt kort uden en fast bruger er en unødig risiko.",
+"dur": 5
+},
+{
+"kind": "cta",
+"label": "TAG DEN SAMMEN",
+"main": "Send den til din medejer, og gør det i fællesskab",
+"sub": "Erhvervskonto med firmakort og individuelle grænser",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ba_v4_d11_da_nye_ejere",
+"genre": "house",
+"style": {
+"bg": "#FFFFFF",
+"bg2": "#EEF2FF",
+"text": "#111827",
+"accent": "#2D5BFF",
+"accent2": "#2D5BFF",
+"sub": "#4B5563",
+"layout": "top",
+"logo": false,
+"wordmark": "bankadvokaten.dk",
+"url": "bankadvokaten.dk",
+"fade": 0.2,
+"zoom": false,
+"hook_size": 98,
+"main_size": 74,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "I solgte 30 % af selskabet i oktober.\nBanken ved det ikke endnu.",
+"dur": 3
+},
+{
+"kind": "body",
+"label": "BANKEN SKAL VIDE DET",
+"main": "Nye ejere eller ny direktør skal typisk meldes til banken",
+"sub": "Det står ofte i jeres vilkår, og banken kan selv se ændringen i CVR.",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "KOM FØR SPØRGSMÅLENE",
+"main": "Send ejerbog, ID på nye reelle ejere og en kort forklaring",
+"sub": "Det kan spare jer for en lang runde spørgsmål senere.",
+"dur": 5.5
+},
+{
+"kind": "cta",
+"label": "TIL DEN, DER HAR PAPIRERNE",
+"main": "Send den til den, der står for jeres selskabspapirer",
+"sub": "Hjælp, når banken stiller spørgsmål til jeres erhvervskonto:",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ftd_v4_d11_da_koerekort",
+"genre": "lofi",
+"style": {
+"bg": "#DCEEFF",
+"bg2": "#FFFFFF",
+"text": "#0B2545",
+"accent": "#D7263D",
+"accent2": "#D7263D",
+"sub": "#33506E",
+"layout": "center",
+"logo": false,
+"wordmark": "flyttildubai.dk",
+"url": "flyttildubai.dk",
+"fade": 0.35,
+"zoom": true,
+"hook_size": 100,
+"main_size": 76,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "20 år bag rattet i Danmark.\nI Dubai slipper du for køreprøven.",
+"dur": 2.8
+},
+{
+"kind": "body",
+"label": "DANMARK ER PÅ LISTEN",
+"main": "Et gyldigt dansk kørekort kan byttes direkte til et UAE-kørekort",
+"sub": "Danmark står på RTA's liste over godkendte lande (2026).",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "DET SKAL DU HAVE",
+"main": "Opholdsvisum, Emirates ID og en synstest",
+"sub": "Synstest hos en godkendt optiker: typisk 100–150 AED.",
+"dur": 5
+},
+{
+"kind": "cta",
+"label": "DEL DEN MED EN BILIST",
+"main": "Send den til én, der skal køre bil i Dubai",
+"sub": "Flytning, visum og bank i Dubai – trin for trin:",
+"dur": 4.5
+}
+]
+}
+]
