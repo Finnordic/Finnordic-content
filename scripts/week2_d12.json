@@ -1,0 +1,149 @@
+[
+{
+"id": "fn_v4_d12_da_dobbelt_veksling",
+"genre": "amapiano",
+"style": {
+"bg": "#F7C948",
+"bg2": "#F2B705",
+"text": "#111111",
+"accent": "#0B3D91",
+"accent2": "#0B3D91",
+"sub": "#3A2E05",
+"layout": "left",
+"logo": false,
+"wordmark": "finnordic.io",
+"url": "finnordic.io",
+"fade": 0.15,
+"zoom": false,
+"hook_size": 96,
+"main_size": 74,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "10.000 EUR ind.\n6.000 EUR ud til leverandøren.\nHvorfor veksle to gange?",
+"dur": 3
+},
+{
+"kind": "body",
+"label": "EUR → DKK → EUR",
+"main": "Hver veksling kan koste et tillæg i kursen",
+"sub": "Et typisk eksempel: Kontoen kan kun rumme DKK, så alt veksles, når det lander – og igen, når det sendes.",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "HOLD EUR SOM EUR",
+"main": "Betal leverandøren direkte fra EUR-saldoen",
+"sub": "Veksl kun de 4.000 EUR, I skal bruge i DKK – når det passer jer.",
+"dur": 5
+},
+{
+"kind": "cta",
+"label": "TIL DEN, DER BETALER",
+"main": "Send den til den, der betaler jeres leverandører",
+"sub": "Erhvervskonto med saldi i 74 valutaer",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ba_v4_d12_da_kontoudtog",
+"genre": "synthpop",
+"style": {
+"bg": "#2B2D42",
+"bg2": "#1A1B2E",
+"text": "#FFFFFF",
+"accent": "#EDF67D",
+"accent2": "#EDF67D",
+"sub": "#C9CCE0",
+"layout": "center",
+"logo": false,
+"wordmark": "bankadvokaten.dk",
+"url": "bankadvokaten.dk",
+"fade": 0.3,
+"zoom": true,
+"hook_size": 104,
+"main_size": 78,
+"label_bar": false
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Kontoen lukker 31. januar.\nHar I hentet kontoudtogene?",
+"dur": 2.8
+},
+{
+"kind": "body",
+"label": "5 ÅR",
+"main": "Regnskabsmateriale skal gemmes i 5 år",
+"sub": "Bogføringsloven § 10 – også når kontoen og netbanken er væk.",
+"dur": 5
+},
+{
+"kind": "body",
+"label": "GØR DET I DENNE UGE",
+"main": "Download udtog for hele perioden som PDF og CSV",
+"sub": "Gem dem uden for netbanken, så revisor kan bruge dem til årsrapporten.",
+"dur": 5.5
+},
+{
+"kind": "cta",
+"label": "TIL BOGHOLDEREN",
+"main": "Send den til jeres bogholder, før adgangen forsvinder",
+"sub": "Hjælp, når banken opsiger jeres erhvervskonto:",
+"dur": 4.5
+}
+]
+},
+{
+"id": "ftd_v4_d12_da_sygeforsikring",
+"genre": "house",
+"style": {
+"bg": "#F4E1D2",
+"bg2": "#E8B4A0",
+"text": "#3D1F12",
+"accent": "#2A9D8F",
+"accent2": "#2A9D8F",
+"sub": "#5C3A2A",
+"layout": "top",
+"logo": false,
+"wordmark": "flyttildubai.dk",
+"url": "flyttildubai.dk",
+"fade": 0.1,
+"zoom": false,
+"hook_size": 98,
+"main_size": 72,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Flytning til Dubai er meldt.\nDet gule sundhedskort skal afleveres.",
+"dur": 2.8
+},
+{
+"kind": "body",
+"label": "I DUBAI",
+"main": "Sygeforsikring er et krav, når du søger opholdsvisum",
+"sub": "Du skal dokumentere forsikringen i visumansøgningen (Dubai Health Authority).",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "HVEM SØRGER FOR DEN?",
+"main": "Arbejdsgiveren for de ansatte. Sponsoren for familien",
+"sub": "Dækker arbejdsgiveren ikke ægtefælle og børn, er det den, der sponsorerer deres visum, der skal købe forsikringen.",
+"dur": 6
+},
+{
+"kind": "cta",
+"label": "TIL FAMILIEN",
+"main": "Send den til én, der flytter til Dubai med børn",
+"sub": "Flytning, visum og bank i Dubai – trin for trin:",
+"dur": 4.5
+}
+]
+}
+]
