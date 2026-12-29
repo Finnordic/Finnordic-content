@@ -1,0 +1,156 @@
+[
+{
+"id": "fn_v4_d13_da_iban_18_tegn",
+"genre": "lofi",
+"style": {
+"bg": "#14121F",
+"bg2": "#231F3A",
+"text": "#F4F1FF",
+"accent": "#7CF29A",
+"accent2": "#7CF29A",
+"sub": "#B9B3D6",
+"layout": "bottom",
+"logo": false,
+"wordmark": "finnordic.io",
+"url": "finnordic.io",
+"fade": 0.08,
+"zoom": true,
+"hook_size": 100,
+"main_size": 76,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "En dansk IBAN har 18 tegn.\nÉt for lidt – og betalingen kan blive afvist.",
+"dur": 2.6
+},
+{
+"kind": "body",
+"label": "DK · 2 · 4 · 10",
+"main": "DK + 2 kontrolcifre + 4 reg.nr. + 10 kontonr.",
+"sub": "Et typisk eksempel: Fakturaskabelonen er kopieret fra et gammelt dokument, og ét ciffer er faldet ud.",
+"dur": 4.5
+},
+{
+"kind": "body",
+"label": "TJEK FØR NÆSTE FAKTURA",
+"main": "Kopiér IBAN direkte fra netbanken, og tæl til 18",
+"sub": "Kunder uden for SEPA-området skal også have jeres BIC/SWIFT-kode.",
+"dur": 4.5
+},
+{
+"kind": "cta",
+"label": "TÆL EFTER",
+"main": "Hvor mange tegn står der på jeres sidste faktura?",
+"sub": "Erhvervskonto til internationale betalinger",
+"dur": 4
+}
+]
+},
+{
+"id": "ba_v4_d13_da_frist_dag1",
+"genre": "trap",
+"style": {
+"bg": "#C2410C",
+"bg2": "#9A3412",
+"text": "#FFFFFF",
+"accent": "#FFE8D6",
+"accent2": "#111111",
+"sub": "#FFE8D6",
+"layout": "left",
+"logo": false,
+"wordmark": "bankadvokaten.dk",
+"url": "bankadvokaten.dk",
+"fade": 0.05,
+"zoom": false,
+"hook_size": 108,
+"main_size": 72,
+"label_bar": false
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Banken gav 14 dages frist.\nHer er dag 1.",
+"dur": 2.4
+},
+{
+"kind": "body",
+"label": "DAG 1 · LÆS",
+"main": "Find præcis, hvad banken beder om – og fristens dato",
+"sub": "Et typisk eksempel: Brevet nævner ejere, ledelse og \"oplysninger om pengestrømme\".",
+"dur": 4.3
+},
+{
+"kind": "body",
+"label": "DAG 1 · SAML",
+"main": "Lav en liste: Hvad har I, og hvad mangler?",
+"sub": "Ejerbog, CVR-udskrift, de seneste kontoudtog og aftaler med de største kunder.",
+"dur": 4.3
+},
+{
+"kind": "body",
+"label": "DAG 1 · SVAR",
+"main": "Bekræft skriftligt, at I har modtaget brevet",
+"sub": "Kan fristen ikke nås, så bed skriftligt om mere tid – før den udløber.",
+"dur": 4.5
+},
+{
+"kind": "cta",
+"label": "TIL POSTEN",
+"main": "Send den til den, der åbner virksomhedens post",
+"sub": "Hjælp, når banken spærrer, afviser eller opsiger:",
+"dur": 4
+}
+]
+},
+{
+"id": "ftd_v4_d13_da_husleje_checks",
+"genre": "reggaeton",
+"style": {
+"bg": "#0A2342",
+"bg2": "#123A6B",
+"text": "#FFFFFF",
+"accent": "#F2C14E",
+"accent2": "#F2C14E",
+"sub": "#C8D6E8",
+"layout": "center",
+"logo": false,
+"wordmark": "flyttildubai.dk",
+"url": "flyttildubai.dk",
+"fade": 0.25,
+"zoom": true,
+"hook_size": 100,
+"main_size": 74,
+"label_bar": true
+},
+"segments": [
+{
+"kind": "hook",
+"main": "Et års husleje i Dubai.\nBetalt forud – med checks.",
+"dur": 2.8
+},
+{
+"kind": "body",
+"label": "1–4 CHECKS",
+"main": "Lejen betales ofte forud med 1–4 checks for hele året",
+"sub": "Færre checks kan give en bedre pris – men kræver mere likviditet fra start.",
+"dur": 5.5
+},
+{
+"kind": "body",
+"label": "RÆKKEFØLGEN",
+"main": "Checks kræver en UAE-bankkonto. Kontoen kræver typisk Emirates ID",
+"sub": "Et typisk eksempel: De første uger bor man i korttidsleje, mens visum og bank kommer på plads.",
+"dur": 6
+},
+{
+"kind": "cta",
+"label": "TIL BUDGETTET",
+"main": "Send den til én, der lægger budget for et år i Dubai",
+"sub": "Flytning, visum og bank i Dubai – trin for trin:",
+"dur": 4.5
+}
+]
+}
+]
