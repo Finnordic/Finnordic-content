@@ -1,2 +1,4 @@
 reels_v4/*.png
 reels_v4/music_*.wav
+reels_v4/*_say*.wav
+reels_v4/*_mix.wav

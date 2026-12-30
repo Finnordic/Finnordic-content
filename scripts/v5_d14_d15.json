@@ -1,0 +1,109 @@
+[
+{"id": "fn_v5_d14a_da_tre_grunde_afslag", "genre": "lofi", "speak": true,
+ "style": {"bg": "#F5F1E8", "bg2": "#EDE6D6", "text": "#111111", "accent": "#E63946", "accent2": "#E63946", "sub": "#4A4A4A",
+           "layout": "left", "logo": false, "wordmark": "finnordic.io", "url": "", "fade": 0.12, "zoom": false, "hook_size": 100, "main_size": 76, "item_size": 54},
+ "segments": [
+  {"kind": "hook", "main": "Afslag på erhvervskonto?\n3 typiske grunde – og papiret, der svarer på hver", "dur": 3.0,
+   "say": "Afslag på erhvervskonto? Her er tre typiske grunde, og papiret, der svarer på hver."},
+  {"kind": "body", "label": "GRUND → PAPIR", "main": "Det banken typisk mangler", "mode": "num",
+   "items": ["Uklar forretning → kort beskrivelse af kunder, varer og pengestrømme",
+             "Ejere i udlandet → ejerdiagram og ID på de reelle ejere",
+             "Få transaktioner → budget for de første 12 måneder"], "dur": 9.0,
+   "say": "Uklar forretning: lav en kort beskrivelse af kunder, varer og pengestrømme. Ejere i udlandet: vedlæg ejerdiagram og I D på de reelle ejere. Få transaktioner: send et budget for de første tolv måneder."},
+  {"kind": "cta", "label": "NÆSTE SKRIDT", "main": "Skriv AFSLAG i en DM", "sub": "Så kigger vi gratis på jeres situation – eller ansøg via linket i bio.", "dur": 4.0,
+   "say": "Skriv afslag i en besked, så kigger vi gratis på jeres situation."}
+ ]},
+{"id": "ba_v5_d14a_da_pov_10_dage", "genre": "trap", "speak": true,
+ "style": {"bg": "#0B0B0B", "bg2": "#1A1A1A", "text": "#FFFFFF", "accent": "#FFD400", "accent2": "#FFD400", "sub": "#CFCFCF",
+           "layout": "top", "logo": false, "wordmark": "bankadvokaten.dk", "url": "", "fade": 0.06, "zoom": true, "hook_size": 98, "main_size": 74, "label_bar": true},
+ "segments": [
+  {"kind": "hook", "main": "POV: Dag 10.\nIntet svar på jeres ansøgning om basal erhvervskonto.", "dur": 3.0,
+   "say": "P O V: Du har sendt en fuldt oplyst ansøgning om en basal erhvervskonto. Det er dag ti, og der er intet svar."},
+  {"kind": "body", "label": "REGLEN FRA DEC. 2024", "main": "Banken skal behandle den hurtigst muligt – og inden for 10 dage", "sub": "Gælder mindre erhvervsdrivende og foreninger, når ansøgningen er fuldt oplyst.", "dur": 5.0},
+  {"kind": "body", "label": "UNDTAGELSEN", "main": "Banken kan i særlige tilfælde sige nej – fx ved mistanke om hvidvask", "sub": "Og et afslag kan påklages.", "dur": 4.5},
+  {"kind": "cta", "label": "VENTER I PÅ SVAR?", "main": "Skriv 10 DAGE", "sub": "Så forklarer vi, hvad ansøgningen skal indeholde.", "dur": 3.5,
+   "say": "Skriv ti dage, så forklarer vi, hvad ansøgningen skal indeholde."}
+ ]},
+{"id": "ftd_v5_d14a_da_skat_split", "genre": "reggaeton", "speak": true,
+ "style": {"bg": "#101820", "text": "#FFFFFF", "accent": "#F2C14E", "sub": "#D0D7DE", "layout": "center", "logo": false,
+           "wordmark": "flyttildubai.dk", "url": "", "fade": 0.15, "zoom": true, "hook_size": 100, "main_size": 74, "label_bar": true,
+           "split_top": "#0E7C66", "split_bottom": "#C8102E"},
+ "segments": [
+  {"kind": "hook", "main": "Flyt til Dubai.\nBliv skattefri?\nIkke automatisk.", "dur": 2.6,
+   "say": "Flytter du til Dubai, bliver du så skattefri? Ikke automatisk."},
+  {"kind": "body", "split": {"top_title": "UAE", "top": "Ingen personlig indkomstskat",
+                             "bottom_title": "DANMARK", "bottom": "Fuld skattepligt, så længe du har bopæl her – fx en helårsbolig, du beholder"}, "dur": 7.0,
+   "say": "I U A E er der ingen personlig indkomstskat. Men i Danmark er du fuldt skattepligtig, så længe du har bopæl her. For eksempel en helårsbolig, du beholder."},
+  {"kind": "body", "label": "TO REGELSÆT", "main": "UAE's regler og dansk skattepligt er to forskellige ting", "sub": "Få rådgivning, før du flytter.", "dur": 4.0},
+  {"kind": "cta", "label": "OVERBLIKKET", "main": "Skriv SKAT", "sub": "Så sender vi overblikket over UAE-regler og dansk skattepligt.", "dur": 3.5,
+   "say": "Skriv skat, så sender vi overblikket."}
+ ]},
+{"id": "fn_v5_d15a_da_kursmargin_regnestykke", "genre": "synthpop", "speak": true,
+ "style": {"bg": "#06281F", "bg2": "#0B3B2E", "text": "#EFFFF6", "accent": "#FFB703", "accent2": "#FFB703", "sub": "#A7C4B5",
+           "layout": "left", "logo": false, "wordmark": "finnordic.io", "url": "", "fade": 0.1, "zoom": false, "hook_size": 88, "main_size": 74},
+ "segments": [
+  {"kind": "hook", "main": "10.000 kr. om året – og det står ikke på kontoudtoget", "mode": "calc",
+   "items": ["500.000 kr. vekslet om året", "× 2 % tillæg i kursen", "= 10.000 kr."], "dur": 7.5,
+   "say": "Ti tusind kroner om året, som ikke står på kontoudtoget. I veksler fem hundrede tusind kroner om året. Banken lægger to procent til i kursen. Det giver ti tusind kroner."},
+  {"kind": "body", "label": "HVOR ER DE?", "main": "Gebyret står på udtoget. Marginen gemmer sig i kursen", "sub": "Sammenlign bankens kurs med midtkursen samme dag og tidspunkt.", "dur": 5.0},
+  {"kind": "cta", "label": "JERES TAL", "main": "Skriv GEBYR", "sub": "Så får I gebyrberegneren og kan regne på jeres egne tal.", "dur": 3.5,
+   "say": "Skriv gebyr, så får I gebyrberegneren og kan regne på jeres egne tal."}
+ ]},
+{"id": "ba_v5_d15a_da_afslag_uden_begrundelse", "genre": "phonk", "speak": true,
+ "style": {"bg": "#111111", "text": "#FFFFFF", "accent": "#7FDBFF", "sub": "#CCCCCC", "layout": "left", "logo": false,
+           "wordmark": "bankadvokaten.dk", "url": "", "fade": 0.08, "zoom": false, "hook_size": 108, "main_size": 74,
+           "split_top": "#3A3A3A", "split_bottom": "#1F4E79"},
+ "segments": [
+  {"kind": "hook", "main": "Banken sagde nej.\nUden at sige hvorfor.", "dur": 2.4},
+  {"kind": "body", "split": {"top_title": "DET KAN DU BEDE OM", "top": "Afslaget skriftligt – og hvilke oplysninger banken manglede",
+                             "bottom_title": "DET KAN BANKEN IKKE ALTID SIGE", "bottom": "Detaljer om en hvidvask-vurdering, fordi loven kan forbyde det"}, "dur": 7.5,
+   "say": "Du kan bede om afslaget skriftligt, og om hvilke oplysninger banken manglede. Men banken kan ikke altid fortælle detaljer om en hvidvask vurdering, fordi loven kan forbyde det."},
+  {"kind": "body", "label": "FØR NÆSTE ANSØGNING", "main": "Saml dokumentationen samlet – ikke i bidder", "sub": "Ejerforhold, forretning, kunder og forventede pengestrømme.", "dur": 4.5},
+  {"kind": "cta", "label": "GRATIS VURDERING", "main": "Skriv AFSLAG", "sub": "Så kigger vi på jeres sag. Den endelige godkendelse sker altid hos banken.", "dur": 4.0,
+   "say": "Skriv afslag, så kigger vi gratis på jeres sag."}
+ ]},
+{"id": "ftd_v5_d15a_da_pov_skattebrev", "genre": "lofi", "speak": true,
+ "style": {"bg": "#F2E8D5", "bg2": "#E8D9BC", "text": "#1B1B1B", "accent": "#B5651D", "accent2": "#B5651D", "sub": "#4B4237",
+           "layout": "bottom", "logo": false, "wordmark": "flyttildubai.dk", "url": "", "fade": 0.2, "zoom": true, "hook_size": 96, "main_size": 72, "label_bar": true},
+ "segments": [
+  {"kind": "hook", "main": "POV: Du bor i Dubai.\nI e-Boks ligger et brev fra Skattestyrelsen.", "dur": 3.0,
+   "say": "P O V: Du bor i Dubai. I e-boks ligger der et brev fra Skattestyrelsen."},
+  {"kind": "body", "label": "EMNET", "main": "Løn fra dit danske selskab", "sub": "Har du ejet mindst 25 % de seneste 5 år, kan lønnen blive beskattet i Danmark – også efter du er flyttet.", "dur": 6.0},
+  {"kind": "body", "label": "DERFOR DUBAI", "main": "Danmark og UAE har ingen skatteaftale", "sub": "Og kravet kan komme med flere års tilbagevirkende kraft.", "dur": 4.5},
+  {"kind": "cta", "label": "EJERLEDER?", "main": "Skriv EJER", "sub": "Så sender vi spørgsmålene, du bør stille din rådgiver, før du flytter.", "dur": 4.0,
+   "say": "Skriv ejer, så sender vi spørgsmålene, du bør stille din rådgiver, før du flytter."}
+ ]},
+{"id": "fn_v5_d15b_da_tjek_8_ting", "genre": "house", "speak": true,
+ "style": {"bg": "#1D3557", "bg2": "#0B1D33", "text": "#FFFFFF", "accent": "#A8DADC", "accent2": "#A8DADC", "sub": "#C9D6E3",
+           "layout": "left", "logo": false, "wordmark": "finnordic.io", "url": "", "fade": 0.1, "zoom": false, "hook_size": 96, "main_size": 74, "item_size": 60},
+ "segments": [
+  {"kind": "hook", "main": "8 ting, banken spørger om, når I søger erhvervskonto", "mode": "check",
+   "items": ["CVR-udskrift", "Ejerbog og reelle ejere", "ID på ejere og direktør", "Beskrivelse af forretningen"], "dur": 7.0,
+   "say": "Otte ting, banken spørger om, når I søger erhvervskonto. C V R udskrift. Ejerbog og reelle ejere. I D på ejere og direktør. En beskrivelse af forretningen."},
+  {"kind": "body", "label": "5–8", "main": "Og så pengene", "mode": "check",
+   "items": ["Forventet omsætning", "Største kunder og leverandører", "Lande, I handler med", "Hvor startkapitalen kommer fra"], "dur": 6.5},
+  {"kind": "cta", "label": "TJEKLISTEN", "main": "Skriv TJEK", "sub": "Så får du hele tjeklisten med en forklaring til hvert punkt.", "dur": 3.5,
+   "say": "Skriv tjek, så får du hele tjeklisten."}
+ ]},
+{"id": "ba_v5_d15b_da_opsagt_48_timer", "genre": "trap", "speak": true,
+ "style": {"bg": "#2B2D42", "bg2": "#1B1C2B", "text": "#EDF2F4", "accent": "#EF233C", "accent2": "#EF233C", "sub": "#BFC5D2",
+           "layout": "left", "logo": false, "wordmark": "bankadvokaten.dk", "url": "", "fade": 0.06, "zoom": false, "hook_size": 96, "main_size": 74, "item_size": 56},
+ "segments": [
+  {"kind": "hook", "main": "Kontoen er opsagt.\nDe første 48 timer:", "mode": "check",
+   "items": ["Skriv lukkedatoen ned – og hvad brevet kræver", "Sikr løn, moms og faste betalinger", "Saml CVR, ejerbog og seneste regnskab", "Søg et alternativ nu – ikke i sidste uge"], "dur": 9.0,
+   "say": "Kontoen er opsagt. De første otteogfyrre timer: Skriv lukkedatoen ned, og hvad brevet kræver. Sikr løn, moms og faste betalinger. Saml C V R, ejerbog og seneste regnskab. Og søg et alternativ nu, ikke i sidste uge."},
+  {"kind": "cta", "label": "OPSAGT?", "main": "Skriv OPSAGT", "sub": "Så hjælper vi med næste skridt.", "dur": 3.5,
+   "say": "Skriv opsagt, så hjælper vi med næste skridt."}
+ ]},
+{"id": "ftd_v5_d15b_da_dubaiplan_del1", "genre": "house", "speak": true,
+ "style": {"bg": "#0F4C5C", "bg2": "#0A3440", "text": "#FFFFFF", "accent": "#FFB4A2", "accent2": "#FFB4A2", "sub": "#CFE3E8",
+           "layout": "left", "logo": false, "wordmark": "flyttildubai.dk", "url": "", "fade": 0.12, "zoom": false, "hook_size": 96, "main_size": 74,
+           "item_size": 54, "badge": "DEL 1/3"},
+ "segments": [
+  {"kind": "hook", "main": "Flyt til Dubai uden kaos.\n90 dage før:", "mode": "num",
+   "items": ["Afklar dansk skattepligt med en rådgiver", "Vælg vej til visum: job, eget selskab eller freelance", "Læg budget: depositum, husleje forud og visum", "Tjek at passet er gyldigt længe nok"], "dur": 10.0,
+   "say": "Flyt til Dubai uden kaos. Del et: halvfems dage før. Afklar din danske skattepligt med en rådgiver. Vælg vej til visum: job, eget selskab eller freelance. Læg et budget med depositum, husleje forud og visum. Og tjek, at passet er gyldigt længe nok."},
+  {"kind": "cta", "label": "DEL 2/3: 30 DAGE FØR", "main": "Følg for del 2/3", "sub": "Eller skriv FLYT for hele Dubai-planen: 90 dage før og 30 dage efter.", "dur": 4.0,
+   "say": "Følg med for del to. Eller skriv flyt for hele Dubai planen."}
+ ]}
+]

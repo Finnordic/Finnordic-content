@@ -24,7 +24,8 @@ LOGO = Image.fromarray(_np.dstack([_a.astype("uint8"), _alpha]), "RGBA").resize(
 STYLE = {}
 DEFAULT_STYLE = {"bg": None, "bg2": None, "text": None, "accent": None, "accent2": None, "sub": None,
                  "layout": "center", "logo": True, "wordmark": "", "url": "finnordic.io",
-                 "fade": 0.4, "zoom": True, "hook_size": 96, "main_size": 76, "label_bar": False}
+                 "fade": 0.4, "zoom": True, "hook_size": 96, "main_size": 76, "label_bar": False,
+                 "badge": "", "item_size": 60, "split_top": None, "split_bottom": None}
 
 
 def _c(v, default):
@@ -140,7 +141,7 @@ def slide_styled(label, main, sub, kind):
     layout = st("layout")
     left = layout == "left"
     x0, maxw = (110, 860) if left else (90, 900)
-    big = ImageFont.truetype(F_BOLD, st("hook_size") if kind == "hook" else st("main_size"))
+    big = ImageFont.truetype(F_BOLD, st("hook_size") if kind == "hook" else (int(st("main_size") * 1.45) if kind == "cta" else st("main_size")))
     fl = ImageFont.truetype(F_SEMI, 44)
     fs = ImageFont.truetype(F_REG, 50)
     lines = wrap(main, big, maxw)
@@ -251,6 +252,16 @@ if __name__ == "__main__":
         STYLE.clear()
         STYLE.update(v.get("style", {}))
         music = os.path.join(sys.argv[2], "music_" + v["id"] + ".wav")
+        if v.get("v5") or v.get("speak") or any("items" in s or "split" in s for s in v["segments"]):
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import reel_v5
+
+            def _music(sec, v=v, music=music):
+                if not os.path.exists(music):
+                    subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_music.py"), v["id"], str(max(sec, 40)), music, v.get("genre", "lofi")], check=True)
+                return music
+            print(*reel_v5.render(v, sys.argv[2], _music))
+            continue
         if not os.path.exists(music):
             subprocess.run(["python3", os.path.join(os.path.dirname(os.path.abspath(__file__)), "gen_music.py"), v["id"], "40", music, v.get("genre", "lofi")], check=True)
         print(render(v, sys.argv[2], music))
