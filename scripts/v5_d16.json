@@ -1,0 +1,311 @@
+[
+ {
+  "id": "fn_v5_d16a_da_10000eur_split",
+  "genre": "ukg",
+  "speak": true,
+  "style": {
+   "bg": "#2D1E4F",
+   "bg2": "#1E1438",
+   "text": "#FFFFFF",
+   "accent": "#C6F432",
+   "accent2": "#C6F432",
+   "sub": "#D9D2EE",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.1,
+   "zoom": false,
+   "hook_size": 100,
+   "main_size": 76,
+   "label_bar": true,
+   "split_top": "#4A4A55",
+   "split_bottom": "#5B2EA6"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "10.000 EUR fra kunden.\nTo kurser.\n1.492 kr. til forskel.",
+    "dur": 2.8,
+    "say": "Ti tusind euro fra kunden. To kurser. Næsten femten hundrede kroner til forskel."
+   },
+   {
+    "kind": "body",
+    "split": {
+     "top_title": "MIDTKURS 7,46",
+     "top": "= 74.600 kr. på kontoen",
+     "bottom_title": "KURS MED 2 % TILLÆG",
+     "bottom": "= 73.108 kr. Altså 1.492 kr. mindre"
+    },
+    "dur": 7.0,
+    "say": "Midtkursen giver fireoghalvfjerds tusind seks hundrede kroner. Med to procent tillæg i kursen: treoghalvfjerds tusind et hundrede."
+   },
+   {
+    "kind": "body",
+    "label": "2 BETALINGER OM MÅNEDEN",
+    "main": "Så er det ca. 36.000 kr. om året",
+    "sub": "Og beløbet står ikke som et gebyr på kontoudtoget. Det ligger i kursen.",
+    "dur": 3.8,
+    "say": "To af dem om måneden er cirka seksogtredive tusind kroner om året."
+   },
+   {
+    "kind": "cta",
+    "label": "JERES EGNE TAL",
+    "main": "Skriv GEBYR",
+    "sub": "Så får I gebyrberegneren og kan regne på jeres egne betalinger.",
+    "dur": 3.5,
+    "say": "Skriv gebyr, så får I gebyrberegneren."
+   }
+  ]
+ },
+ {
+  "id": "fn_v5_d16b_en_pov_foreign_owner",
+  "genre": "amapiano",
+  "speak": false,
+  "style": {
+   "bg": "#EAF4F4",
+   "bg2": "#D6EAEA",
+   "text": "#0B2027",
+   "accent": "#0E7C7B",
+   "accent2": "#0E7C7B",
+   "sub": "#3E5C63",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.1,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 74,
+   "item_size": 54
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "POV: You live in Germany.\nYou own a Danish ApS.\nThe bank asks who the real owners are.",
+    "dur": 3.4
+   },
+   {
+    "kind": "body",
+    "label": "HAVE THIS READY",
+    "main": "What Danish banks typically ask for",
+    "mode": "check",
+    "items": [
+     "Ownership chart – all the way up to the people at the top",
+     "ID for every owner with more than 25 %",
+     "What the company does – and in which countries",
+     "Expected money in and out per month"
+    ],
+    "dur": 9.0
+   },
+   {
+    "kind": "cta",
+    "label": "FOREIGN OWNER?",
+    "main": "Write KONTO in a DM",
+    "sub": "We'll take a free look at your situation – in English or Danish.",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d16a_da_10_dage_tidslinje",
+  "genre": "lofi",
+  "speak": true,
+  "style": {
+   "bg": "#EEF2F7",
+   "bg2": "#DDE5EF",
+   "text": "#0D1B2A",
+   "accent": "#1B4965",
+   "accent2": "#1B4965",
+   "sub": "#415A77",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.1,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 74,
+   "item_size": 52
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Basal erhvervskonto:\nsådan bruger I de 10 dage",
+    "mode": "num",
+    "items": [
+     "Dag 0: Send ansøgningen fuldt oplyst – ejere, ID, forretning og budget",
+     "Gem datoen og bankens kvittering",
+     "Beder banken om mere? Svar samme dag",
+     "Dag 10 uden svar: skriv til banken og henvis til reglen"
+    ],
+    "dur": 10.0,
+    "say": "Basal erhvervskonto: sådan bruger I de ti dage. Send ansøgningen fuldt oplyst. Gem datoen. Svar samme dag, hvis banken spørger. Og skriv til banken på dag ti, hvis der intet svar er."
+   },
+   {
+    "kind": "body",
+    "label": "REGLEN",
+    "main": "En fuldt oplyst ansøgning skal behandles hurtigst muligt – og inden for 10 dage",
+    "sub": "Gælder mindre erhvervsdrivende og foreninger. Et afslag kan påklages.",
+    "dur": 4.5,
+    "say": "Reglen: hurtigst muligt og inden for ti dage. Og et afslag kan påklages."
+   },
+   {
+    "kind": "cta",
+    "label": "VENTER I PÅ SVAR?",
+    "main": "Skriv 10 DAGE",
+    "sub": "Så får I listen over, hvad ansøgningen skal indeholde.",
+    "dur": 3.5,
+    "say": "Skriv ti dage, så får I listen over, hvad ansøgningen skal indeholde."
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d16b_da_3_fejl_opsagt",
+  "genre": "phonk",
+  "speak": true,
+  "style": {
+   "bg": "#3D0C11",
+   "bg2": "#2A080C",
+   "text": "#FFF4E6",
+   "accent": "#FF9F1C",
+   "accent2": "#FF9F1C",
+   "sub": "#E8CFC0",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.06,
+   "zoom": false,
+   "hook_size": 96,
+   "main_size": 74,
+   "item_size": 54
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Opsagt af banken?\n3 fejl, der gør det værre",
+    "mode": "x",
+    "items": [
+     "At vente til ugen før lukning med at søge ny konto",
+     "At søge i fem banker på én gang med halve papirer",
+     "At glemme NemKonto, løn, moms og faste betalinger"
+    ],
+    "dur": 9.0,
+    "say": "Opsagt af banken? Tre fejl, der gør det værre. At vente til ugen før lukning med at søge en ny konto. At søge i fem banker på én gang med halve papirer. Og at glemme Nemkonto, løn, moms og faste betalinger."
+   },
+   {
+    "kind": "body",
+    "label": "GØR I STEDET",
+    "main": "Én samlet ansøgning med alle papirer – og en plan for betalingerne",
+    "sub": "CVR, ejerbog, seneste regnskab og en kort beskrivelse af pengestrømmene.",
+    "dur": 5.0
+   },
+   {
+    "kind": "cta",
+    "label": "GRATIS VURDERING",
+    "main": "Skriv KONTO",
+    "sub": "Så kigger vi på jeres situation. Den endelige afgørelse træffer banken.",
+    "dur": 3.8,
+    "say": "Skriv konto, så kigger vi gratis på jeres situation."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d16a_da_3_fejl_ejerledere",
+  "genre": "amapiano",
+  "speak": true,
+  "style": {
+   "bg": "#1B1B3A",
+   "bg2": "#11112A",
+   "text": "#FFFFFF",
+   "accent": "#FFC857",
+   "accent2": "#FFC857",
+   "sub": "#C9C9E0",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.1,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 74,
+   "item_size": 50
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "3 fejl, danske ejerledere laver, når de flytter til Dubai",
+    "mode": "x",
+    "items": [
+     "At tro, at flytningen alene gør dem skattefri",
+     "At beholde helårsboligen i Danmark – så kan de stadig være fuldt skattepligtige",
+     "At hæve løn fra det danske selskab uden rådgivning – ejer de mindst 25 %, kan lønnen blive beskattet i Danmark"
+    ],
+    "dur": 11.0,
+    "say": "Tre fejl, danske ejerledere laver, når de flytter til Dubai. De tror, flytningen alene gør dem skattefri. De beholder helårsboligen i Danmark. Og de hæver løn fra det danske selskab uden rådgivning."
+   },
+   {
+    "kind": "body",
+    "label": "TO REGELSÆT",
+    "main": "UAE har ingen personlig indkomstskat. Dansk skattepligt er et andet spørgsmål",
+    "sub": "Få rådgivning før flytningen – ikke bagefter.",
+    "dur": 4.0
+   },
+   {
+    "kind": "cta",
+    "label": "EJERLEDER?",
+    "main": "Skriv EJER",
+    "sub": "Så sender vi spørgsmålene, du bør stille din rådgiver.",
+    "dur": 3.5,
+    "say": "Skriv ejer, så sender vi spørgsmålene, du bør stille din rådgiver."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d16b_da_dubaiplan_del2",
+  "genre": "house",
+  "speak": true,
+  "style": {
+   "bg": "#0F4C5C",
+   "bg2": "#0A3440",
+   "text": "#FFFFFF",
+   "accent": "#FFB4A2",
+   "accent2": "#FFB4A2",
+   "sub": "#CFE3E8",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.12,
+   "zoom": false,
+   "hook_size": 96,
+   "main_size": 74,
+   "item_size": 52,
+   "badge": "DEL 2/3"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Flyt til Dubai uden kaos.\n30 dage før:",
+    "mode": "check",
+    "items": [
+     "Book en korttidsbolig til de første uger",
+     "Få dokumenter legaliseret, hvis visummet kræver det – fx eksamensbevis eller vielsesattest",
+     "Planlæg flyttemeldingen til udlandet hos kommunen",
+     "Tal med banken om jeres danske konti og kort, før I rejser"
+    ],
+    "dur": 10.0,
+    "say": "Flyt til Dubai uden kaos. Del to: tredive dage før. Book en korttidsbolig til de første uger. Få dokumenter legaliseret, hvis visummet kræver det, for eksempel eksamensbevis eller vielsesattest. Planlæg flyttemeldingen til udlandet hos kommunen. Og tal med banken om jeres danske konti og kort, før I rejser."
+   },
+   {
+    "kind": "cta",
+    "label": "DEL 3/3: DE FØRSTE 30 DAGE",
+    "main": "Følg for del 3/3",
+    "sub": "Eller skriv FLYT for hele Dubai-planen.",
+    "dur": 4.0,
+    "say": "Følg med for del tre. Eller skriv flyt for hele Dubai planen."
+   }
+  ]
+ }
+]
