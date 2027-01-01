@@ -213,7 +213,7 @@ def render(v, outdir, music_fn):
             speech.append((p, L))
         segs[i] = s
     frames = []  # (png, dur, fade_before)
-    fade = M.st("fade")
+    fade = max(0.04, float(M.st("fade")))  # xfade breaks (truncated video) at duration 0
     for i, s in enumerate(segs):
         fr = frames_for(s)
         tot = sum(w for _, w in fr)

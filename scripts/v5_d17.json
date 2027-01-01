@@ -1,0 +1,316 @@
+[
+ {
+  "id": "fn_v5_d17a_da_3_fejl_afslag",
+  "genre": "trap",
+  "speak": true,
+  "style": {
+   "bg": "#0B3D2E",
+   "bg2": "#072A20",
+   "text": "#FFFFFF",
+   "accent": "#FFD23F",
+   "accent2": "#FFD23F",
+   "sub": "#CFE8DC",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 94,
+   "main_size": 74,
+   "item_size": 52
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Afslag på erhvervskonto?\n3 fejl i ansøgningen",
+    "mode": "x",
+    "items": [
+     "Ingen ejerbog – banken kan ikke se, hvem der ejer selskabet",
+     "\"Konsulentvirksomhed\" som eneste beskrivelse af forretningen",
+     "Intet budget for, hvor mange penge der kommer ind og ud"
+    ],
+    "dur": 10.5,
+    "say": "Afslag på erhvervskonto? Tre fejl i ansøgningen. Ingen ejerbog, så banken ikke kan se, hvem der ejer selskabet. Konsulentvirksomhed som eneste beskrivelse. Og intet budget for, hvor mange penge der kommer ind og ud."
+   },
+   {
+    "kind": "body",
+    "label": "RET DET SÅDAN",
+    "main": "Én side om kunder, lande og beløb pr. måned",
+    "sub": "Sammen med ejerbog og ID på ejere med mere end 25 %.",
+    "dur": 4.5,
+    "say": "Skriv én side om kunder, lande og beløb pr. måned."
+   },
+   {
+    "kind": "cta",
+    "label": "HAR I FÅET NEJ?",
+    "main": "Skriv AFSLAG",
+    "sub": "Så ser vi på, hvad der mangler i jeres ansøgning.",
+    "dur": 3.8,
+    "say": "Skriv afslag, så ser vi på, hvad der mangler."
+   }
+  ]
+ },
+ {
+  "id": "fn_v5_d17b_da_pov_holding",
+  "genre": "synthpop",
+  "speak": true,
+  "style": {
+   "bg": "#F3EEE3",
+   "bg2": "#E7DFCF",
+   "text": "#1A1A1A",
+   "accent": "#C8553D",
+   "accent2": "#C8553D",
+   "sub": "#5A5248",
+   "layout": "top",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 90,
+   "main_size": 72,
+   "item_size": 50
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "POV: Jeres ApS har fået en ny ejer – jeres holdingselskab.\nBanken vil have papirer inden 14 dage.",
+    "dur": 3.6,
+    "say": "Jeres A P S har fået en ny ejer: jeres holdingselskab. Og banken vil have papirer inden fjorten dage."
+   },
+   {
+    "kind": "body",
+    "label": "DET SPØRGER BANKEN TYPISK OM",
+    "main": "Hele ejerkæden – helt op til personerne",
+    "mode": "num",
+    "items": [
+     "Ejerbog for både holding og driftsselskab",
+     "ID på alle med mere end 25 %",
+     "Hvorfor holdingselskabet er oprettet"
+    ],
+    "dur": 8.0,
+    "say": "Banken vil typisk se hele ejerkæden. Ejerbog for begge selskaber. I D på alle med mere end femogtyve procent. Og hvorfor holdingselskabet er oprettet."
+   },
+   {
+    "kind": "cta",
+    "label": "NYT HOLDINGSELSKAB?",
+    "main": "Skriv HOLDING",
+    "sub": "Så sender vi tjeklisten til begge selskaber.",
+    "dur": 3.8,
+    "say": "Skriv holding, så sender vi tjeklisten."
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d17a_da_30_dage_regnestykke",
+  "genre": "ukg",
+  "speak": true,
+  "style": {
+   "bg": "#14213D",
+   "bg2": "#0C1529",
+   "text": "#FFFFFF",
+   "accent": "#FCA311",
+   "accent2": "#FCA311",
+   "sub": "#C9D1E2",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 90,
+   "main_size": 74,
+   "item_size": 52
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Kontoen lukker om 30 dage.\nI har kun 10.",
+    "mode": "calc",
+    "items": [
+     "30 dages varsel",
+     "− 10 bankens svar",
+     "− 5 papirerne",
+     "− 5 NemKonto, løn",
+     "= 10 dages luft"
+    ],
+    "dur": 10.5,
+    "say": "Kontoen lukker om tredive dage. Træk ti dage fra til bankens behandling. Fem dage til papirerne. Fem dage til Nemkonto, løn og aftaler. Så har I ti dages luft."
+   },
+   {
+    "kind": "body",
+    "label": "DERFOR",
+    "main": "Søg ny konto i denne uge – ikke i den sidste",
+    "sub": "En fuldt oplyst ansøgning om basal erhvervskonto skal behandles inden for 10 dage.",
+    "dur": 4.5,
+    "say": "Søg ny konto i denne uge. Ikke i den sidste."
+   },
+   {
+    "kind": "cta",
+    "label": "OPSAGT?",
+    "main": "Skriv OPSAGT",
+    "sub": "Så får I tjeklisten til de første 14 dage.",
+    "dur": 3.6,
+    "say": "Skriv opsagt, så får I tjeklisten."
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d17b_da_tjek_afslag_skriftligt",
+  "genre": "lofi",
+  "speak": true,
+  "style": {
+   "bg": "#F4F1EA",
+   "bg2": "#E6E0D2",
+   "text": "#22223B",
+   "accent": "#2A9D8F",
+   "accent2": "#2A9D8F",
+   "sub": "#4A4E69",
+   "layout": "center",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 72,
+   "item_size": 50
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Fik I nej i telefonen?\nBed om de 4 ting på skrift",
+    "mode": "check",
+    "items": [
+     "Afslaget med dato",
+     "Hvilke oplysninger banken manglede",
+     "Om I har søgt en basal erhvervskonto",
+     "Hvor I kan klage"
+    ],
+    "dur": 9.5,
+    "say": "Fik I nej i telefonen? Bed om fire ting på skrift. Afslaget med dato. Hvilke oplysninger banken manglede. Om det gælder en basal erhvervskonto. Og hvor I kan klage."
+   },
+   {
+    "kind": "body",
+    "label": "GODT AT VIDE",
+    "main": "Banken må ikke altid sige hvorfor",
+    "sub": "Hvidvaskreglerne kan begrænse, hvad banken må fortælle. Men afslaget kan I få på skrift.",
+    "dur": 4.8,
+    "say": "Banken må ikke altid sige hvorfor. Men afslaget kan I få på skrift."
+   },
+   {
+    "kind": "cta",
+    "label": "VIL I KLAGE?",
+    "main": "Skriv KLAGE",
+    "sub": "Så ser vi på, om afslaget kan påklages.",
+    "dur": 3.6,
+    "say": "Skriv klage, så ser vi på jeres afslag."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d17a_da_loen_split",
+  "genre": "reggaeton",
+  "speak": true,
+  "style": {
+   "bg": "#2B193D",
+   "bg2": "#1D102A",
+   "text": "#FFFFFF",
+   "accent": "#F4D35E",
+   "accent2": "#F4D35E",
+   "sub": "#DCCFEA",
+   "layout": "center",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 94,
+   "main_size": 72,
+   "split_top": "#5C4B51",
+   "split_bottom": "#8C2F39"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Du bor i Dubai.\nLønnen kommer fra dit danske ApS.\nHvem beskatter den?",
+    "dur": 3.4,
+    "say": "Du bor i Dubai. Lønnen kommer fra dit danske A P S. Hvem beskatter den?"
+   },
+   {
+    "kind": "body",
+    "split": {
+     "top_title": "DET MANGE TROR",
+     "top": "Jeg bor i Dubai – så er lønnen skattefri",
+     "bottom_title": "DET, DER AFGØR DET",
+     "bottom": "Bopæl i Danmark, hvor du arbejder, og hvad du ejer"
+    },
+    "dur": 7.0,
+    "say": "Mange tror, at lønnen er skattefri, fordi de bor i Dubai. Men det afgøres af bopæl i Danmark, hvor du arbejder, og hvad du ejer."
+   },
+   {
+    "kind": "body",
+    "label": "TO REGELSÆT",
+    "main": "UAE har ingen personlig indkomstskat. Dansk skat følger sine egne regler",
+    "sub": "Få det vurderet af en rådgiver, før du hæver løn.",
+    "dur": 4.0,
+    "say": "U A E har ingen personlig indkomstskat. Dansk skat følger sine egne regler."
+   },
+   {
+    "kind": "cta",
+    "label": "EJERLEDER I DUBAI?",
+    "main": "Skriv SKAT",
+    "sub": "Så får du guiden om dansk skattepligt og Dubai.",
+    "dur": 3.5,
+    "say": "Skriv skat, så får du guiden."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d17b_da_dubaiplan_del3",
+  "genre": "house",
+  "speak": true,
+  "style": {
+   "bg": "#0F4C5C",
+   "bg2": "#0A3440",
+   "text": "#FFFFFF",
+   "accent": "#FFB4A2",
+   "accent2": "#FFB4A2",
+   "sub": "#CFE3E8",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 96,
+   "main_size": 74,
+   "item_size": 50,
+   "badge": "DEL 3/3"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Flyt til Dubai uden kaos.\nDe første 30 dage:",
+    "mode": "num",
+    "items": [
+     "Lokalt SIM-kort samme dag – mange koder sendes på SMS",
+     "Helbredstjek og biometri til opholdsvisum og Emirates ID",
+     "Bankkonto, når Emirates ID og lejekontrakt er på plads",
+     "Meld flytningen til udlandet hos kommunen senest 5 dage efter"
+    ],
+    "dur": 11.0,
+    "say": "Del tre: de første tredive dage. Lokalt SIM kort samme dag. Helbredstjek og biometri til opholdsvisum og Emirates I D. Bankkonto, når Emirates I D og lejekontrakt er på plads. Og meld flytningen til udlandet hos kommunen senest fem dage efter."
+   },
+   {
+    "kind": "cta",
+    "label": "HELE PLANEN",
+    "main": "Skriv FLYT",
+    "sub": "Så får du hele Dubai-planen samlet ét sted.",
+    "dur": 4.0,
+    "say": "Skriv flyt, så får du hele Dubai planen samlet."
+   }
+  ]
+ }
+]

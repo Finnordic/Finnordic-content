@@ -218,7 +218,7 @@ def render(v, outdir, music):
         slide(s.get("label", ""), s["main"], s.get("sub", ""), s["kind"]).save(p)
         files.append((p, s["dur"]))
     total = sum(d for _, d in files)
-    fade = st("fade")
+    fade = max(0.04, float(st("fade")))  # xfade breaks (truncated video) at duration 0
     inputs, filt = [], []
     for i, (p, d) in enumerate(files):
         inputs += ["-framerate", "30", "-loop", "1", "-t", str(d + fade), "-i", p]
