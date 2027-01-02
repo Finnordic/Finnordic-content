@@ -6,7 +6,7 @@ Segment keys (in addition to kind/label/main/sub/dur):
   "mode": "check" | "num" | "calc" | "x"   how items are drawn (default "check")
   "split": {"top_title", "top", "bottom_title", "bottom"}   før/efter split screen
   "say": "..."             speak text for the segment (default: main + items + sub)
-Style keys: "badge" (e.g. "DEL 1/3"), "item_size", "split_top"/"split_bottom" (hex colours).
+Style keys: "badge" (e.g. "DEL 1/3"), "item_size", "calc_size"/"calc_last" (calc font sizes, default 96/150), "split_top"/"split_bottom" (hex colours).
 Script-level key "speak": true turns on speak (needs PIPER_VOICE or /root/piper_voice model).
 """
 import os, subprocess, wave
@@ -83,7 +83,7 @@ def _steps_draw(seg, n_show, y0, im, final=False):
     if mode == "calc":
         for k, it in enumerate(items):
             last = k == len(items) - 1
-            f = ImageFont.truetype(M.F_BOLD, 150 if last else 96)
+            f = ImageFont.truetype(M.F_BOLD, M.STYLE.get("calc_last", 150) if last else M.STYLE.get("calc_size", 96))
             if last:
                 if k < n_show:
                     d.line((x0, y, M.W - 90, y), fill=subc, width=5)

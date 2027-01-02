@@ -10,5 +10,6 @@ Kræver: pillow, numpy, scipy, ffmpeg. Videoer lægges i reels_v4/ og hentes af 
 - `items` + `mode` (`check`, `num`, `calc`, `x`): linjerne vises én ad gangen (tekst-animation pr. sætning).
 - `split`: før/efter-delt skærm (top/bund), farver via `split_top`/`split_bottom`.
 - `style.badge`: fx `"DEL 1/3"` på alle frames.
+- `style.calc_size` / `style.calc_last`: skriftstørrelse i regnestykker (standard 96/150) – brug 84/112 ved lange linjer.
 - `speak`: dansk talesyntese med piper-tts. Stemmen `da-nst_talesyntese-medium` hentes fra GitHub (huggingface.co er blokeret):
   `curl -L -o v.tar.gz https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-da-nst_talesyntese-medium.tar.gz` og pak ud i /root/piper_voice. `say` pr. segment styrer udtalen (fx "C V R").

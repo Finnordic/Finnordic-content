@@ -1,0 +1,333 @@
+[
+ {
+  "id": "fn_v5_d18a_da_split_forretning",
+  "genre": "phonk",
+  "speak": true,
+  "style": {
+   "bg": "#101820",
+   "bg2": "#0A0F14",
+   "text": "#FFFFFF",
+   "accent": "#F2AA4C",
+   "accent2": "#F2AA4C",
+   "sub": "#C8CDD2",
+   "layout": "center",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 96,
+   "main_size": 72,
+   "split_top": "#7A2E2E",
+   "split_bottom": "#1F6F50"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Samme ApS.\nTo ansøgninger om erhvervskonto.\nÉn fik nej.",
+    "dur": 3.2,
+    "say": "Samme A P S. To ansøgninger om erhvervskonto. Én fik nej."
+   },
+   {
+    "kind": "body",
+    "split": {
+     "top_title": "FIK NEJ",
+     "top": "\"Vi laver konsulentarbejde\"",
+     "bottom_title": "GIK VIDERE",
+     "bottom": "IT-rådgivning for 6 danske kunder. Ca. 80.000 kr. ind om måneden. Ingen betalinger fra udlandet."
+    },
+    "dur": 8.0,
+    "say": "Den første skrev bare: vi laver konsulentarbejde. Den anden skrev: I T rådgivning for seks danske kunder, cirka firs tusind kroner om måneden, og ingen betalinger fra udlandet."
+   },
+   {
+    "kind": "body",
+    "label": "HVORFOR",
+    "main": "Banken skal kunne forstå, hvor pengene kommer fra",
+    "sub": "En uklar beskrivelse er en af de mest almindelige grunde til et nej.",
+    "dur": 4.2,
+    "say": "Banken skal kunne forstå, hvor pengene kommer fra."
+   },
+   {
+    "kind": "cta",
+    "label": "FÅET NEJ?",
+    "main": "Skriv AFSLAG",
+    "sub": "Så ser vi på jeres beskrivelse – og hvad der mangler.",
+    "dur": 3.6,
+    "say": "Skriv afslag, så ser vi på jeres beskrivelse."
+   }
+  ]
+ },
+ {
+  "id": "fn_v5_d18b_da_swift_aarsregning",
+  "genre": "house",
+  "speak": true,
+  "style": {
+   "bg": "#E8F1F2",
+   "bg2": "#D3E4E6",
+   "text": "#0D1B2A",
+   "accent": "#D7263D",
+   "accent2": "#D7263D",
+   "sub": "#3B4A5A",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "finnordic.io",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 74,
+   "item_size": 54,
+   "calc_size": 84,
+   "calc_last": 112
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Hvad koster 2 udlandsbetalinger om ugen?",
+    "mode": "calc",
+    "items": [
+     "2 × 52 = 104 betalinger",
+     "× 150 kr. (eksempel)",
+     "+ kursmargin oveni",
+     "= 15.600 kr. + margin"
+    ],
+    "dur": 10.0,
+    "say": "Hvad koster to udlandsbetalinger om ugen? Det er hundrede og fire betalinger om året. Gange hundrede og halvtreds kroner i gebyr. Plus kursmarginen. Det er femten tusind seks hundrede kroner om året, plus marginen."
+   },
+   {
+    "kind": "body",
+    "label": "TJEK JERES UDTOG",
+    "main": "Gebyret står på udtoget. Marginen gemmer sig i kursen.",
+    "sub": "Sæt jeres egne tal ind – så ved I, hvad udlandsbetalingerne koster.",
+    "dur": 4.6,
+    "say": "Gebyret står på udtoget. Marginen gemmer sig i kursen."
+   },
+   {
+    "kind": "cta",
+    "label": "GEBYRBEREGNER",
+    "main": "Skriv GEBYR",
+    "sub": "Så får I beregneren og kan regne jeres egne tal.",
+    "dur": 3.6,
+    "say": "Skriv gebyr, så får I beregneren."
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d18a_da_basal_del1",
+  "genre": "lofi",
+  "speak": true,
+  "style": {
+   "bg": "#1B4332",
+   "bg2": "#12301F",
+   "text": "#FFFFFF",
+   "accent": "#B7E4C7",
+   "accent2": "#B7E4C7",
+   "sub": "#D8F3DC",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 88,
+   "main_size": 72,
+   "item_size": 50,
+   "badge": "DEL 1/3"
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Basal erhvervskonto: 10 dage til svar.\nMen uret starter først, når ansøgningen er fuldt oplyst.",
+    "dur": 4.0,
+    "say": "Basal erhvervskonto. Banken har ti dage til at svare. Men uret starter først, når ansøgningen er fuldt oplyst."
+   },
+   {
+    "kind": "body",
+    "label": "HAV DET KLAR FRA START",
+    "main": "Før I trykker send:",
+    "mode": "check",
+    "items": [
+     "CVR-nummer og ejerbog",
+     "ID på alle reelle ejere",
+     "Kort beskrivelse af forretningen",
+     "Forventede beløb og lande pr. måned"
+    ],
+    "dur": 9.0,
+    "say": "Hav det klar fra start. C V R nummer og ejerbog. I D på alle reelle ejere. En kort beskrivelse af forretningen. Og forventede beløb og lande pr. måned."
+   },
+   {
+    "kind": "cta",
+    "label": "I MORGEN: DE 10 DAGE",
+    "main": "Følg for del 2/3",
+    "sub": "Har I allerede søgt? Skriv 10 DAGE, så ser vi på jeres sag.",
+    "dur": 4.0,
+    "say": "Følg med for del to. Har I allerede søgt, så skriv ti dage."
+   }
+  ]
+ },
+ {
+  "id": "ba_v5_d18b_da_pov_spaerret_loen",
+  "genre": "ukg",
+  "speak": true,
+  "style": {
+   "bg": "#FFF3E0",
+   "bg2": "#FFE0B2",
+   "text": "#1D1D1D",
+   "accent": "#B23A48",
+   "accent2": "#B23A48",
+   "sub": "#4E4E4E",
+   "layout": "top",
+   "logo": false,
+   "wordmark": "bankadvokaten.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 90,
+   "main_size": 72,
+   "item_size": 50
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "POV: Banken har spærret firmakontoen.\nLønnen skal ud på fredag.",
+    "dur": 3.4,
+    "say": "Banken har spærret firmakontoen. Og lønnen skal ud på fredag."
+   },
+   {
+    "kind": "body",
+    "label": "DE FØRSTE 24 TIMER",
+    "main": "Gør det i denne rækkefølge",
+    "mode": "num",
+    "items": [
+     "Bed banken skriftligt om, hvad de mangler – og hvornår",
+     "Send alt samlet i én mail, samme dag",
+     "Giv medarbejderne besked, hvis lønnen kan blive forsinket"
+    ],
+    "dur": 9.0,
+    "say": "De første fireogtyve timer. Bed banken skriftligt om, hvad de mangler, og hvornår. Send alt samlet i én mail, samme dag. Og giv medarbejderne besked, hvis lønnen kan blive forsinket."
+   },
+   {
+    "kind": "cta",
+    "label": "SPÆRRET KONTO?",
+    "main": "Skriv KONTO",
+    "sub": "Så får I tjeklisten til de første dage.",
+    "dur": 3.6,
+    "say": "Skriv konto, så får I tjeklisten."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d18a_da_tjek_skattepligt",
+  "genre": "amapiano",
+  "speak": true,
+  "style": {
+   "bg": "#FDF6EC",
+   "bg2": "#F5E6CF",
+   "text": "#1E2A3A",
+   "accent": "#E76F51",
+   "accent2": "#E76F51",
+   "sub": "#4A5566",
+   "layout": "center",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 94,
+   "main_size": 72,
+   "item_size": 50
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "Du bliver ikke skattefri af at flytte til Dubai.",
+    "dur": 2.8,
+    "say": "Du bliver ikke skattefri af at flytte til Dubai."
+   },
+   {
+    "kind": "body",
+    "label": "DANSK SKAT KAN HÆNGE VED, HVIS",
+    "main": "Tjek de 3 før du flytter:",
+    "mode": "check",
+    "items": [
+     "Du beholder en bolig i Danmark, du kan bo i",
+     "Du opholder dig i Danmark i længere perioder",
+     "Du ejer et selskab – fraflytning kan udløse skat af aktierne"
+    ],
+    "dur": 9.0,
+    "say": "Dansk skat kan hænge ved, hvis du beholder en bolig i Danmark, du kan bo i. Hvis du opholder dig i Danmark i længere perioder. Og ejer du et selskab, kan fraflytningen udløse skat af aktierne."
+   },
+   {
+    "kind": "body",
+    "label": "TO REGELSÆT",
+    "main": "UAE har ingen personlig indkomstskat. Din danske skat afgøres af danske regler.",
+    "sub": "Få din situation vurderet af en rådgiver, før du flytter.",
+    "dur": 4.4,
+    "say": "U A E har ingen personlig indkomstskat. Men din danske skat afgøres af danske regler."
+   },
+   {
+    "kind": "cta",
+    "label": "GUIDEN",
+    "main": "Skriv SKAT",
+    "sub": "Så får du guiden om dansk skattepligt og Dubai.",
+    "dur": 3.4,
+    "say": "Skriv skat, så får du guiden."
+   }
+  ]
+ },
+ {
+  "id": "ftd_v5_d18b_da_selskabsskat_regnestykke",
+  "genre": "synthpop",
+  "speak": true,
+  "style": {
+   "bg": "#0B2545",
+   "bg2": "#071A31",
+   "text": "#FFFFFF",
+   "accent": "#8DE4FF",
+   "accent2": "#8DE4FF",
+   "sub": "#CADCF0",
+   "layout": "left",
+   "logo": false,
+   "wordmark": "flyttildubai.dk",
+   "url": "",
+   "fade": 0.0,
+   "zoom": false,
+   "hook_size": 92,
+   "main_size": 72,
+   "item_size": 54,
+   "calc_size": 84,
+   "calc_last": 112
+  },
+  "segments": [
+   {
+    "kind": "hook",
+    "main": "500.000 AED overskud i Dubai.\nHvad er selskabsskatten?",
+    "mode": "calc",
+    "items": [
+     "500.000 AED",
+     "− 375.000 til 0 %",
+     "125.000 × 9 %",
+     "= 11.250 AED"
+    ],
+    "dur": 10.5,
+    "say": "Selskab i Dubai med fem hundrede tusind dirham i overskud. De første tre hundrede og femoghalvfjerds tusind beskattes med nul procent. Resten, hundrede og femogtyve tusind, beskattes med ni procent. Det giver elleve tusind to hundrede og halvtreds dirham."
+   },
+   {
+    "kind": "body",
+    "label": "MEN HUSK",
+    "main": "Ledes selskabet fra Danmark, kan det blive skattepligtigt i Danmark",
+    "sub": "UAE-regler og dansk skat er to forskellige ting. Få det vurderet af en rådgiver.",
+    "dur": 5.0,
+    "say": "Men ledes selskabet fra Danmark, kan det blive skattepligtigt i Danmark."
+   },
+   {
+    "kind": "cta",
+    "label": "SELSKAB I DUBAI?",
+    "main": "Skriv FIRMA",
+    "sub": "Så får du overblikket over selskab, visum og bank.",
+    "dur": 3.6,
+    "say": "Skriv firma, så får du overblikket."
+   }
+  ]
+ }
+]
